@@ -1,0 +1,951 @@
+{
+ "genel": {
+  "token": 4536,
+  "farkli_anlamli": 1966,
+  "ortalama": 453.6,
+  "unigram": [
+   [
+    "adam",
+    37
+   ],
+   [
+    "onu",
+    34
+   ],
+   [
+    "söylemiş",
+    29
+   ],
+   [
+    "genç",
+    29
+   ],
+   [
+    "padişah",
+    27
+   ],
+   [
+    "keloğlan",
+    27
+   ],
+   [
+    "olduğunu",
+    26
+   ],
+   [
+    "delikanlı",
+    23
+   ],
+   [
+    "büyük",
+    22
+   ],
+   [
+    "kız",
+    21
+   ]
+  ],
+  "bulut": [
+   [
+    "adam",
+    37
+   ],
+   [
+    "onu",
+    34
+   ],
+   [
+    "söylemiş",
+    29
+   ],
+   [
+    "genç",
+    29
+   ],
+   [
+    "padişah",
+    27
+   ],
+   [
+    "keloğlan",
+    27
+   ],
+   [
+    "olduğunu",
+    26
+   ],
+   [
+    "delikanlı",
+    23
+   ],
+   [
+    "büyük",
+    22
+   ],
+   [
+    "kız",
+    21
+   ],
+   [
+    "kızı",
+    20
+   ],
+   [
+    "kaplan",
+    19
+   ],
+   [
+    "küçük",
+    18
+   ],
+   [
+    "başlamış",
+    18
+   ],
+   [
+    "şehzade",
+    18
+   ],
+   [
+    "vermiş",
+    18
+   ],
+   [
+    "etmiş",
+    17
+   ],
+   [
+    "kadın",
+    17
+   ],
+   [
+    "peri",
+    16
+   ],
+   [
+    "istemiş",
+    16
+   ],
+   [
+    "yüzüğü",
+    15
+   ],
+   [
+    "sonunda",
+    14
+   ],
+   [
+    "çıkmış",
+    14
+   ],
+   [
+    "nardaniye",
+    14
+   ],
+   [
+    "güzel",
+    13
+   ],
+   [
+    "anlatmış",
+    13
+   ],
+   [
+    "böylece",
+    12
+   ],
+   [
+    "görmüş",
+    12
+   ],
+   [
+    "görünce",
+    11
+   ],
+   [
+    "iki",
+    11
+   ],
+   [
+    "anlamış",
+    11
+   ],
+   [
+    "padişahın",
+    10
+   ],
+   [
+    "başka",
+    10
+   ],
+   [
+    "altın",
+    10
+   ],
+   [
+    "biri",
+    10
+   ],
+   [
+    "yanında",
+    10
+   ],
+   [
+    "saraya",
+    10
+   ],
+   [
+    "kendisini",
+    10
+   ],
+   [
+    "yanına",
+    9
+   ],
+   [
+    "yaşlı",
+    9
+   ]
+  ],
+  "bigram": [
+   [
+    "kaplan adam",
+    15
+   ],
+   [
+    "peri kızı",
+    9
+   ],
+   [
+    "altın bülbül",
+    6
+   ],
+   [
+    "genç adam",
+    6
+   ],
+   [
+    "olduğunu söylemiş",
+    6
+   ],
+   [
+    "karar vermiş",
+    5
+   ],
+   [
+    "genç kız",
+    5
+   ],
+   [
+    "kabul etmiş",
+    4
+   ],
+   [
+    "adam onu",
+    3
+   ],
+   [
+    "söylemiş keloğlan",
+    3
+   ]
+  ],
+  "duygu": [
+   32,
+   13,
+   45,
+   "Olumlu"
+  ]
+ },
+ "masallar": [
+  {
+   "ad": "Keloğlan ve Altın Bülbül",
+   "token": 440,
+   "farkli_anlamli": 296,
+   "unigram": [
+    [
+     "altın",
+     6
+    ],
+    [
+     "bülbül",
+     6
+    ],
+    [
+     "padişah",
+     5
+    ],
+    [
+     "kuşu",
+     5
+    ],
+    [
+     "küçük",
+     5
+    ]
+   ],
+   "bigram": [
+    [
+     "altın bülbül",
+     6
+    ],
+    [
+     "karşısına çıkan",
+     2
+    ],
+    [
+     "caminin yanına",
+     2
+    ]
+   ],
+   "tfidf": [
+    [
+     "bülbül",
+     0.289
+    ],
+    [
+     "kuşu",
+     0.241
+    ],
+    [
+     "canlı",
+     0.193
+    ],
+    [
+     "altın",
+     0.191
+    ],
+    [
+     "şehzade",
+     0.179
+    ]
+   ],
+   "duygu": [
+    2,
+    0,
+    2,
+    "Olumlu"
+   ]
+  },
+  {
+   "ad": "Üç Turunçlar",
+   "token": 583,
+   "farkli_anlamli": 369,
+   "unigram": [
+    [
+     "şehzade",
+     10
+    ],
+    [
+     "kadın",
+     9
+    ],
+    [
+     "kız",
+     7
+    ],
+    [
+     "yaşlı",
+     5
+    ],
+    [
+     "turunç",
+     5
+    ]
+   ],
+   "bigram": [
+    [
+     "turunç güzeli",
+     3
+    ],
+    [
+     "yaşlı kadın",
+     3
+    ],
+    [
+     "yaşlı kadının",
+     2
+    ]
+   ],
+   "tfidf": [
+    [
+     "şehzade",
+     0.298
+    ],
+    [
+     "kadın",
+     0.239
+    ],
+    [
+     "turunç",
+     0.201
+    ],
+    [
+     "kız",
+     0.151
+    ],
+    [
+     "yaşlı",
+     0.149
+    ]
+   ],
+   "duygu": [
+    8,
+    1,
+    9,
+    "Olumlu"
+   ]
+  },
+  {
+   "ad": "Kırkıncı Oda",
+   "token": 729,
+   "farkli_anlamli": 483,
+   "unigram": [
+    [
+     "adam",
+     20
+    ],
+    [
+     "kaplan",
+     19
+    ],
+    [
+     "bilge",
+     7
+    ],
+    [
+     "padişah",
+     6
+    ],
+    [
+     "onu",
+     5
+    ]
+   ],
+   "bigram": [
+    [
+     "kaplan adam",
+     15
+    ],
+    [
+     "dişi kaplan",
+     2
+    ],
+    [
+     "kaçıran adamın",
+     2
+    ]
+   ],
+   "tfidf": [
+    [
+     "kaplan",
+     0.583
+    ],
+    [
+     "adam",
+     0.248
+    ],
+    [
+     "bilge",
+     0.215
+    ],
+    [
+     "kırkıncı",
+     0.123
+    ],
+    [
+     "odada",
+     0.123
+    ]
+   ],
+   "duygu": [
+    2,
+    3,
+    5,
+    "Olumsuz"
+   ]
+  },
+  {
+   "ad": "Nardaniye Hanım",
+   "token": 303,
+   "farkli_anlamli": 203,
+   "unigram": [
+    [
+     "nardaniye",
+     14
+    ],
+    [
+     "onu",
+     5
+    ],
+    [
+     "üvey",
+     4
+    ],
+    [
+     "genç",
+     4
+    ],
+    [
+     "kızın",
+     4
+    ]
+   ],
+   "bigram": [
+    [
+     "üvey annesi",
+     2
+    ],
+    [
+     "kırk harami",
+     2
+    ],
+    [
+     "beyin oğlu",
+     2
+    ]
+   ],
+   "tfidf": [
+    [
+     "nardaniye",
+     0.696
+    ],
+    [
+     "üvey",
+     0.199
+    ],
+    [
+     "kızın",
+     0.132
+    ],
+    [
+     "kırk",
+     0.111
+    ],
+    [
+     "beyin",
+     0.099
+    ]
+   ],
+   "duygu": [
+    1,
+    1,
+    2,
+    "Dengeli / sözlükte eşit"
+   ]
+  },
+  {
+   "ad": "Tuz Kadar Sevgi",
+   "token": 343,
+   "farkli_anlamli": 217,
+   "unigram": [
+    [
+     "ahmet",
+     9
+    ],
+    [
+     "padişah",
+     8
+    ],
+    [
+     "kız",
+     7
+    ],
+    [
+     "güzel",
+     4
+    ],
+    [
+     "söylemiş",
+     4
+    ]
+   ],
+   "bigram": [
+    [
+     "söylemiş padişah",
+     3
+    ],
+    [
+     "tuz sevdiğini",
+     2
+    ],
+    [
+     "küçük kız",
+     2
+    ]
+   ],
+   "tfidf": [
+    [
+     "ahmet",
+     0.484
+    ],
+    [
+     "padişah",
+     0.231
+    ],
+    [
+     "tuzun",
+     0.215
+    ],
+    [
+     "kız",
+     0.202
+    ],
+    [
+     "sevdiğini",
+     0.161
+    ]
+   ],
+   "duygu": [
+    6,
+    1,
+    7,
+    "Olumlu"
+   ]
+  },
+  {
+   "ad": "Peri Kızı",
+   "token": 591,
+   "farkli_anlamli": 345,
+   "unigram": [
+    [
+     "peri",
+     13
+    ],
+    [
+     "delikanlı",
+     11
+    ],
+    [
+     "kızı",
+     11
+    ],
+    [
+     "köylü",
+     6
+    ],
+    [
+     "olduğunu",
+     6
+    ]
+   ],
+   "bigram": [
+    [
+     "peri kızı",
+     7
+    ],
+    [
+     "vermiş delikanlı",
+     2
+    ],
+    [
+     "köylü kadının",
+     2
+    ]
+   ],
+   "tfidf": [
+    [
+     "peri",
+     0.361
+    ],
+    [
+     "delikanlı",
+     0.305
+    ],
+    [
+     "köylü",
+     0.224
+    ],
+    [
+     "abla",
+     0.224
+    ],
+    [
+     "kızı",
+     0.2
+    ]
+   ],
+   "duygu": [
+    3,
+    3,
+    6,
+    "Dengeli / sözlükte eşit"
+   ]
+  },
+  {
+   "ad": "Ali Cengiz Oyunu",
+   "token": 295,
+   "farkli_anlamli": 205,
+   "unigram": [
+    [
+     "delikanlı",
+     11
+    ],
+    [
+     "başlamış",
+     4
+    ],
+    [
+     "hükümdar",
+     4
+    ],
+    [
+     "olduğunu",
+     4
+    ],
+    [
+     "usta",
+     4
+    ]
+   ],
+   "bigram": [
+    [
+     "ali cengiz",
+     2
+    ],
+    [
+     "başlamış delikanlı",
+     2
+    ],
+    [
+     "söylemiş hükümdar",
+     2
+    ]
+   ],
+   "tfidf": [
+    [
+     "delikanlı",
+     0.471
+    ],
+    [
+     "hükümdar",
+     0.23
+    ],
+    [
+     "usta",
+     0.23
+    ],
+    [
+     "ustasının",
+     0.173
+    ],
+    [
+     "dönüşmüş",
+     0.115
+    ]
+   ],
+   "duygu": [
+    0,
+    0,
+    0,
+    "Dengeli / sözlükte eşit"
+   ]
+  },
+  {
+   "ad": "Keloğlan ile Yılan, Köpek, Kedi ve Balık",
+   "token": 646,
+   "farkli_anlamli": 392,
+   "unigram": [
+    [
+     "keloğlan",
+     24
+    ],
+    [
+     "yüzüğü",
+     12
+    ],
+    [
+     "kedi",
+     7
+    ],
+    [
+     "söylemiş",
+     6
+    ],
+    [
+     "köpek",
+     6
+    ]
+   ],
+   "bigram": [
+    [
+     "yılan yavrusu",
+     2
+    ],
+    [
+     "çıkmış keloğlan",
+     2
+    ],
+    [
+     "yılanlar padişahı",
+     2
+    ]
+   ],
+   "tfidf": [
+    [
+     "keloğlan",
+     0.611
+    ],
+    [
+     "yüzüğü",
+     0.306
+    ],
+    [
+     "kedi",
+     0.21
+    ],
+    [
+     "köpek",
+     0.153
+    ],
+    [
+     "yılan",
+     0.09
+    ]
+   ],
+   "duygu": [
+    3,
+    3,
+    6,
+    "Dengeli / sözlükte eşit"
+   ]
+  },
+  {
+   "ad": "Kırk Dost Masalı",
+   "token": 281,
+   "farkli_anlamli": 200,
+   "unigram": [
+    [
+     "genç",
+     7
+    ],
+    [
+     "babasının",
+     5
+    ],
+    [
+     "kırk",
+     4
+    ],
+    [
+     "değil",
+     3
+    ],
+    [
+     "adam",
+     3
+    ]
+   ],
+   "bigram": [
+    [
+     "genç adam",
+     3
+    ],
+    [
+     "kırk kişinin",
+     2
+    ],
+    [
+     "vaktiyle varlıklı",
+     1
+    ]
+   ],
+   "tfidf": [
+    [
+     "babasının",
+     0.225
+    ],
+    [
+     "değil",
+     0.204
+    ],
+    [
+     "kırk",
+     0.202
+    ],
+    [
+     "genç",
+     0.193
+    ],
+    [
+     "dostluk",
+     0.136
+    ]
+   ],
+   "duygu": [
+    5,
+    1,
+    6,
+    "Olumlu"
+   ]
+  },
+  {
+   "ad": "Değirmenci ile Tilki",
+   "token": 325,
+   "farkli_anlamli": 213,
+   "unigram": [
+    [
+     "tilki",
+     9
+    ],
+    [
+     "değirmenci",
+     8
+    ],
+    [
+     "değirmencinin",
+     6
+    ],
+    [
+     "kendisine",
+     4
+    ],
+    [
+     "büyük",
+     4
+    ]
+   ],
+   "bigram": [
+    [
+     "zamanlar küçük",
+     1
+    ],
+    [
+     "küçük değirmende",
+     1
+    ],
+    [
+     "değirmende çalışan",
+     1
+    ]
+   ],
+   "tfidf": [
+    [
+     "tilki",
+     0.457
+    ],
+    [
+     "değirmenci",
+     0.407
+    ],
+    [
+     "değirmencinin",
+     0.305
+    ],
+    [
+     "tilkinin",
+     0.152
+    ],
+    [
+     "gerçekten",
+     0.13
+    ]
+   ],
+   "duygu": [
+    2,
+    0,
+    2,
+    "Olumlu"
+   ]
+  }
+ ]
+}
