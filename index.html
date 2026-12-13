@@ -1502,7 +1502,12 @@ function wikiGorsel(x){
  let u = x.thumbnail && x.thumbnail.url;
  if (!u) return '';
  if (u.startsWith('//')) u = 'https:' + u;
- return u.replace(/\/\d+px-/, '/200px-'); // küçük önizleme yerine daha net görsel
+ return u.replace(/\/\d+px-/, '/120px-'); // Wikimedia yalnızca standart boyutları (60, 120, 250…) kabul eder
+}
+function wikiGorselYedek(x){
+ let u = x.thumbnail && x.thumbnail.url;
+ if (!u) return '';
+ return u.startsWith('//') ? 'https:' + u : u;
 }
 function wikiBaglanti(x){ return 'https://tr.wikipedia.org/wiki/' + encodeURIComponent(x.key || x.title.replace(/ /g, '_')); }
 async function wikiAra(q, limit){
@@ -1524,7 +1529,7 @@ kulturAra = async function(){
   bilgi.innerHTML = `Son istek: <code>GET ${guvenliMetin(s.url)}</code> · ${s.sayfalar.length} sonuç · ${s.sure} ms`;
   alan.innerHTML = s.sayfalar.length ? s.sayfalar.map(x => {
    const g = wikiGorsel(x);
-   return `<div class="api-sonuc">${g ? `<img src="${guvenliMetin(g)}" alt="" loading="lazy">` : ''}<div>
+   return `<div class="api-sonuc">${g ? `<img src="${guvenliMetin(g)}" data-yedek="${guvenliMetin(wikiGorselYedek(x))}" onerror="if(this.dataset.yedek&&this.src!==this.dataset.yedek){this.src=this.dataset.yedek}else{this.remove()}" alt="" loading="lazy">` : ''}<div>
     <h3 style="font:19px Georgia,serif;color:#e5ca8c;margin:0 0 7px">${guvenliMetin(x.title)}</h3>
     ${x.description ? `<p class="api-kaynak" style="margin:0 0 6px">${guvenliMetin(apiDuzMetin(x.description))}</p>` : ''}
     <p style="color:#c9d2df;line-height:1.6;margin:0 0 8px">${guvenliMetin(apiDuzMetin(x.excerpt || 'İlgili kültür ve bilgi sayfası.'))}…</p>
@@ -1553,7 +1558,7 @@ async function masalKulturAra(i, j, dugme){
   if (aktifMasal !== i) return;
   if (!x) { alan.innerHTML = '<p class="iz-not">Bu öge için sonuç bulunamadı.</p>'; return; }
   const g = wikiGorsel(x);
-  alan.innerHTML = `<div class="kultur-kart">${g ? `<img src="${guvenliMetin(g)}" alt="" loading="lazy">` : ''}<div>
+  alan.innerHTML = `<div class="kultur-kart">${g ? `<img src="${guvenliMetin(g)}" data-yedek="${guvenliMetin(wikiGorselYedek(x))}" onerror="if(this.dataset.yedek&&this.src!==this.dataset.yedek){this.src=this.dataset.yedek}else{this.remove()}" alt="" loading="lazy">` : ''}<div>
    <h4>${guvenliMetin(x.title)}</h4>
    ${benzer ? '<p><em>Bu masalla benzer motifler taşıyan, başka bir kültürden bilinen bir öykü.</em></p>' : ''}
    <p>${guvenliMetin(apiDuzMetin(x.description ? x.description + '. ' : ''))}${guvenliMetin(apiDuzMetin(x.excerpt || ''))}…</p>
