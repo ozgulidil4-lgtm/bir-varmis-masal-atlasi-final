@@ -11,6 +11,7 @@ Vize öncesindeki 1–6. haftaların çalışmaları vize deposunda yer alır: h
 | Hafta | Çalışma | Görseller |
 |---|---|---|
 | 8 | **Diziden Renkleri Kutulara Ver** (CodePen): Beş renk kodunu bir dizide (`colors`) tuttum. "Kutuları Oluştur" düğmesine `addEventListener` ile tıklama olayı bağladım; `for` döngüsü dizideki her renk için `createElement("div")` ile bir kutu oluşturup arka plan rengini veriyor. Her tıklamada `innerHTML = ""` ile eski kutular temizleniyor. "Kutuları Kapat" düğmesi kutuları kaldırıyor. HTML, CSS ve JS ayrı alanlarda; betik `<script src="script.js">` ile bağlı. | [`hafta-8/`](hafta-8/) |
+| 9 | **Canvas ile üretken çizim** (CodePen): HTML'de yalnızca bir `<canvas>` öğesi var; bütün çizim JavaScript ile yapılıyor. (1) `arc(…, 0, Math.PI)` ve `fill()` ile renkleri ve boyutları diziden rastgele seçilen yarım daireler çizdim. (2) Kelime dizisinden (`Programlama`, `Tasarım`, `Yaratıcılık`, `11`) `Math.random()` ile kelime, renk ve yazı boyutu seçip `fillText` ile tuvalin rastgele yerlerine yazdım. (3) `save()`, `translate()`, `rotate()` ve `restore()` ile her kelimeyi rastgele bir açıyla döndürdüm; önce sol üstteki küçük bir alana, sonra `c.width` ve `c.height` kullanarak bütün tuvale dağıttım. | [`hafta-9/`](hafta-9/) |
 
 ## Vize sonrası ödevler
 
