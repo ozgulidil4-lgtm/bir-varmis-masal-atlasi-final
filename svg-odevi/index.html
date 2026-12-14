@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SVG Kod Manipülasyonu: Önce &amp; Sonra | Bir Varmış – Masal Atlası</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-container">
+
+    <header class="page-header">
+      <div>
+        <h1>SVG Kod Manipülasyonu: Önce &amp; Sonra</h1>
+        <p>Programlamaya Giriş · Öğretim Üyesi: Meral Şentürk · Hazırlayan: İdil Özgül (86240056)</p>
+        <p>RAWGraphs 2.1 (Bubble chart) çıktısının kod editöründe düzenlenmesi</p>
+      </div>
+      <div class="badge-row">
+        <span class="badge">Veri: Masal Atlası Colab analizi (10 masal)</span>
+        <span class="badge gold">#D8B66A</span>
+        <span class="badge">#081326</span>
+        <span class="badge">#F4EBDD</span>
+      </div>
+    </header>
+
+    <section class="comparison-grid">
+      <article class="chart-card">
+        <div class="card-top">
+          <span class="card-title">Ham RAWGraphs SVG çıktısı</span>
+          <span class="card-tag tag-before">ÖNCE</span>
+        </div>
+        <div class="svg-frame light">
+          <img src="ham-rawgraphs-cikti.svg" alt="RAWGraphs'tan alınan düzenlenmemiş baloncuk grafiği">
+        </div>
+        <div class="card-notes">
+          <strong>Ham durum:</strong> sabit <code>width="805" height="600"</code> (<code>viewBox</code> yok), başlık ve lejant yok,
+          ham <code>kelime_sayisi</code> / <code>farkli_kelime</code> eksen adları, beş kategori için ayırt edilmesi zor varsayılan renkler,
+          sol altta üst üste binen beş etiket, olumlu kelimesi 0 olan <em>Ali Cengiz Oyunu</em> dairesinin yarıçapı <code>r="0"</code> olduğu için görünmüyor.
+        </div>
+      </article>
+
+      <article class="chart-card">
+        <div class="card-top">
+          <span class="card-title">Kod editöründe düzenlenmiş SVG</span>
+          <span class="card-tag tag-after">SONRA</span>
+        </div>
+        <div class="svg-frame">
+          <object data="duzenlenmis-grafik.svg" type="image/svg+xml" aria-label="Düzenlenmiş baloncuk grafiği">
+            <img src="duzenlenmis-grafik.svg" alt="Düzenlenmiş baloncuk grafiği">
+          </object>
+        </div>
+        <div class="card-notes">
+          <strong>Düzenlenmiş durum:</strong> ölçeklenebilir <code>viewBox</code>, gömülü <code>&lt;style&gt;</code> bloğu,
+          Masal Atlası renkleri, başlık ve alt başlık, boyut lejantı, ızgara, iki ortalama çizgisi, kılavuz çizgili ve çakışmasız etiketler,
+          sıfır değer için boş halka, fareyle üzerine gelince diğer masalları soluklaştıran <code>:hover</code> etkileşimi.
+        </div>
+      </article>
+    </section>
+
+    <section class="section-card">
+      <h2>Kod editöründe yapılan değişiklikler</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Konu</th>
+            <th>Önce (ham RAWGraphs)</th>
+            <th>Sonra (düzenlenmiş SVG)</th>
+            <th>Amaç</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Ölçeklenebilirlik</strong></td>
+            <td>Sabit <code>width="805" height="600"</code></td>
+            <td><code>viewBox="0 0 920 640"</code> eklendi</td>
+            <td>Grafik her ekran genişliğine oranını bozmadan sığar</td>
+          </tr>
+          <tr>
+            <td><strong>CSS</strong></td>
+            <td>Her etikette tekrar eden satır içi <code>style="…"</code></td>
+            <td>Tek <code>&lt;style&gt;</code> bloğu: <code>.bubble-item</code>, <code>.grid-line</code>, <code>.avg-line</code>, <code>.leader-line</code></td>
+            <td>Bir rengi tek satırdan değiştirebilmek</td>
+          </tr>
+          <tr>
+            <td><strong>Renk</strong></td>
+            <td>Beş varsayılan renk (<code>#1f77b4</code>, <code>#ff7f0e</code>…) ve beyaz zemin</td>
+            <td>Gece mavisi zemin (<code>#081326</code>) ve tek altın renk (<code>#D8B66A</code>). Kategori adı her etiketin altında yazılı.</td>
+            <td>Beş renk küçük dairelerde ve renk körlüğünde ayırt edilemiyordu. Kategori artık yazıyla okunuyor; grafik sitenin kimliğine uyuyor.</td>
+          </tr>
+          <tr>
+            <td><strong>Daire boyutu</strong></td>
+            <td>Yarıçap 0–8 px, sıfır değer görünmez (<code>r="0"</code>)</td>
+            <td>Alan değerle orantılı (karekök ölçek, 4–18 px); 0 değeri boş halka</td>
+            <td>Her masal görünür, büyüklük farkı doğru algılanır</td>
+          </tr>
+          <tr>
+            <td><strong>Etiketler</strong></td>
+            <td>Daire merkezinde, sol altta beş etiket üst üste</td>
+            <td>Daire yanında etiket + kategori + kelime sayısı; kalabalık bölgede kılavuz çizgiler (<code>&lt;path&gt;</code>)</td>
+            <td>Bütün masal adları okunur</td>
+          </tr>
+          <tr>
+            <td><strong>Bağlam</strong></td>
+            <td>Başlık, lejant, ızgara yok</td>
+            <td>Başlık, alt başlık, boyut lejantı, ızgara, ortalama çizgileri (454 kelime, 292 farklı kelime), kaynak notu</td>
+            <td>Grafik açıklamasız da anlaşılır, masallar ortalamaya göre karşılaştırılır</td>
+          </tr>
+          <tr>
+            <td><strong>Erişilebilirlik ve etkileşim</strong></td>
+            <td>Yok</td>
+            <td><code>&lt;title&gt;</code> / <code>&lt;desc&gt;</code>, her masalda <code>&lt;title&gt;</code> ipucu, <code>:hover</code> ile odaklama</td>
+            <td>Ekran okuyucu desteği; fareyle masal ayrıntısı</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section-card">
+      <h2>İsimlendirme kuralları</h2>
+      <table>
+        <thead>
+          <tr><th>Kural</th><th>Nerede kullanıldı</th><th>Örnek</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>snake_case</code></td><td>CSV sütun başlıkları ve veri dosyası</td><td><code>kelime_sayisi</code>, <code>farkli_kelime</code>, <code>masal_veri_seti.csv</code></td></tr>
+          <tr><td><code>kebab-case</code></td><td>CSS sınıfları, SVG <code>id</code>'leri, SVG dosya adları</td><td><code>.bubble-item</code>, <code>#item-kirkinci-oda</code>, <code>duzenlenmis-grafik.svg</code></td></tr>
+          <tr><td><code>camelCase</code></td><td>SVG'nin kendi nitelikleri</td><td><code>viewBox</code></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="section-card">
+      <h2>Grafikteki veri</h2>
+      <p>Sayılar final projesindeki Google Colab metin analizinden (<code>masal_analiz_sonuclari.json</code>) alındı ve <code>masal_veri_seti.csv</code> olarak RAWGraphs'a yapıştırıldı.</p>
+      <table>
+        <thead>
+          <tr><th>Masal</th><th>Kategori</th><th class="num">Toplam kelime</th><th class="num">Farklı anlamlı kelime</th><th class="num">Olumlu kelime</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Kırkıncı Oda</td><td>Gizem</td><td class="num">729</td><td class="num">483</td><td class="num">2</td></tr>
+          <tr><td>Keloğlan ile Yılan, Köpek, Kedi ve Balık</td><td>Macera</td><td class="num">646</td><td class="num">392</td><td class="num">3</td></tr>
+          <tr><td>Peri Kızı</td><td>Büyülü</td><td class="num">591</td><td class="num">345</td><td class="num">3</td></tr>
+          <tr><td>Üç Turunçlar</td><td>Büyülü</td><td class="num">583</td><td class="num">369</td><td class="num">8</td></tr>
+          <tr><td>Keloğlan ve Altın Bülbül</td><td>Macera</td><td class="num">440</td><td class="num">296</td><td class="num">2</td></tr>
+          <tr><td>Tuz Kadar Sevgi</td><td>Değerler</td><td class="num">343</td><td class="num">217</td><td class="num">6</td></tr>
+          <tr><td>Değirmenci ile Tilki</td><td>Zekâ</td><td class="num">325</td><td class="num">213</td><td class="num">2</td></tr>
+          <tr><td>Nardaniye Hanım</td><td>Büyülü</td><td class="num">303</td><td class="num">203</td><td class="num">1</td></tr>
+          <tr><td>Ali Cengiz Oyunu</td><td>Zekâ</td><td class="num">295</td><td class="num">205</td><td class="num">0</td></tr>
+          <tr><td>Kırk Dost Masalı</td><td>Değerler</td><td class="num">281</td><td class="num">200</td><td class="num">5</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <p class="page-footer">Bir Varmış – Masal Atlası · <a href="../index.html">Siteye dön</a></p>
+  </div>
+</body>
+</html>

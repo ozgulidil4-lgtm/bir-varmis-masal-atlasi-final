@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 640" width="920" height="640" role="img" aria-labelledby="chart-title chart-desc">
+  <title id="chart-title">Masallar uzadıkça söz dağarcığı da genişliyor</title>
+  <desc id="chart-desc">Bir Varmış – Masal Atlası projesindeki 10 Türk masalının toplam kelime sayısı (yatay eksen), farklı anlamlı kelime sayısı (dikey eksen) ve olumlu kelime sayısını (daire alanı) gösteren, RAWGraphs çıktısından kod editöründe düzenlenmiş baloncuk grafiği.</desc>
+  <style>
+    .chart-title { font-family: Georgia, 'Times New Roman', serif; font-size: 24px; fill: #D8B66A; }
+    .chart-subtitle { font-family: Arial, Helvetica, sans-serif; font-size: 12.5px; fill: #A9B4C4; }
+    .axis-tick { font-family: Arial, Helvetica, sans-serif; font-size: 11px; fill: #7D8AA0; }
+    .axis-title { font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: 700; fill: #A9B4C4; }
+    .grid-line { stroke: #22365A; stroke-width: 1; }
+    .avg-line { stroke: #A9B4C4; stroke-width: 1.2; stroke-dasharray: 5 4; }
+    .avg-label { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; font-weight: 700; fill: #A9B4C4; }
+    .bubble-label { font-family: Georgia, 'Times New Roman', serif; font-size: 13px; fill: #F4EBDD; }
+    .bubble-sub { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; fill: #A9B4C4; }
+    .leader-line { stroke: #7D8AA0; stroke-width: 0.8; fill: none; }
+    .legend-label { font-family: Arial, Helvetica, sans-serif; font-size: 11px; fill: #A9B4C4; }
+    .note-text { font-family: Arial, Helvetica, sans-serif; font-size: 10.5px; fill: #7D8AA0; }
+    .bubble-item { cursor: pointer; transition: opacity 0.2s ease; }
+    .bubble-item circle { transition: fill 0.2s ease; }
+    .bubble-item:hover circle.bubble { fill: #F0D48E; }
+    #bubble-group:hover .bubble-item:not(:hover) { opacity: 0.35; }
+  </style>
+
+  <!-- Arka plan: Masal Atlası sitesinin gece mavisi -->
+  <rect id="canvas-bg" x="0" y="0" width="920" height="640" rx="14" fill="#081326" />
+
+  <!-- Başlık alanı -->
+  <g id="chart-header" transform="translate(40, 48)">
+    <text class="chart-title" x="0" y="0">Masallar uzadıkça söz dağarcığı da genişliyor</text>
+    <text class="chart-subtitle" x="0" y="24">10 Türk masalı · yatay: toplam kelime · dikey: farklı anlamlı kelime · daire alanı: olumlu kelime sayısı</text>
+  </g>
+
+  <!-- Boyut lejantı -->
+  <g id="size-legend" transform="translate(40, 110)">
+    <text class="legend-label" x="0" y="4">Olumlu kelime:</text>
+    <circle cx="104.9" cy="0" r="8.9" fill="#D8B66A" fill-opacity="0.85" />
+    <text class="legend-label" x="118.9" y="4">1</text>
+    <circle cx="151.8" cy="0" r="13.9" fill="#D8B66A" fill-opacity="0.85" />
+    <text class="legend-label" x="170.7" y="4">4</text>
+    <circle cx="207.7" cy="0" r="18.0" fill="#D8B66A" fill-opacity="0.85" />
+    <text class="legend-label" x="230.7" y="4">8</text>
+    <circle cx="253.7" cy="0" r="4" fill="none" stroke="#D8B66A" stroke-width="1.5" />
+    <text class="legend-label" x="262.7" y="4">0 (boş halka)</text>
+  </g>
+
+  <!-- Izgara ve eksenler -->
+  <g id="grid-layer">
+    <line class="grid-line" x1="90" y1="515.6" x2="860" y2="515.6" />
+    <text class="axis-tick" x="80" y="519.6" text-anchor="end">200</text>
+    <line class="grid-line" x1="90" y1="454.7" x2="860" y2="454.7" />
+    <text class="axis-tick" x="80" y="458.7" text-anchor="end">250</text>
+    <line class="grid-line" x1="90" y1="393.8" x2="860" y2="393.8" />
+    <text class="axis-tick" x="80" y="397.8" text-anchor="end">300</text>
+    <line class="grid-line" x1="90" y1="332.8" x2="860" y2="332.8" />
+    <text class="axis-tick" x="80" y="336.8" text-anchor="end">350</text>
+    <line class="grid-line" x1="90" y1="271.9" x2="860" y2="271.9" />
+    <text class="axis-tick" x="80" y="275.9" text-anchor="end">400</text>
+    <line class="grid-line" x1="90" y1="210.9" x2="860" y2="210.9" />
+    <text class="axis-tick" x="80" y="214.9" text-anchor="end">450</text>
+    <line class="grid-line" x1="90" y1="150.0" x2="860" y2="150.0" />
+    <text class="axis-tick" x="80" y="154.0" text-anchor="end">500</text>
+    <line class="grid-line" x1="90.0" y1="150" x2="90.0" y2="540" />
+    <text class="axis-tick" x="90.0" y="558" text-anchor="middle">250</text>
+    <line class="grid-line" x1="244.0" y1="150" x2="244.0" y2="540" />
+    <text class="axis-tick" x="244.0" y="558" text-anchor="middle">350</text>
+    <line class="grid-line" x1="398.0" y1="150" x2="398.0" y2="540" />
+    <text class="axis-tick" x="398.0" y="558" text-anchor="middle">450</text>
+    <line class="grid-line" x1="552.0" y1="150" x2="552.0" y2="540" />
+    <text class="axis-tick" x="552.0" y="558" text-anchor="middle">550</text>
+    <line class="grid-line" x1="706.0" y1="150" x2="706.0" y2="540" />
+    <text class="axis-tick" x="706.0" y="558" text-anchor="middle">650</text>
+    <line class="grid-line" x1="860.0" y1="150" x2="860.0" y2="540" />
+    <text class="axis-tick" x="860.0" y="558" text-anchor="middle">750</text>
+    <line x1="90" y1="540" x2="860" y2="540" stroke="#7D8AA0" stroke-width="1" />
+    <text class="axis-title" x="475" y="584" text-anchor="middle">Toplam kelime sayısı</text>
+    <text class="axis-title" x="0" y="0" text-anchor="middle" transform="translate(38,345) rotate(-90)">Farklı anlamlı kelime</text>
+  </g>
+
+  <!-- Ortalama referans çizgileri -->
+  <g id="average-reference">
+    <line class="avg-line" x1="403.5" y1="150" x2="403.5" y2="540" />
+    <text class="avg-label" x="409.5" y="162">Ort. 454 kelime</text>
+    <line class="avg-line" x1="90" y1="403.1" x2="860" y2="403.1" />
+    <text class="avg-label" x="856" y="397.1" text-anchor="end">Ort. 292 farklı kelime</text>
+  </g>
+
+  <!-- Kalabalık bölgedeki masallar için kılavuz çizgileri (dairelerin altında kalır) -->
+  <g id="leader-lines">
+    <path class="leader-line" d="M233.2,494.9 L402.0,446.0 H427" />
+    <path class="leader-line" d="M205.5,499.8 L402.0,465.0 H427" />
+    <path class="leader-line" d="M159.3,509.5 L402.0,484.0 H427" />
+    <path class="leader-line" d="M171.6,512.0 L402.0,503.0 H427" />
+    <path class="leader-line" d="M137.7,515.6 L402.0,522.0 H427" />
+  </g>
+
+  <!-- Veri noktaları (büyükten küçüğe çizilir; küçükler üstte kalır) -->
+  <g id="bubble-group">
+    <g class="bubble-item" id="item-uc-turunclar">
+      <title>Üç Turunçlar (Büyülü): 583 kelime, 369 farklı kelime, 8 olumlu kelime</title>
+      <circle class="bubble" cx="602.8" cy="309.7" r="18.0" fill="#D8B66A" fill-opacity="0.88" stroke="#081326" stroke-width="2" />
+      <text class="bubble-label" x="578.8" y="305.7" text-anchor="end">Üç Turunçlar</text>
+      <text class="bubble-sub" x="578.8" y="319.7" text-anchor="end">Büyülü · 583 kelime</text>
+    </g>
+    <g class="bubble-item" id="item-tuz-kadar-sevgi">
+      <title>Tuz Kadar Sevgi (Değerler): 343 kelime, 217 farklı kelime, 6 olumlu kelime</title>
+      <circle class="bubble" cx="233.2" cy="494.9" r="16.1" fill="#D8B66A" fill-opacity="0.88" stroke="#081326" stroke-width="2" />
+      <text x="432" y="450.0"><tspan class="bubble-label">Tuz Kadar Sevgi</tspan><tspan class="bubble-sub" dx="6">Değerler · 343 kelime</tspan></text>
+    </g>
+    <g class="bubble-item" id="item-kirk-dost-masali">
+      <title>Kırk Dost Masalı (Değerler): 281 kelime, 200 farklı kelime, 5 olumlu kelime</title>
+      <circle class="bubble" cx="137.7" cy="515.6" r="15.1" fill="#D8B66A" fill-opacity="0.88" stroke="#081326" stroke-width="2" />
+      <text x="432" y="526.0"><tspan class="bubble-label">Kırk Dost Masalı</tspan><tspan class="bubble-sub" dx="6">Değerler · 281 kelime</tspan></text>
+    </g>
+    <g class="bubble-item" id="item-peri-kizi">
+      <title>Peri Kızı (Büyülü): 591 kelime, 345 farklı kelime, 3 olumlu kelime</title>
+      <circle class="bubble" cx="615.1" cy="338.9" r="12.6" fill="#D8B66A" fill-opacity="0.88" stroke="#081326" stroke-width="2" />
+      <text class="bubble-label" x="633.1" y="346.9" text-anchor="start">Peri Kızı</text>
+      <text class="bubble-sub" x="633.1" y="360.9" text-anchor="start">Büyülü · 591 kelime</text>
+    </g>
+    <g class="bubble-item" id="item-keloglan-ile-yilan-kopek-kedi-ve-balik">
+      <title>Keloğlan ile Yılan, Köpek, Kedi ve Balık (Macera): 646 kelime, 392 farklı kelime, 3 olumlu kelime</title>
+      <circle class="bubble" cx="699.8" cy="281.6" r="12.6" fill="#D8B66A" fill-opacity="0.88" stroke="#081326" stroke-width="2" />
+      <text class="bubble-label" x="699.8" y="249.6" text-anchor="middle">Keloğlan ile Yılan, Köpek, Kedi ve Balık</text>
+      <text class="bubble-sub" x="699.8" y="263.6" text-anchor="middle">Macera · 646 kelime</text>
+    </g>
+    <g class="bubble-item" id="item-keloglan-ve-altin-bulbul">
+      <title>Keloğlan ve Altın Bülbül (Macera): 440 kelime, 296 farklı kelime, 2 olumlu kelime</title>
+      <circle class="bubble" cx="382.6" cy="398.6" r="11.0" fill="#D8B66A" fill-opacity="0.88" stroke="#081326" stroke-width="2" />
+      <text class="bubble-label" x="368.6" y="376.6" text-anchor="end">Keloğlan ve Altın Bülbül</text>
+      <text class="bubble-sub" x="368.6" y="390.6" text-anchor="end">Macera · 440 kelime</text>
+    </g>
+    <g class="bubble-item" id="item-kirkinci-oda">
+      <title>Kırkıncı Oda (Gizem): 729 kelime, 483 farklı kelime, 2 olumlu kelime</title>
+      <circle class="bubble" cx="827.7" cy="170.7" r="11.0" fill="#D8B66A" fill-opacity="0.88" stroke="#081326" stroke-width="2" />
+      <text class="bubble-label" x="811.7" y="168.7" text-anchor="end">Kırkıncı Oda</text>
+      <text class="bubble-sub" x="811.7" y="182.7" text-anchor="end">Gizem · 729 kelime</text>
+    </g>
+    <g class="bubble-item" id="item-degirmenci-ile-tilki">
+      <title>Değirmenci ile Tilki (Zekâ): 325 kelime, 213 farklı kelime, 2 olumlu kelime</title>
+      <circle class="bubble" cx="205.5" cy="499.8" r="11.0" fill="#D8B66A" fill-opacity="0.88" stroke="#081326" stroke-width="2" />
+      <text x="432" y="469.0"><tspan class="bubble-label">Değirmenci ile Tilki</tspan><tspan class="bubble-sub" dx="6">Zekâ · 325 kelime</tspan></text>
+    </g>
+    <g class="bubble-item" id="item-nardaniye-hanim">
+      <title>Nardaniye Hanım (Büyülü): 303 kelime, 203 farklı kelime, 1 olumlu kelime</title>
+      <circle class="bubble" cx="171.6" cy="512.0" r="8.9" fill="#D8B66A" fill-opacity="0.88" stroke="#081326" stroke-width="2" />
+      <text x="432" y="507.0"><tspan class="bubble-label">Nardaniye Hanım</tspan><tspan class="bubble-sub" dx="6">Büyülü · 303 kelime</tspan></text>
+    </g>
+    <g class="bubble-item" id="item-ali-cengiz-oyunu">
+      <title>Ali Cengiz Oyunu (Zekâ): 295 kelime, 205 farklı kelime, 0 olumlu kelime</title>
+      <circle class="bubble" cx="159.3" cy="509.5" r="4" fill="#081326" stroke="#D8B66A" stroke-width="1.8" />
+      <text x="432" y="488.0"><tspan class="bubble-label">Ali Cengiz Oyunu</tspan><tspan class="bubble-sub" dx="6">Zekâ · 295 kelime</tspan></text>
+    </g>
+  </g>
+
+  <text id="source-note" class="note-text" x="40" y="618">Kaynak: Bir Varmış – Masal Atlası, Google Colab metin analizi (metinler: T.C. Kültür ve Turizm Bakanlığı e-kitap arşivi). Ham grafik: RAWGraphs 2.1 Bubble chart.</text>
+</svg>

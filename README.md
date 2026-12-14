@@ -50,7 +50,11 @@ style.css                                         → Harici CSS: renkler, galak
 script.js                                         → Harici JavaScript: masal verisi ve tüm etkileşimler, Wikipedia API
 masal_atlasi_10_masal_ve_genel_tam_analiz.ipynb   → Colab metin analizi
 masal_analiz_sonuclari.json                       → Analiz sonuçları
+svg-odevi/                                        → SVG kod manipülasyonu ödevi (RAWGraphs önce/sonra)
 ```
+
+## SVG kod manipülasyonu ödevi
+Colab analizindeki masal verisiyle RAWGraphs'ta baloncuk grafiği oluşturuldu, SVG çıktısı kod editöründe düzenlendi. Ayrıntılar: [`svg-odevi/README.md`](svg-odevi/README.md) · Canlı sayfa: https://ozgulidil4-lgtm.github.io/bir-varmis-masal-atlasi-final/svg-odevi/
 
 ## Harici CSS ve JS yapısı
 Vizede tek bir `index.html` dosyası olan site, **HTML, CSS ve JavaScript olmak üzere üç ayrı dosyaya** ayrıldı.
