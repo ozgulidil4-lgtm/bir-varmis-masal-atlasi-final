@@ -72,7 +72,7 @@ Vizede tek bir `index.html` dosyası olan site, **HTML, CSS ve JavaScript olmak 
 
 ## Çalıştırma
 1. Depoyu indirin ya da klonlayın.
-2. `index.html`, `style.css`, `script.js` ve `masal_analiz_sonuclari.json` dosyalarını **aynı klasörde** tutun.
+2. `index.html`, `style.css` ve `script.js` dosyalarını **aynı klasörde** tutun. (Analiz sonuçları `script.js` içine aktarıldığı için site çalışırken JSON dosyasını okumaz.)
 3. `index.html` dosyasını tarayıcıda açın. Kurulum gerekmez; yalnızca **Kültür Keşfi** (Wikipedia API) bölümü için internet bağlantısı gerekir.
 
 ## Vize sürümü
