@@ -12,14 +12,14 @@
     ☾ BİR VARMIŞ
    </div>
    <nav>
-    <a href="#" onclick="anaSayfa(false);return false">Ana Sayfa</a>
-    <a href="#atlas" onclick="bolumeGit('atlas');return false">Masal Atlası</a>
-    <a href="#kutuphanem" onclick="bolumeGit('kutuphanem');return false">Kütüphanem</a>
-    <a href="#analiz" onclick="bolumeGit('analiz');return false">Masal Analizi</a>
-    <a href="#kultur" onclick="bolumeGit('kultur');return false">Kültür Keşfi</a>
-    <a href="#kesif-atolyesi" onclick="bolumeGit('kesif-atolyesi');return false">Atölye</a>
-    <a href="#not-defterim" onclick="bolumeGit('not-defterim');return false">Not Defterim</a>
-    <a href="#kelime-mercegi" onclick="bolumeGit('kelime-mercegi');return false">Kelime Merceği</a>
+    <a href="#" data-anasayfa="false">Ana Sayfa</a>
+    <a href="#atlas" data-bolum="atlas">Masal Atlası</a>
+    <a href="#kutuphanem" data-bolum="kutuphanem">Kütüphanem</a>
+    <a href="#analiz" data-bolum="analiz">Masal Analizi</a>
+    <a href="#kultur" data-bolum="kultur">Kültür Keşfi</a>
+    <a href="#kesif-atolyesi" data-bolum="kesif-atolyesi">Atölye</a>
+    <a href="#not-defterim" data-bolum="not-defterim">Not Defterim</a>
+    <a href="#kelime-mercegi" data-bolum="kelime-mercegi">Kelime Merceği</a>
    </nav>
   </header>
   <div id="ana">
@@ -39,7 +39,7 @@
      <br/>
      Bir yıldız seç, hikâyenin kapısını arala.
     </p>
-    <button class="gold" onclick="document.getElementById('atlas').scrollIntoView()">
+    <button class="gold" data-kaydir="atlas">
      ATLASI KEŞFET ↓
     </button>
    </section>
@@ -53,24 +53,24 @@
     <p class="aciklama">
      Her yıldız başka bir hikâyeye açılır.
     </p>
-    <input aria-label="Masal ara" class="arama" id="arama" oninput="masallariGoster()" placeholder="Masal ara..."/>
+    <input aria-label="Masal ara" class="arama" id="arama" placeholder="Masal ara..."/>
     <div class="filtreler">
-     <button class="aktif" onclick="filtreSec('Hepsi',this)">
+     <button class="aktif" data-filtre="Hepsi">
       Tümü
      </button>
-     <button onclick="filtreSec('Macera',this)">
+     <button data-filtre="Macera">
       Macera
      </button>
-     <button onclick="filtreSec('Büyülü',this)">
+     <button data-filtre="Büyülü">
       Büyülü
      </button>
-     <button onclick="filtreSec('Gizem',this)">
+     <button data-filtre="Gizem">
       Gizem
      </button>
-     <button onclick="filtreSec('Değerler',this)">
+     <button data-filtre="Değerler">
       Değerler
      </button>
-     <button onclick="filtreSec('Zekâ',this)">
+     <button data-filtre="Zekâ">
       Zekâ
      </button>
     </div>
@@ -197,16 +197,16 @@
     <h2>Kültür Keşfi</h2>
     <p class="bolum-aciklama">Masallarda geçen kişi, kavram, yer ve kültürel ögeler hakkında ek bilgi keşfet. Sonuçlar Türkçe Wikipedia'nın REST API'si üzerinden anlık olarak alınır. Aynı servis, her masalın okuma sayfasındaki “Bu masalın kültür izleri” kutusunu da besler.</p>
     <div class="form-satir">
-     <input id="apiArama" type="search" placeholder="Örn. Keloğlan, Kaf Dağı, Türk halk edebiyatı" aria-label="Kültür konusu ara" onkeydown="if(event.key==='Enter')kulturAra()">
-     <button class="ana-buton" onclick="kulturAra()">Ara</button>
+     <input id="apiArama" type="search" placeholder="Örn. Keloğlan, Kaf Dağı, Türk halk edebiyatı" aria-label="Kültür konusu ara">
+     <button class="ana-buton" data-islem="kulturAra">Ara</button>
     </div>
     <div class="oneriler" aria-label="Önerilen aramalar">
      <span class="api-kaynak">Öneriler:</span>
-     <button class="aksiyon" onclick="oneriAra('Keloğlan')">Keloğlan</button>
-     <button class="aksiyon" onclick="oneriAra('Kaf Dağı')">Kaf Dağı</button>
-     <button class="aksiyon" onclick="oneriAra('Zümrüdüanka')">Zümrüdüanka</button>
-     <button class="aksiyon" onclick="oneriAra('Peri')">Peri</button>
-     <button class="aksiyon" onclick="oneriAra('Türk halk edebiyatı')">Türk halk edebiyatı</button>
+     <button class="aksiyon" data-oneri="Keloğlan">Keloğlan</button>
+     <button class="aksiyon" data-oneri="Kaf Dağı">Kaf Dağı</button>
+     <button class="aksiyon" data-oneri="Zümrüdüanka">Zümrüdüanka</button>
+     <button class="aksiyon" data-oneri="Peri">Peri</button>
+     <button class="aksiyon" data-oneri="Türk halk edebiyatı">Türk halk edebiyatı</button>
     </div>
     <div id="apiSonuc" class="liste" style="margin-top:18px"><div class="bos">Aramak istediğin konuyu yaz ve Ara'ya bas.</div></div>
     <details class="api-nasil">
@@ -221,24 +221,24 @@
     <p id="apiIstek" class="api-kaynak api-istek"></p>
    </section>
    <section class="yeni-bolum" id="kesif-atolyesi"><p class="eyebrow">BÖLÜM 05 / ETKİLEŞİMLİ KEŞİF</p><h2>Masal Keşif Atölyesi</h2><p class="bolum-aciklama">Günün masalını keşfet, rastgele bir yıldız seç ve okuma yolculuğundaki ilerlemeni takip et.</p><div class="atolye-grid">
-<article class="atolye-kart"><span class="atolye-ikon">☼</span><p class="eyebrow">BUGÜNÜN YILDIZI</p><h3 id="gunBaslik">Günün masalı</h3><p id="gunBilgi" class="bolum-aciklama"></p><button class="ana-buton" onclick="gununMasaliniAc()">Günün masalını oku</button></article>
-<article class="atolye-kart"><span class="atolye-ikon">✧</span><p class="eyebrow">ŞANSINI DENE</p><h3>Rastgele masal</h3><p class="bolum-aciklama">Atlasın içinden rastgele bir yıldız seç.</p><button class="ana-buton" onclick="rastgeleMasalAc()">Bana masal seç</button></article>
-<article class="atolye-kart"><span class="atolye-ikon">✎</span><p class="eyebrow">OKUMA GÜNLÜĞÜ</p><h3>Kendi notların</h3><p class="bolum-aciklama">Masallarla ilgili düşüncelerini kaydet.</p><button class="ana-buton" onclick="document.getElementById('not-defterim').scrollIntoView({behavior:'smooth'})">Not defterine git</button></article></div>
+<article class="atolye-kart"><span class="atolye-ikon">☼</span><p class="eyebrow">BUGÜNÜN YILDIZI</p><h3 id="gunBaslik">Günün masalı</h3><p id="gunBilgi" class="bolum-aciklama"></p><button class="ana-buton" data-islem="gununMasaliniAc">Günün masalını oku</button></article>
+<article class="atolye-kart"><span class="atolye-ikon">✧</span><p class="eyebrow">ŞANSINI DENE</p><h3>Rastgele masal</h3><p class="bolum-aciklama">Atlasın içinden rastgele bir yıldız seç.</p><button class="ana-buton" data-islem="rastgeleMasalAc">Bana masal seç</button></article>
+<article class="atolye-kart"><span class="atolye-ikon">✎</span><p class="eyebrow">OKUMA GÜNLÜĞÜ</p><h3>Kendi notların</h3><p class="bolum-aciklama">Masallarla ilgili düşüncelerini kaydet.</p><button class="ana-buton" data-kaydir="not-defterim">Not defterine git</button></article></div>
 <div class="hedef-panel"><div><p class="eyebrow">OKUMA YOLCULUĞUN</p><h3>Atlası tamamlama hedefi</h3><p class="bolum-aciklama">10 masalın tamamını okuyarak keşif haritanı tamamla.</p></div><div class="hedef-sayi"><strong id="ilerlemeYuzde">0%</strong><div id="ilerlemeMetni" style="font-size:12px">0 / 10 masal</div></div><div class="hedef-zemin"><div id="ilerlemeCubuk" class="hedef-dolgu"></div></div><div id="rozetler" class="rozetler"></div></div></section>
-<section class="yeni-bolum" id="not-defterim"><p class="eyebrow">BÖLÜM 06 / OKUR DEFTERİ</p><h2>Masal Not Defterim</h2><p class="bolum-aciklama">Seçtiğin masalın sende bıraktığı düşünceyi yaz. Notların bu tarayıcıda saklanır.</p><div class="not-form"><label for="notMasalSec">Masal seç</label><select id="notMasalSec"></select><label for="notMetni">Notun</label><textarea id="notMetni" rows="4" placeholder="Bu masalda aklımda kalan..."></textarea><button class="ana-buton" onclick="notKaydet()">Notumu kaydet</button></div><div id="notListesi"></div></section>
+<section class="yeni-bolum" id="not-defterim"><p class="eyebrow">BÖLÜM 06 / OKUR DEFTERİ</p><h2>Masal Not Defterim</h2><p class="bolum-aciklama">Seçtiğin masalın sende bıraktığı düşünceyi yaz. Notların bu tarayıcıda saklanır.</p><div class="not-form"><label for="notMasalSec">Masal seç</label><select id="notMasalSec"></select><label for="notMetni">Notun</label><textarea id="notMetni" rows="4" placeholder="Bu masalda aklımda kalan..."></textarea><button class="ana-buton" data-islem="notKaydet">Notumu kaydet</button></div><div id="notListesi"></div></section>
 
-<section class="yeni-bolum" id="kelime-mercegi"><p class="eyebrow">BÖLÜM 07 / METİNDE ARA</p><h2>Kelime Merceği</h2><p class="bolum-aciklama">Bir kelimenin hangi masalların metninde geçtiğini bul.</p><div class="form-satir"><input id="mercekKelime" type="search" placeholder="Örn. padişah, kardeş, orman"><button class="ana-buton" onclick="kelimeMercegiAra()">Masallarda bul</button></div><div id="mercekSonuc" class="liste"><div class="bos">Aradığın kelimeyi yaz.</div></div></section>
+<section class="yeni-bolum" id="kelime-mercegi"><p class="eyebrow">BÖLÜM 07 / METİNDE ARA</p><h2>Kelime Merceği</h2><p class="bolum-aciklama">Bir kelimenin hangi masalların metninde geçtiğini bul.</p><div class="form-satir"><input id="mercekKelime" type="search" placeholder="Örn. padişah, kardeş, orman"><button class="ana-buton" data-islem="kelimeMercegiAra">Masallarda bul</button></div><div id="mercekSonuc" class="liste"><div class="bos">Aradığın kelimeyi yaz.</div></div></section>
   </div>
   <section class="okuma" id="okuma">
-   <button class="geri" onclick="anaSayfa(true)">
+   <button class="geri" data-anasayfa="true">
     ← Masal Atlasına Dön
    </button>
    <div class="kitap">
     <div class="ayarlar">
-     <button onclick="yaziBoyutu(-2)">
+     <button data-yazi="-2">
       A−
      </button>
-     <button onclick="yaziBoyutu(2)">
+     <button data-yazi="2">
       A+
      </button>
     </div>
@@ -261,21 +261,21 @@
       <p id="quizSoru">Masalı bitirdiğinde üç kısa soruyla kendini dene.</p>
       <div id="quizSecenekler" class="quiz-secenekler"></div>
       <p id="quizGeribildirim" class="quiz-geribildirim"></p>
-      <button id="quizSonraki" class="ana-buton" onclick="quizSonrakiSoru()" style="display:none">Sonraki soru</button>
+      <button id="quizSonraki" class="ana-buton" data-islem="quizSonrakiSoru" style="display:none">Sonraki soru</button>
       <div id="quizSonuc" style="display:none"></div>
     </section>
     <hr/>
     <p class="kaynak" id="kaynak">
     </p>
     <div class="okuma-ek">
-     <button class="aksiyon" id="okumaFavori" onclick="favoriDegistir(aktifMasal)">☆ Favorilere ekle</button>
-     <button class="aksiyon" id="okumaOkundu" onclick="okunduIsaretle(aktifMasal)">Okundu olarak işaretle</button>
+     <button class="aksiyon" id="okumaFavori" data-islem="favoriDegistir">☆ Favorilere ekle</button>
+     <button class="aksiyon" id="okumaOkundu" data-islem="okunduIsaretle">Okundu olarak işaretle</button>
     </div>
     <div class="gecis">
-     <button onclick="digerMasal(-1)">
+     <button data-yon="-1">
       ← Önceki
      </button>
-     <button onclick="digerMasal(1)">
+     <button data-yon="1">
       Sonraki →
      </button>
     </div>
@@ -297,12 +297,12 @@
   </footer>
   <div id="masalOnizleme" class="onizleme-perde" role="dialog" aria-modal="true" aria-labelledby="onizlemeBaslik" style="display:none">
     <div class="onizleme-kutu">
-      <button class="onizleme-kapat" onclick="masalOnizlemeKapat()" aria-label="Kapat">×</button>
+      <button class="onizleme-kapat" data-islem="masalOnizlemeKapat" aria-label="Kapat">×</button>
       <div id="onizlemeYildiz" class="onizleme-yildiz">✦</div>
       <p id="onizlemeKategori" class="eyebrow"></p>
       <h2 id="onizlemeBaslik"></h2>
       <p id="onizlemeMetin"></p>
-      <div class="onizleme-dugme"><button class="ana-buton" id="onizlemeOku" onclick="onizlemedenOku()">Masalı keşfet</button></div>
+      <div class="onizleme-dugme"><button class="ana-buton" id="onizlemeOku" data-islem="onizlemedenOku">Masalı keşfet</button></div>
     </div>
   </div>
   <script src="script.js"></script>

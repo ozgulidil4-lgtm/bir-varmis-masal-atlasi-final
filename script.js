@@ -469,3 +469,60 @@ async function masalKulturAra(i, j, dugme){
 const oncekiMasalAcFinal = masalAc;
 masalAc = function(i){ oncekiMasalAcFinal(i); masalAnaliziniGoster(i); masalKulturunuGoster(i); };
 analizBolumunuCiz();
+
+
+/* ===== 5. bölüm: Olay dinleyicileri =====
+   index.html içindeki onclick / oninput / onkeydown nitelikleri kaldırıldı.
+   HTML'deki öğeler yalnızca data-* nitelikleriyle işaretlenir; hangi fonksiyonun
+   çalışacağına buradaki addEventListener kodları karar verir. */
+
+// data-islem="..." ile işaretlenen düğmeler ve çalıştırdıkları fonksiyonlar
+const islemler = {
+  kulturAra: () => kulturAra(),
+  gununMasaliniAc: () => gununMasaliniAc(),
+  rastgeleMasalAc: () => rastgeleMasalAc(),
+  notKaydet: () => notKaydet(),
+  kelimeMercegiAra: () => kelimeMercegiAra(),
+  quizSonrakiSoru: () => quizSonrakiSoru(),
+  favoriDegistir: () => favoriDegistir(aktifMasal),
+  okunduIsaretle: () => okunduIsaretle(aktifMasal),
+  masalOnizlemeKapat: () => masalOnizlemeKapat(),
+  onizlemedenOku: () => onizlemedenOku()
+};
+
+// Sayfadaki bütün tıklamaları tek bir dinleyici karşılar (olay delegasyonu)
+document.addEventListener('click', function (olay) {
+  const oge = olay.target.closest('[data-anasayfa], [data-bolum], [data-kaydir], [data-filtre], [data-oneri], [data-yazi], [data-yon], [data-islem]');
+  if (!oge) return;
+  const d = oge.dataset;
+
+  if (d.anasayfa !== undefined) {
+    olay.preventDefault();
+    anaSayfa(d.anasayfa === 'true');
+  } else if (d.bolum) {
+    olay.preventDefault();
+    bolumeGit(d.bolum);
+  } else if (d.kaydir) {
+    document.getElementById(d.kaydir).scrollIntoView({ behavior: 'smooth' });
+  } else if (d.filtre) {
+    filtreSec(d.filtre, oge);
+  } else if (d.oneri) {
+    oneriAra(d.oneri);
+  } else if (d.yazi) {
+    yaziBoyutu(Number(d.yazi));
+  } else if (d.yon) {
+    digerMasal(Number(d.yon));
+  } else if (d.islem && islemler[d.islem]) {
+    islemler[d.islem]();
+  }
+});
+
+// Masal arama kutusu: her harf yazıldığında liste süzülür
+document.getElementById('arama').addEventListener('input', function () {
+  masallariGoster();
+});
+
+// Kültür Keşfi arama kutusu: Enter tuşu aramayı başlatır
+document.getElementById('apiArama').addEventListener('keydown', function (olay) {
+  if (olay.key === 'Enter') kulturAra();
+});

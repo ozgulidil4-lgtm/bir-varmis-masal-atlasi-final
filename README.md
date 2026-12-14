@@ -69,6 +69,7 @@ Vizede tek bir `index.html` dosyası olan site, **HTML, CSS ve JavaScript olmak 
 - Stil dosyası `<head>` içinde `<link rel="stylesheet" href="style.css">` ile bağlanır.
 - Betik dosyası `</body>` kapanmadan hemen önce `<script src="script.js"></script>` ile bağlanır. Böylece betik çalıştığında sayfadaki bütün öğeler yüklenmiş olur.
 - Sayfadaki 12 stil bloğu `style.css` içinde, 4 betik bloğu `script.js` içinde aynı sırayla ve yorum satırlarıyla ayrılmış bölümler hâlinde durur. Sıra korunduğu için sonraki kurallar öncekileri yine aynı şekilde geçersiz kılar.
+- HTML'deki `onclick`, `oninput` ve `onkeydown` nitelikleri de kaldırıldı. Düğmeler yalnızca `data-*` nitelikleriyle işaretlenir (örneğin `data-filtre="Macera"`, `data-yazi="2"`); hangi fonksiyonun çalışacağına `script.js` sonundaki `addEventListener` kodları karar verir. Böylece `index.html` içinde hiç JavaScript kodu kalmaz.
 
 ## Çalıştırma
 1. Depoyu indirin ya da klonlayın.
