@@ -6,7 +6,13 @@ Bu klasör, vize sonrasında yaptığım ders içi uygulamaların ve ödevlerin 
 
 Vize öncesindeki 1–6. haftaların çalışmaları vize deposunda yer alır: https://github.com/ozgulidil4-lgtm/bir-varmis-masal-atlasi . Bu klasör **8. haftadan** itibaren yapılan çalışmaları içerir.
 
-## Vize sonrası ödevler (8. haftadan itibaren)
+## Haftalık ders içi çalışmalar
+
+| Hafta | Çalışma | Görseller |
+|---|---|---|
+| 8 | **Diziden Renkleri Kutulara Ver** (CodePen): Beş renk kodunu bir dizide (`colors`) tuttum. "Kutuları Oluştur" düğmesine `addEventListener` ile tıklama olayı bağladım; `for` döngüsü dizideki her renk için `createElement("div")` ile bir kutu oluşturup arka plan rengini veriyor. Her tıklamada `innerHTML = ""` ile eski kutular temizleniyor. "Kutuları Kapat" düğmesi kutuları kaldırıyor. HTML, CSS ve JS ayrı alanlarda; betik `<script src="script.js">` ile bağlı. | [`hafta-8/`](hafta-8/) |
+
+## Vize sonrası ödevler
 
 | Ödev | Çalışma | Görseller | Proje klasörü |
 |---|---|---|---|
