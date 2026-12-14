@@ -8,7 +8,7 @@ Türk halk masallarını bir galaksi haritası üzerinde yıldızlar olarak suna
 
 ## Final projesinde neler var?
 
-### 1. Web sitesi (`index.html`)
+### 1. Web sitesi (`index.html` + `style.css` + `script.js`)
 - **Galaksi haritası:** 10 masal, haritada farklı boyutlarda gezegen/yıldız olarak yer alır.
 - **Kütüphanem:** Masalları arama, kategoriye göre süzme, okuma ekranı, yazı boyutu ayarı, önceki/sonraki masala geçiş.
 - **Masalların Kelime Evreni:** Colab analizinin sonuçları (sık kelimeler, kelime çiftleri, TF-IDF anahtar kelimeleri, duygu eğilimi, uzunluk karşılaştırması) sitede görselleştirilir.
@@ -45,10 +45,32 @@ Keloğlan ve Altın Bülbül · Üç Turunçlar · Kırkıncı Oda · Nardaniye 
 
 ## Dosyalar
 ```
-index.html                                        → Final web sitesi
+index.html                                        → Sayfanın HTML yapısı ve içeriği
+style.css                                         → Harici CSS: renkler, galaksi haritası, yerleşim, mobil uyum
+script.js                                         → Harici JavaScript: masal verisi ve tüm etkileşimler, Wikipedia API
 masal_atlasi_10_masal_ve_genel_tam_analiz.ipynb   → Colab metin analizi
 masal_analiz_sonuclari.json                       → Analiz sonuçları
 ```
+
+## Harici CSS ve JS yapısı
+Vizede tek bir `index.html` dosyası olan site, **HTML, CSS ve JavaScript olmak üzere üç ayrı dosyaya** ayrıldı.
+
+- `index.html` içinde iç `<style>` ya da iç `<script>` bloğu yoktur.
+- Stil dosyası `<head>` içinde `<link rel="stylesheet" href="style.css">` ile bağlanır.
+- Betik dosyası `</body>` kapanmadan hemen önce `<script src="script.js"></script>` ile bağlanır. Böylece betik çalıştığında sayfadaki bütün öğeler yüklenmiş olur.
+- Sayfadaki 12 stil bloğu `style.css` içinde, 4 betik bloğu `script.js` içinde aynı sırayla ve yorum satırlarıyla ayrılmış bölümler hâlinde durur. Sıra korunduğu için sonraki kurallar öncekileri yine aynı şekilde geçersiz kılar.
+
+## Çalıştırma
+1. Depoyu indirin ya da klonlayın.
+2. `index.html`, `style.css`, `script.js` ve `masal_analiz_sonuclari.json` dosyalarını **aynı klasörde** tutun.
+3. `index.html` dosyasını tarayıcıda açın. Kurulum gerekmez; yalnızca **Kültür Keşfi** (Wikipedia API) bölümü için internet bağlantısı gerekir.
+
+## Gereksinim kontrolü (External CSS ve JS ödevi)
+- [x] HTML, CSS ve JavaScript üç ayrı dosyada (`index.html`, `style.css`, `script.js`)
+- [x] CSS harici dosya olarak bağlı
+- [x] JavaScript harici dosya olarak bağlı
+- [x] Site ayrıştırmadan önceki hâliyle aynı görünür ve aynı çalışır
+- [x] Depo herkese açık, GitHub Pages ile yayında
 
 ## Vize sürümü
 Vizede teslim edilen ilk sürüm ayrı bir depoda: https://github.com/ozgulidil4-lgtm/bir-varmis-masal-atlasi
