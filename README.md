@@ -63,7 +63,16 @@ Dönem içindeki iki ödev, birbirine karışmasın diye ayrı klasörlerde duru
 | 1. External CSS ve JS ile Projenizi Yapılandırma | [`odev-1-external-css-js/`](odev-1-external-css-js/) | https://ozgulidil4-lgtm.github.io/bir-varmis-masal-atlasi-final/odev-1-external-css-js/index.html |
 | 2. SVG Kod Manipülasyonu (RAWGraphs önce/sonra) | [`odev-2-svg-manipulasyonu/`](odev-2-svg-manipulasyonu/) | https://ozgulidil4-lgtm.github.io/bir-varmis-masal-atlasi-final/odev-2-svg-manipulasyonu/index.html |
 
-Vize sonrasındaki (8. haftadan itibaren) ders içi uygulamalar ve ödevlerin ekran görüntüleri: [`haftalik-calismalar/`](haftalik-calismalar/)
+## Haftalık çalışmalar
+Vize sonrasındaki ders içi uygulamalar ve ödevlerin ekran görüntüleri [`haftalik-calismalar/`](haftalik-calismalar/) klasöründedir. Vize öncesi 1–6. haftalar vize deposundadır.
+
+| Klasör | Çalışma |
+|---|---|
+| `hafta-8/` | Diziden Renkleri Kutulara Ver (CodePen): renk dizisi, `for` döngüsü ve `createElement` ile kutu oluşturma, `addEventListener` |
+| `hafta-9/` | Canvas ile üretken çizim (CodePen): rastgele yarım daireler, `fillText` ile kelimeler, `translate` / `rotate` ile döndürme |
+| `hafta-11/` | Space Explorer (CodePen): NASA API'lerinden görsel çekme ve arama · Haber verisi analizi (Colab): Google News RSS, `pandas`, kaynak ve tarih grafikleri, kelime bulutu |
+| `odev-1-external-css-js/` | 1. ödevin ekran görüntüleri |
+| `odev-2-svg-manipulasyonu/` | 2. ödevin ekran görüntüleri |
 
 ## Harici CSS ve JS yapısı
 Vizede tek bir `index.html` dosyası olan site, **HTML, CSS ve JavaScript olmak üzere üç ayrı dosyaya** ayrıldı.
