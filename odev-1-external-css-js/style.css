@@ -1,0 +1,791 @@
+/* Bir Varmış — Masal Atlası | Harici stil dosyası (style.css)
+   index.html içindeki <style> blokları buraya, sayfadaki sırasıyla taşındı. */
+
+/* ===== 1. bölüm ===== */
+   *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#081326;color:#f4ebdd;font-family:Arial,sans-serif;background-image:radial-gradient(circle at 20% 30%,#d8b66a 1px,transparent 2px),radial-gradient(circle at 75% 65%,#c9d2df 1px,transparent 2px);background-size:130px 130px,190px 190px}button{cursor:pointer}header{padding:24px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #334763}.logo{font:24px Georgia,serif;color:#d8b66a;letter-spacing:2px}nav a{color:#f4ebdd;text-decoration:none;margin-left:22px}.hero{text-align:center;padding:95px 20px 90px;background:radial-gradient(ellipse,#213b61,transparent 70%)}.eyebrow{color:#d8b66a;letter-spacing:3px;font-size:12px}.hero h1{font:normal clamp(38px,5vw,62px)/1.2 Georgia,serif}.hero h1 em{color:#d8b66a}.hero p,.aciklama{color:#c9d2df;line-height:1.8}.gold{background:#d8b66a;color:#081326;border:0;border-radius:30px;padding:14px 28px;font-weight:bold}.atlas{max-width:1200px;margin:auto;padding:55px 20px 85px;text-align:center}.atlas h2{font:normal 44px Georgia,serif;color:#d8b66a}.arama{margin:25px 0 15px;width:80%;max-width:390px;padding:14px 20px;border:1px solid #d8b66a;border-radius:30px;background:#152a49;color:white}.filtreler{margin-bottom:30px}.filtreler button{background:#152a49;color:#f4ebdd;border:1px solid #71829a;padding:10px 15px;margin:4px;border-radius:20px}.filtreler button.aktif,.filtreler button:hover{background:#d8b66a;color:#081326}.galaksi{position:relative;height:850px;border:1px solid #415779;border-radius:25px;overflow:hidden;background:radial-gradient(ellipse at center,#294c7a 0%,#152c4c 35%,#071326 85%)}.galaksi:before{content:'';position:absolute;inset:0;background-image:radial-gradient(circle,#d8b66a 1px,transparent 2px),radial-gradient(circle,#c9d2df 1px,transparent 2px);background-size:95px 115px,155px 145px;opacity:.7;pointer-events:none}.yollar{position:absolute;width:100%;height:100%;inset:0;pointer-events:none}.yollar line{stroke:#d8b66a;stroke-width:.12;stroke-dasharray:.5 .7;opacity:.65}.merkez{position:absolute;top:51%;left:50%;transform:translate(-50%,-50%);width:215px;height:215px;border:1px solid #d8b66a;border-radius:50%;background:radial-gradient(circle,#365d8e,#1b365c 55%,#0c203b);box-shadow:0 0 65px #d8b66a44;display:flex;align-items:center;justify-content:center;flex-direction:column;pointer-events:none}.merkez:before,.merkez:after{content:'';position:absolute;border-radius:50%;border:1px dashed #c9d2df55;width:270px;height:270px}.merkez:after{width:320px;height:320px;border:1px solid #d8b66a33}.merkez .ay{font-size:65px;color:#d8b66a}.merkez p{font:14px Georgia,serif;letter-spacing:3px}.masal{position:absolute;transform:translate(-50%,-50%);width:165px;text-align:center;cursor:pointer;padding:8px 4px;border-radius:15px;background:transparent;color:inherit;border:0}.masal:hover,.masal:focus-visible{background:#203b5c99;outline:1px solid #d8b66a}.sembol{width:75px;height:75px;margin:0 auto 10px;border:1px solid #d8b66a;border-radius:50%;background:#172e50;color:#d8b66a;box-shadow:0 0 18px #d8b66a55;display:flex;align-items:center;justify-content:center;font-size:29px;white-space:nowrap}.masal h3{font:normal 15px/1.35 Georgia,serif;margin:0}.masal small{display:block;color:#c9d2df;margin-top:5px}.mesaj{display:none;margin:25px;color:#f4ebdd}.okuma{display:none;max-width:880px;margin:45px auto;padding:20px}.geri{color:#d8b66a;background:transparent;border:0;font-size:15px;margin-bottom:20px}.kitap{background:#f4ebdd;color:#172e50;padding:55px 9%;border-radius:15px;line-height:1.9}.kitap h2{font:normal 40px/1.2 Georgia,serif;text-align:center}.kategori{text-align:center;color:#a46c4b;letter-spacing:2px}.kitap-sembol{text-align:center;color:#a46c4b;font-size:48px}.ayarlar{text-align:right}.ayarlar button,.gecis button{background:#172e50;color:white;border:0;border-radius:6px;padding:9px 13px}.metin{font:18px/1.9 Georgia,serif;white-space:pre-line}.kaynak{color:#56677a;font-size:13px}.gecis{display:flex;justify-content:space-between;margin-top:25px;gap:15px}footer{text-align:center;padding:35px;border-top:1px solid #334763;color:#c9d2df;font-size:13px}footer a{color:#d8b66a}@media(max-width:800px){header{flex-direction:column;gap:15px}.galaksi{height:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;padding:30px 15px}.yollar,.merkez{display:none}#masalAlani{display:contents}.masal{position:relative;left:auto!important;top:auto!important;transform:none;width:100%;padding:15px 5px}.kitap{padding:30px 22px}.kitap h2{font-size:30px}}@media(max-width:420px){.galaksi{grid-template-columns:1fr}}
+  
+/* FINAL GELİŞTİRMELERİ */
+:root{--altin:#d8b66a;--krem:#f4ebdd;--lacivert:#081326;--panel:#102541;--soluk:#c9d2df}
+nav{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px}
+nav a{font-size:13px;margin:0;padding:8px 10px;border-radius:20px}
+nav a:hover{background:#d8b66a;color:#081326}
+.yeni-bolum{scroll-margin-top:25px;max-width:1150px;margin:0 auto 65px;padding:35px 22px;border:1px solid #334763;border-radius:22px;background:linear-gradient(145deg,#102541dd,#0b1b32ee);text-align:left}
+.yeni-bolum h2{font:normal 34px Georgia,serif;color:var(--altin);margin:8px 0 12px}
+.bolum-aciklama{color:var(--soluk);line-height:1.7;margin:0 0 22px}
+.ozet-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ozet-kart,.masal-kart,.api-sonuc{background:#172f50;border:1px solid #3b5576;border-radius:15px;padding:17px}
+.ozet-kart strong{display:block;font:30px Georgia,serif;color:var(--altin);margin-bottom:5px}
+.ozet-kart span{color:var(--soluk);font-size:13px}
+.aksiyon{border:1px solid var(--altin);background:transparent;color:var(--krem);padding:9px 14px;border-radius:22px;margin:4px}
+.aksiyon:hover,.aksiyon.secili{background:var(--altin);color:var(--lacivert)}
+.masal-kartlar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.masal-kart h3{font:19px Georgia,serif;color:var(--krem);margin:7px 0}
+.masal-kart p{color:var(--soluk);font-size:13px;line-height:1.5}
+.kart-ust{display:flex;justify-content:space-between;align-items:center;color:var(--altin)}
+.kart-aksiyon{display:flex;flex-wrap:wrap;gap:5px;margin-top:10px}
+.kart-aksiyon button{font-size:12px;padding:7px 10px}
+.form-satir{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+.form-satir input{flex:1;min-width:200px;padding:12px 15px;border:1px solid #71829a;border-radius:24px;background:#081326;color:white}
+.form-satir button,.ana-buton{border:0;background:var(--altin);color:var(--lacivert);padding:12px 18px;border-radius:24px;font-weight:bold}
+.liste{display:grid;gap:10px}
+.liste-satir{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;background:#172f50;border-radius:12px;color:var(--krem)}
+.liste-satir small{color:var(--soluk)}
+.bos{color:var(--soluk);padding:18px;border:1px dashed #526985;border-radius:12px}
+.bars{display:grid;gap:10px;margin-top:18px}
+.bar-satir{display:grid;grid-template-columns:minmax(100px,180px) 1fr 34px;gap:10px;align-items:center;font-size:13px}
+.bar-zemin{height:12px;border-radius:20px;background:#263f60;overflow:hidden}
+.bar-dolgu{height:100%;background:linear-gradient(90deg,#a77b39,#e7ce91);border-radius:20px}
+.api-kaynak{color:#aebdd0;font-size:12px;line-height:1.6}
+.etiket{display:inline-block;border:1px solid #8c7548;color:#e5ca8c;border-radius:20px;padding:5px 10px;font-size:12px;margin:3px}
+.okuma-ek{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}
+@media(max-width:800px){nav{justify-content:center}.ozet-grid,.masal-kartlar{grid-template-columns:repeat(2,minmax(0,1fr))}.yeni-bolum{margin:0 12px 35px}}
+@media(max-width:520px){.ozet-grid,.masal-kartlar{grid-template-columns:1fr}.yeni-bolum h2{font-size:28px}.bar-satir{grid-template-columns:90px 1fr 25px}}
+
+   
+
+/* ===== 2. bölüm ===== */
+.atolye-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0}.atolye-kart,.hedef-panel,.quiz-kart{background:rgba(18,38,66,.82);border:1px solid #344967;border-radius:18px;padding:22px}.atolye-ikon{font-size:30px;color:#d8b66a}.atolye-kart h3,.hedef-panel h3,.quiz-kart h3{font:22px Georgia,serif;color:#f4ebdd}.hedef-panel{margin-top:20px;display:grid;grid-template-columns:1fr auto;gap:12px}.hedef-sayi{color:#d8b66a;font:30px Georgia,serif}.hedef-zemin{grid-column:1/-1;height:10px;background:#263b56;border-radius:20px;overflow:hidden}.hedef-dolgu{height:100%;width:0;background:#d8b66a}.rozetler{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap}.rozet{border:1px solid #8c7952;color:#e5ca8c;border-radius:20px;padding:7px 12px;font-size:12px}.rozet.kilitli{opacity:.3}.not-form{max-width:700px;display:grid;gap:10px;margin:18px 0}.not-form label{color:#e5ca8c}.not-form select,.not-form textarea{background:#101f35;color:#f4ebdd;border:1px solid #52647c;border-radius:10px;padding:12px;font:inherit}.not-kart,.mercek-satir{padding:15px;margin:10px 0;background:#10213a;border:1px solid #344967;border-radius:12px}.not-kart h4,.mercek-satir strong{color:#e5ca8c;margin:0}.not-kart p{white-space:pre-wrap;line-height:1.6}.not-kart button,.quiz-secenek{background:#142943;border:1px solid #52647c;color:#f4ebdd;padding:10px;border-radius:9px}.quiz-ust{display:flex;justify-content:space-between;color:#d8b66a}.quiz-secenekler{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}.quiz-secenek{cursor:pointer;text-align:left}.quiz-secenek.dogru{border-color:#78b58a}.quiz-secenek.yanlis{border-color:#c77e78}.quiz-geribildirim{min-height:28px;color:#d8b66a}@media(max-width:760px){.atolye-grid{grid-template-columns:1fr}.quiz-secenekler{grid-template-columns:1fr}}
+
+/* ===== 3. bölüm: yalniz-harita-guncellemesi ===== */
+/* Yalnızca atlas haritası güncellenir. Sitenin geri kalan eski lacivert-altın tasarımı korunur. */
+.galaksi{
+ position:relative;
+ isolation:isolate;
+ overflow:hidden;
+}
+.galaksi:before{
+ background-image:
+  radial-gradient(ellipse at 50% 50%,rgba(69,104,151,.18),transparent 44%),
+  radial-gradient(circle,#d8b66a 1px,transparent 2px),
+  radial-gradient(circle,#c9d2df 1px,transparent 2px);
+ background-size:auto,145px 135px,190px 175px;
+ opacity:.55;
+}
+.yollar{z-index:1;opacity:.48}
+.yollar line{stroke:#d8b66a;stroke-width:.1;stroke-dasharray:.35 .85;opacity:.48}
+
+/* Merkezde güneş: parlak fotosfer, korona ve ışık halkası */
+.merkez{
+ z-index:4;
+ width:178px;height:178px;
+ border:0;
+ border-radius:50%;
+ background:
+  radial-gradient(circle at 50% 50%,transparent 0 46%,rgba(255,190,79,.15) 47% 53%,transparent 66%),
+  radial-gradient(circle at 50% 50%,#fff8d7 0%,#ffe7a0 8%,#ffc34f 20%,#f28b28 38%,#b94d1d 54%,#263c60 72%);
+ box-shadow:0 0 18px #ffd66c,0 0 45px #ffae3e99,0 0 90px #f58a2f66,0 0 145px #e8a44b33;
+}
+.merkez:before,.merkez:after{
+ content:"";position:absolute;border-radius:50%;pointer-events:none;
+ border:1px solid rgba(244,204,126,.55);
+ width:225px;height:225px;
+ box-shadow:0 0 0 13px rgba(216,182,106,.07),0 0 30px rgba(255,187,76,.18);
+}
+.merkez:after{
+ width:280px;height:280px;border:1px dashed rgba(216,182,106,.4);
+ box-shadow:0 0 0 15px rgba(216,182,106,.035);
+}
+.merkez .ay{
+ font-size:44px;line-height:1;color:#fff4c7;
+ text-shadow:0 0 10px #fff,0 0 24px #ffe08b,0 0 42px #ffae42;
+ margin-bottom:9px;
+}
+.merkez p{
+ color:#fff2d1;font-size:10px;letter-spacing:2.5px;
+ text-shadow:0 1px 5px #60300e;
+}
+
+/* Gezegenler bağımsız dekoratif cisimlerdir; konumları masal yıldızlarının alanına girmez. */
+.gezegenler-katmani{position:absolute;inset:0;z-index:2;pointer-events:none}
+.gezegen{
+ position:absolute;display:block;border-radius:50%;
+ filter:drop-shadow(0 4px 9px rgba(0,0,0,.5));
+}
+.gezegen i{
+ position:absolute;inset:0;display:block;border-radius:50%;overflow:hidden;
+ box-shadow:inset -12px -8px 17px rgba(0,0,0,.62),inset 4px 3px 9px rgba(255,255,255,.48),0 0 14px rgba(193,177,145,.22);
+}
+.gezegen b{
+ position:absolute;left:50%;top:calc(100% + 7px);transform:translateX(-50%);
+ color:#d8cba9;font:8px Arial,sans-serif;letter-spacing:1px;white-space:nowrap;
+ text-shadow:0 1px 5px #000;
+}
+/* Merkür: küçük, gri ve kraterli */
+.p-merkur{width:24px;height:24px;left:5.5%;top:7%}
+.p-merkur i{background:
+ radial-gradient(circle at 27% 30%,#56534e 0 4%,transparent 5%),
+ radial-gradient(circle at 65% 58%,#4e4b48 0 6%,transparent 7%),
+ radial-gradient(circle at 42% 75%,#aaa49a 0 4%,transparent 5%),
+ radial-gradient(circle at 32% 25%,#e2ddd2 0%,#a9a49b 36%,#77746e 66%,#393d46 100%)}
+/* Venüs: yoğun sarı-krem bulut katmanları */
+.p-venus{width:38px;height:38px;right:5%;top:7%}
+.p-venus i{background:
+ repeating-linear-gradient(155deg,transparent 0 5px,rgba(255,239,193,.65) 6px 8px,rgba(160,111,65,.25) 9px 11px),
+ radial-gradient(circle at 30% 25%,#fff1c9 0%,#e6c58a 38%,#ad8259 75%,#51404a 100%)}
+/* Dünya: mavi okyanus, yeşil kıtalar ve beyaz bulut kıvrımları */
+.p-dunya{width:44px;height:44px;left:5%;bottom:8%}
+.p-dunya i{background:
+ radial-gradient(ellipse at 34% 38%,#70a95b 0 12%,transparent 13%),
+ radial-gradient(ellipse at 68% 62%,#8ab66b 0 13%,transparent 14%),
+ radial-gradient(ellipse at 48% 20%,rgba(255,255,255,.85) 0 5%,transparent 16%),
+ radial-gradient(ellipse at 30% 70%,rgba(255,255,255,.7) 0 4%,transparent 14%),
+ radial-gradient(circle at 30% 25%,#c8efff 0%,#3c9bd4 38%,#14517e 76%,#071b3b 100%)}
+/* Mars: pas kırmızısı ve koyu yüzey lekeleri */
+.p-mars{width:30px;height:30px;right:5%;bottom:8%}
+.p-mars i{background:
+ radial-gradient(ellipse at 65% 58%,#713c35 0 13%,transparent 14%),
+ radial-gradient(circle at 27% 25%,#f0b18a 0%,#c86b4c 38%,#9b4739 72%,#3c2633 100%)}
+/* Jüpiter: büyük gaz devi, katmanlı bulut bantları ve fırtına lekesi */
+.p-jupiter{width:94px;height:94px;right:4%;top:43%}
+.p-jupiter i{background:
+ radial-gradient(ellipse at 66% 59%,#9b4c32 0 7%,#d18a62 8% 10%,transparent 11%),
+ repeating-linear-gradient(0deg,#8e5b45 0 7px,#d5b88e 8px 14px,#f0dfbb 15px 20px,#b27d5d 21px 25px,#e6cda0 26px 31px),
+ radial-gradient(circle at 32% 23%,#f6e5c3,#b98d6b)}
+/* Satürn: krem-altın gaz devi ve belirgin, eğimli halkalar */
+.p-saturn{width:68px;height:68px;left:4%;top:43%}
+.p-saturn i{background:
+ repeating-linear-gradient(0deg,#a9825d 0 7px,#e4d0a5 8px 14px,#c3a078 15px 19px),
+ radial-gradient(circle at 32% 25%,#fff0c9,#c8a77b 52%,#6c4c43 100%)}
+.p-saturn:before{
+ content:"";position:absolute;z-index:2;left:-33%;top:30%;width:166%;height:42%;
+ border:7px solid #c7aa7b;border-left-color:#f2dfb6;border-right-color:#89745f;
+ border-radius:50%;transform:rotate(-22deg);
+ box-shadow:0 0 5px rgba(238,211,160,.5);
+}
+/* Uranüs: açık mavi-yeşil buz devi */
+.p-uranus{width:42px;height:42px;right:19%;bottom:6%}
+.p-uranus i{background:
+ radial-gradient(circle at 30% 25%,#edffff 0%,#a5e5e4 20%,#61bfc5 53%,#276d88 100%)}
+.p-uranus:before{
+ content:"";position:absolute;z-index:2;left:-20%;top:39%;width:140%;height:24%;
+ border:3px solid rgba(172,225,225,.65);border-radius:50%;transform:rotate(22deg)
+}
+/* Neptün: koyu, doygun mavi */
+.p-neptun{width:39px;height:39px;left:21%;bottom:5%}
+.p-neptun i{background:
+ radial-gradient(ellipse at 64% 58%,rgba(180,220,255,.65) 0 5%,transparent 20%),
+ radial-gradient(circle at 30% 24%,#9ed7ff 0%,#347ac8 38%,#174078 72%,#09172f 100%)}
+
+/* Masal yıldızları: eski altın çizgi ve tipografi korunur, yalnızca formu yıldız ışığı olur. */
+.masal{
+ z-index:5;width:154px;min-height:125px;padding:5px 2px;
+ background:transparent;
+}
+.masal:hover,.masal:focus-visible{background:rgba(18,39,68,.35);outline:1px solid #d8b66a66}
+.masal .sembol{
+ width:47px;height:47px;margin:0 auto 10px;
+ border:0;border-radius:0;background:var(--story-star,#fff0b8);
+ clip-path:polygon(50% 0%,59% 35%,95% 15%,70% 47%,100% 56%,66% 65%,82% 100%,50% 77%,18% 100%,34% 65%,0 56%,30% 47%,5% 15%,41% 35%);
+ color:#13233d;font-size:18px;
+ box-shadow:none;
+ filter:drop-shadow(0 0 4px var(--story-star)) drop-shadow(0 0 10px var(--story-star)) drop-shadow(0 0 22px var(--story-star));
+}
+.masal:nth-child(1){--story-star:#b8e8ff}
+.masal:nth-child(2){--story-star:#fff1bd}
+.masal:nth-child(3){--story-star:#ffd18b}
+.masal:nth-child(4){--story-star:#ffb28b}
+.masal:nth-child(5){--story-star:#f1a4a4}
+.masal:nth-child(6){--story-star:#c9b9ff}
+.masal:nth-child(7){--story-star:#e8f5ff}
+.masal:nth-child(8){--story-star:#ffc98d}
+.masal:nth-child(9){--story-star:#a9d9ff}
+.masal:nth-child(10){--story-star:#ffe3a1}
+.masal h3{font-size:14px;line-height:1.3;text-shadow:0 1px 5px #071326}
+.masal small{font-size:10px;text-shadow:0 1px 5px #071326}
+@media(max-width:800px){
+ .gezegenler-katmani{display:none}
+ .galaksi{height:auto;min-height:0;padding:20px 8px}
+ .yollar,.merkez{display:none}
+ #masalAlani{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;height:auto;padding:10px}
+ .masal{position:relative;left:auto!important;top:auto!important;transform:none;width:100%;min-height:115px;background:rgba(13,31,55,.4);border:1px solid #d8b66a33;border-radius:12px}
+}
+@media(max-width:440px){#masalAlani{grid-template-columns:1fr}}
+
+/* ===== 4. bölüm: yildiz-konum-duzeltmesi ===== */
+.galaksi{position:relative;isolation:isolate;overflow:hidden}
+#masalAlani{position:absolute;inset:0;width:100%;height:100%;z-index:5;pointer-events:none}
+#masalAlani .masal{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:145px;min-height:128px;padding:4px 2px;pointer-events:auto;z-index:6}
+#masalAlani .masal:hover,#masalAlani .masal:focus-visible{transform:translate(-50%,-50%) scale(1.07);z-index:12}
+#masalAlani .masal .sembol{width:43px;height:43px;margin:0 auto 8px}
+#masalAlani .masal h3{font-size:13px;line-height:1.25;max-width:145px;margin:0 auto 4px}
+#masalAlani .masal small{font-size:9px;display:block}
+#masalAlani .masal div[style*="color"]{font-size:9px;line-height:1.2}
+.gezegenler-katmani{z-index:2}
+/* Gezegenleri kenarlara al: masal yıldızlarının ve başlıklarının alanına girmezler. */
+.p-merkur{left:2.5%;top:5%}
+.p-venus{right:2.5%;top:5%}
+.p-dunya{left:2.5%;bottom:5%}
+.p-mars{right:2.5%;bottom:5%}
+.p-saturn{left:3%;top:42%;width:54px;height:54px}
+.p-jupiter{right:3%;top:42%;width:78px;height:78px}
+.p-neptun{left:21%;bottom:3%;width:34px;height:34px}
+.p-uranus{right:20%;bottom:3%;width:40px;height:40px}
+/* Give every story point a clear footprint and keep the central Sun unobstructed. */
+.merkez{z-index:4;pointer-events:none}
+@media(max-width:800px){
+ #masalAlani{position:relative;inset:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;height:auto;padding:14px;pointer-events:auto}
+ #masalAlani .masal{position:relative;left:auto!important;top:auto!important;transform:none;width:100%;min-height:112px;background:rgba(13,31,55,.42);border:1px solid #d8b66a33;border-radius:12px}
+ #masalAlani .masal:hover{transform:translateY(-3px)}
+ .gezegenler-katmani,.yollar,.merkez{display:none}
+}
+@media(max-width:440px){#masalAlani{grid-template-columns:1fr}}
+
+/* ===== 5. bölüm: gezegen-boyutlari-ve-gercek-yildizlar ===== */
+/* Gezegen adlari kaldirildi; caplar Gunes Sistemi oranlarina yaklastirildi.
+   Olcek sunum icin sikistirilmistir, boyut sirasi gercek oranlari izler. */
+.gezegen b{display:none!important}
+.p-merkur{width:15px!important;height:15px!important;left:5.5%;top:7%}
+.p-venus{width:35px!important;height:35px!important;right:5%;top:7%}
+.p-dunya{width:38px!important;height:38px!important;left:5%;bottom:8%}
+.p-mars{width:20px!important;height:20px!important;right:5%;bottom:8%}
+.p-jupiter{width:105px!important;height:105px!important;right:3%;top:42%}
+.p-saturn{width:88px!important;height:88px!important;left:3%;top:42%}
+.p-uranus{width:49px!important;height:49px!important;right:19%;bottom:6%}
+.p-neptun{width:48px!important;height:48px!important;left:21%;bottom:5%}
+
+/* Daha dogal gezegen yuzeyleri: aydinlik kenar, karanlik terminator, bant ve bulut detaylari. */
+.p-merkur i{
+ background:
+ radial-gradient(circle at 26% 32%,#55514c 0 10%,transparent 11%),
+ radial-gradient(circle at 68% 58%,#57534e 0 13%,transparent 14%),
+ radial-gradient(circle at 45% 75%,#c0b9aa 0 7%,transparent 8%),
+ radial-gradient(circle at 33% 23%,#e8e1d4 0%,#aaa49a 40%,#77736e 70%,#252c3a 100%)!important
+}
+.p-venus i{
+ background:
+ repeating-linear-gradient(155deg,transparent 0 5px,rgba(255,242,202,.65) 6px 8px,rgba(169,126,76,.25) 9px 11px),
+ radial-gradient(circle at 28% 24%,#fff3d4 0%,#e8cb91 36%,#bd9466 67%,#4a3b3b 100%)!important
+}
+.p-dunya i{
+ background:
+ radial-gradient(ellipse at 30% 35%,#6b9d4c 0 16%,transparent 17%),
+ radial-gradient(ellipse at 68% 61%,#83a95b 0 14%,transparent 15%),
+ radial-gradient(ellipse at 50% 15%,rgba(255,255,255,.85) 0 5%,transparent 19%),
+ radial-gradient(ellipse at 28% 75%,rgba(255,255,255,.65) 0 4%,transparent 16%),
+ radial-gradient(circle at 28% 22%,#d7f6ff 0%,#4b9fcf 38%,#17608b 72%,#071b3b 100%)!important
+}
+.p-mars i{
+ background:
+ radial-gradient(ellipse at 64% 58%,#713c35 0 14%,transparent 15%),
+ radial-gradient(circle at 30% 23%,#f3b18a 0%,#c86b4c 39%,#994535 72%,#342330 100%)!important
+}
+.p-jupiter i{
+ background:
+ radial-gradient(ellipse at 67% 58%,#a84f34 0 7%,#d18a62 8% 10%,transparent 11%),
+ repeating-linear-gradient(0deg,#8d5b45 0 7px,#d8bd96 8px 13px,#f0dfc0 14px 19px,#b17b5d 20px 24px,#e8d0a4 25px 31px),
+ radial-gradient(circle at 30% 20%,#fff0d0,#bb8d69)!important
+}
+.p-saturn i{
+ background:
+ repeating-linear-gradient(0deg,#9f7957 0 6px,#e8d5ae 7px 13px,#c4a27a 14px 18px,#f0dfb9 19px 24px),
+ radial-gradient(circle at 30% 22%,#fff0cb,#c8a77b 52%,#60463d 100%)!important
+}
+.p-uranus i{
+ background:
+ radial-gradient(circle at 30% 22%,#efffff 0%,#b2e9e8 22%,#66c8cc 52%,#246a8a 100%)!important
+}
+.p-neptun i{
+ background:
+ radial-gradient(ellipse at 64% 58%,rgba(185,220,255,.7) 0 5%,transparent 22%),
+ radial-gradient(circle at 28% 22%,#a9dfff 0%,#367bc8 40%,#164078 74%,#08162e 100%)!important
+}
+
+/* Masal yildizlari: keskin dort/sekiz kollu ikon yerine dogal, parlak yildiz isigi.
+   Sembol merkezde kalir; isik daginik ve asimetrik gorunur. */
+#masalAlani .masal .sembol{
+ width:54px!important;height:54px!important;
+ clip-path:none!important;
+ border:0!important;border-radius:50%!important;
+ background:
+ radial-gradient(ellipse at 50% 50%,#fff 0 3%,var(--story-star) 7%,rgba(255,255,255,.9) 9%,transparent 17%),
+ radial-gradient(ellipse at 47% 50%,color-mix(in srgb,var(--story-star),white 35%) 0%,var(--story-star) 16%,transparent 48%),
+ radial-gradient(ellipse at 55% 48%,color-mix(in srgb,var(--story-star),transparent 30%) 0%,transparent 68%)!important;
+ color:#fff!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ font-size:17px!important;
+ text-shadow:0 0 4px #fff,0 0 9px var(--story-star),0 0 17px var(--story-star)!important;
+ filter:drop-shadow(0 0 7px var(--story-star)) drop-shadow(0 0 17px var(--story-star))!important;
+ box-shadow:none!important;
+ position:relative
+}
+#masalAlani .masal .sembol:before{
+ content:"";position:absolute;inset:-12px;border-radius:48% 52% 44% 56%;
+ background:radial-gradient(ellipse at 45% 48%,color-mix(in srgb,var(--story-star),transparent 52%),transparent 70%);
+ filter:blur(5px);transform:rotate(23deg) scale(1.12);z-index:-1
+}
+#masalAlani .masal .sembol:after{
+ content:"";position:absolute;left:50%;top:50%;width:3px;height:3px;
+ transform:translate(-50%,-50%);border-radius:50%;background:#fff;
+ box-shadow:0 0 8px 3px #fff,0 0 20px 7px var(--story-star),0 0 34px 12px color-mix(in srgb,var(--story-star),transparent 38%);
+ z-index:-1
+}
+#masalAlani .masal{min-height:135px}
+
+/* ===== 6. bölüm: gercekci-olcek-ve-yildiz-araliklari ===== */
+/* Story stars are compact points of stellar light, not oversized glowing badges. */
+#masalAlani{position:absolute;inset:0;width:100%;height:100%;z-index:5;pointer-events:none}
+#masalAlani .masal{
+ position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+ width:112px;min-height:88px;padding:3px 2px;display:flex;flex-direction:column;
+ align-items:center;justify-content:center;gap:3px;background:transparent;
+ border:0;pointer-events:auto;z-index:6
+}
+#masalAlani .masal:hover,#masalAlani .masal:focus-visible{
+ transform:translate(-50%,-50%) scale(1.045);z-index:12;outline:none;
+ background:rgba(9,22,42,.25);border-radius:8px
+}
+#masalAlani .masal .sembol{
+ width:22px!important;height:22px!important;min-width:22px;
+ display:flex!important;align-items:center;justify-content:center;
+ clip-path:none!important;border:0!important;border-radius:50%!important;
+ margin:0 auto 5px!important;padding:0;
+ background:radial-gradient(circle at 50% 50%,#fff 0 9%,var(--story-star) 17%,rgba(255,255,255,.45) 24%,transparent 66%)!important;
+ color:#fff!important;font-size:10px!important;line-height:1;
+ text-shadow:0 0 3px #fff,0 0 7px var(--story-star)!important;
+ filter:drop-shadow(0 0 4px var(--story-star)) drop-shadow(0 0 9px color-mix(in srgb,var(--story-star),transparent 25%))!important;
+ box-shadow:none!important;position:relative
+}
+#masalAlani .masal .sembol:before{
+ content:"";position:absolute;inset:-6px;border-radius:50%;
+ background:radial-gradient(circle, color-mix(in srgb,var(--story-star),transparent 42%),transparent 72%);
+ filter:blur(3px);z-index:-1
+}
+#masalAlani .masal .sembol:after{
+ content:"";position:absolute;left:50%;top:50%;width:2px;height:2px;
+ transform:translate(-50%,-50%);border-radius:50%;background:white;
+ box-shadow:0 0 5px 2px white,0 0 10px 4px var(--story-star);z-index:-1
+}
+#masalAlani .masal h3{
+ max-width:112px;margin:0 auto;font-size:11px!important;line-height:1.2;
+ text-align:center;overflow-wrap:anywhere;text-shadow:0 1px 5px #061225
+}
+#masalAlani .masal small{display:block;font-size:8px!important;line-height:1.2;text-align:center}
+#masalAlani .masal .masal-favori{
+ color:#d8b66a;font-size:8px;line-height:1.15;text-align:center;margin-top:2px
+}
+
+/* Realistic comparative diameters (compressed for legibility, but preserving true size hierarchy).
+   Keep the planets in the outer corners so they never collide with the story constellation. */
+.p-merkur{width:12px!important;height:12px!important;left:4%!important;top:5%!important}
+.p-venus{width:27px!important;height:27px!important;right:4%!important;top:5%!important}
+.p-dunya{width:29px!important;height:29px!important;left:4%!important;bottom:5%!important}
+.p-mars{width:15px!important;height:15px!important;right:4%!important;bottom:5%!important}
+.p-jupiter{width:76px!important;height:76px!important;right:4%!important;top:43%!important}
+.p-saturn{width:63px!important;height:63px!important;left:4%!important;top:43%!important}
+.p-uranus{width:36px!important;height:36px!important;right:18%!important;bottom:5%!important}
+.p-neptun{width:35px!important;height:35px!important;left:18%!important;bottom:5%!important}
+
+/* Saturn's ring is behind the sphere, like the real planet. */
+.p-saturn{isolation:isolate}
+.p-saturn:before{
+ z-index:-1!important;left:-39%!important;top:26%!important;width:178%!important;height:48%!important;
+ border-width:5px!important;transform:rotate(-22deg)!important;
+}
+.p-saturn i{position:relative;z-index:1}
+.p-uranus{isolation:isolate}
+
+.p-uranus{isolation:isolate!important}
+.p-uranus:before{
+ content:""!important;position:absolute!important;z-index:-1!important;
+ left:-34%!important;top:34%!important;width:168%!important;height:32%!important;
+ border:3px solid rgba(172,225,225,.68)!important;
+ border-radius:50%!important;
+ transform:rotate(0deg)!important;
+ transform-origin:50% 50%!important;
+ box-sizing:border-box!important;
+}
+.p-uranus i{position:relative!important;z-index:1!important}
+
+.p-uranus i{position:relative;z-index:1}
+
+/* More restrained, physically-inspired illumination on the planets. */
+.gercek-gezegen{filter:drop-shadow(0 2px 5px rgba(0,0,0,.45))!important}
+.gercek-gezegen i{box-shadow:inset -12px -9px 18px rgba(0,0,0,.62),inset 4px 3px 8px rgba(255,255,255,.32),0 0 8px rgba(180,190,210,.13)!important}
+.p-jupiter i{border-radius:50%;overflow:hidden}
+.p-saturn i{border-radius:50%;overflow:hidden}
+
+/* Mobile: remove the decorative solar system and present story nodes in a clean list grid. */
+@media(max-width:800px){
+ #masalAlani{position:relative;inset:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;height:auto;padding:12px;pointer-events:auto}
+ #masalAlani .masal{position:relative;left:auto!important;top:auto!important;transform:none;width:100%;min-height:82px;background:rgba(13,31,55,.35);border:1px solid #d8b66a22;border-radius:8px}
+ #masalAlani .masal:hover{transform:translateY(-2px)}
+ .gezegenler-katmani,.yollar,.merkez{display:none}
+}
+@media(max-width:440px){#masalAlani{grid-template-columns:1fr}}
+
+/* ===== 7. bölüm: masal-atlasi-son-kompozisyon ===== */
+/* Atlas paneli: mevcut lacivert-altın site kimliği korunur. */
+.galaksi{
+ position:relative!important;isolation:isolate!important;overflow:hidden!important;
+ min-height:760px!important;height:clamp(760px,78vw,900px)!important;
+ border:1px solid rgba(177,158,116,.42)!important;border-radius:22px!important;
+ background:
+  radial-gradient(ellipse at 50% 50%,rgba(39,64,99,.72) 0%,rgba(17,35,62,.92) 48%,#09162b 100%)!important;
+ box-shadow:inset 0 0 75px rgba(0,0,0,.38)!important
+}
+.galaksi:before{
+ content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+ background:
+  radial-gradient(ellipse at 17% 72%,rgba(66,93,130,.13),transparent 27%),
+  radial-gradient(ellipse at 81% 23%,rgba(87,83,125,.12),transparent 28%),
+  radial-gradient(circle,rgba(226,211,175,.45) .7px,transparent 1.4px);
+ background-size:auto,auto,137px 119px;opacity:.38!important
+}
+.galaksi:after{opacity:.24!important;color:#d8c28f!important}
+.yollar{z-index:1!important;opacity:.32!important}
+.yollar line{stroke:#c6ad78!important;stroke-width:.09!important;stroke-dasharray:.3 .9!important;opacity:.45!important}
+
+/* Merkez güneş: sıcak, yumuşak ve ölçülü parlaklık. */
+.merkez{
+ position:absolute!important;left:50%!important;top:50%!important;
+ transform:translate(-50%,-50%)!important;z-index:4!important;
+ width:154px!important;height:154px!important;border-radius:50%!important;
+ display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;
+ background:
+  radial-gradient(circle at 38% 32%,#ffe9b0 0%,#e9ae5c 15%,#bd743c 34%,#75432f 58%,#263957 78%,#152844 100%)!important;
+ border:1px solid rgba(238,195,119,.8)!important;
+ box-shadow:0 0 18px rgba(220,165,88,.38),0 0 42px rgba(196,132,67,.2),inset -13px -10px 28px rgba(23,27,43,.35)!important
+}
+.merkez:before,.merkez:after{
+ content:"";position:absolute;border-radius:50%;pointer-events:none;
+ width:190px;height:190px;border:1px solid rgba(211,180,127,.24)!important;
+ box-shadow:0 0 0 12px rgba(211,180,127,.035)!important
+}
+.merkez:after{width:235px;height:235px;border:1px dashed rgba(211,180,127,.2)!important;box-shadow:none!important}
+.merkez .ay{font-size:35px!important;color:#ffedc5!important;text-shadow:0 0 8px rgba(255,223,160,.55)!important}
+.merkez p{font-size:9px!important;letter-spacing:2.5px!important;color:#fff0cf!important}
+
+/* Gezegenler yalnızca dekor: etiketsiz, yumuşak gölgeli ve gerçek boyut sıralamasında. */
+.gezegenler-katmani{position:absolute!important;inset:0!important;z-index:2!important;pointer-events:none!important}
+.gezegen b{display:none!important}
+.gezegen{filter:drop-shadow(0 3px 7px rgba(0,0,0,.45))!important}
+.gezegen i{
+ display:block!important;width:100%!important;height:100%!important;border-radius:50%!important;overflow:hidden!important;
+ box-shadow:inset -12px -9px 17px rgba(0,0,0,.58),inset 4px 3px 8px rgba(255,255,255,.28),0 0 9px rgba(185,195,211,.12)!important
+}
+/* Planet size hierarchy is preserved; visual scale is compressed to fit the atlas. */
+.p-merkur{width:13px!important;height:13px!important;left:7%!important;top:10%!important}
+.p-venus{width:29px!important;height:29px!important;right:8%!important;top:10%!important}
+.p-dunya{width:31px!important;height:31px!important;left:8%!important;bottom:9%!important}
+.p-mars{width:16px!important;height:16px!important;right:8%!important;bottom:10%!important}
+.p-jupiter{width:77px!important;height:77px!important;right:6%!important;top:43%!important}
+.p-saturn{width:63px!important;height:63px!important;left:6%!important;top:43%!important;isolation:isolate!important}
+.p-uranus{width:37px!important;height:37px!important;right:23%!important;bottom:7%!important;isolation:isolate!important}
+.p-neptun{width:36px!important;height:36px!important;left:23%!important;bottom:7%!important}
+/* Saturn's ring is behind the sphere, not across its face. */
+.p-saturn:before{
+ content:""!important;position:absolute!important;z-index:-1!important;
+ left:-38%!important;top:25%!important;width:176%!important;height:48%!important;
+ border:5px solid rgba(194,165,124,.72)!important;border-left-color:rgba(226,204,166,.8)!important;
+ border-right-color:rgba(120,103,88,.65)!important;border-radius:50%!important;
+ transform:rotate(-23deg)!important;box-shadow:0 0 4px rgba(216,190,145,.18)!important
+}
+.p-saturn i{position:relative!important;z-index:1!important}
+.p-uranus:before{z-index:-1!important}
+
+/* Story stars are tiny luminous points with a symbol at the core, not oversized star icons. */
+#masalAlani{
+ position:absolute!important;inset:0!important;width:100%!important;height:100%!important;
+ z-index:5!important;pointer-events:none!important
+}
+#masalAlani .masal{
+ position:absolute!important;left:50%;top:50%;transform:translate(-50%,-50%)!important;
+ width:126px!important;min-height:104px!important;padding:3px 2px!important;
+ display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:3px!important;
+ background:transparent!important;border:0!important;border-radius:8px!important;
+ pointer-events:auto!important;z-index:6!important;text-align:center!important
+}
+#masalAlani .masal:hover,#masalAlani .masal:focus-visible{
+ transform:translate(-50%,-50%) scale(1.035)!important;background:rgba(9,20,38,.32)!important;
+ outline:1px solid rgba(216,182,106,.28)!important;z-index:12!important
+}
+#masalAlani .masal .sembol{
+ width:20px!important;height:20px!important;min-width:20px!important;margin:0 0 5px!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ border:0!important;border-radius:50%!important;clip-path:none!important;
+ background:radial-gradient(circle,#fff 0 5%,var(--story-star) 13%,rgba(255,255,255,.25) 25%,transparent 68%)!important;
+ color:#fff!important;font-size:9px!important;line-height:1!important;
+ text-shadow:0 0 3px #fff,0 0 7px var(--story-star)!important;
+ filter:drop-shadow(0 0 3px var(--story-star)) drop-shadow(0 0 7px color-mix(in srgb,var(--story-star),transparent 35%))!important;
+ box-shadow:none!important
+}
+#masalAlani .masal-baslik{
+ display:block!important;max-width:124px!important;color:#f2e4c8!important;
+ font:13px/1.2 Georgia,serif!important;text-align:center!important;
+ text-shadow:0 1px 5px #061225!important;overflow-wrap:break-word!important
+}
+#masalAlani .masal-bilgi{display:block!important;color:#c7c5c2!important;font:9px/1.2 Georgia,serif!important}
+#masalAlani .masal-favori{display:block!important;color:#c9ad75!important;font:8px/1.2 Arial,sans-serif!important;margin-top:2px!important}
+
+/* Responsive: preserve legibility without collisions on narrow screens. */
+@media(max-width:800px){
+ .galaksi{height:auto!important;min-height:0!important;padding:18px 8px!important}
+ .gezegenler-katmani,.yollar,.merkez{display:none!important}
+ #masalAlani{position:relative!important;inset:auto!important;height:auto!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important;padding:12px!important;pointer-events:auto!important}
+ #masalAlani .masal{position:relative!important;left:auto!important;top:auto!important;transform:none!important;width:100%!important;min-height:94px!important;background:rgba(8,20,38,.25)!important;border:1px solid rgba(216,182,106,.16)!important}
+ #masalAlani .masal:hover{transform:translateY(-2px)!important}
+}
+@media(max-width:440px){#masalAlani{grid-template-columns:1fr!important}}
+
+/* ===== 8. bölüm: masal-atlasi-html-galaksi ===== */
+/* This is a real, interactive HTML atlas: the site's existing sections and colors remain unchanged. */
+.galaksi{
+ position:relative!important;isolation:isolate!important;overflow:hidden!important;
+ height:820px!important;min-height:820px!important;
+ border:1px solid rgba(177,158,116,.42)!important;border-radius:22px!important;
+ background:
+  radial-gradient(ellipse at 50% 49%,rgba(37,57,86,.72) 0%,rgba(15,30,52,.93) 48%,#081326 100%)!important;
+ box-shadow:inset 0 0 80px rgba(0,0,0,.35)!important
+}
+.galaksi:before{
+ content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+ background:
+  radial-gradient(ellipse at 15% 17%,rgba(84,75,122,.18),transparent 27%),
+  radial-gradient(ellipse at 85% 82%,rgba(79,78,125,.16),transparent 26%),
+  radial-gradient(circle,rgba(231,215,179,.42) .65px,transparent 1.35px);
+ background-size:auto,auto,137px 119px;opacity:.55!important
+}
+.galaksi:after{opacity:.2!important}
+.yollar{z-index:1!important;opacity:.26!important}
+.yollar line{stroke:#c6ad78!important;stroke-width:.08!important;stroke-dasharray:.25 .8!important;opacity:.45!important}
+
+/* Central sun */
+.merkez{
+ position:absolute!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;
+ z-index:4!important;width:150px!important;height:150px!important;border-radius:50%!important;
+ display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;
+ background:
+  radial-gradient(circle at 38% 30%,#ffe7ad 0%,#eab35f 13%,#bd783e 33%,#784831 57%,#263957 80%,#142641 100%)!important;
+ border:1px solid rgba(238,195,119,.76)!important;
+ box-shadow:0 0 18px rgba(220,165,88,.34),0 0 42px rgba(196,132,67,.17),inset -13px -10px 28px rgba(23,27,43,.35)!important
+}
+.merkez:before,.merkez:after{
+ content:"";position:absolute;border-radius:50%;pointer-events:none;width:190px;height:190px;
+ border:1px solid rgba(211,180,127,.24)!important;box-shadow:0 0 0 12px rgba(211,180,127,.035)!important
+}
+.merkez:after{width:235px;height:235px;border:1px dashed rgba(211,180,127,.18)!important;box-shadow:none!important}
+.merkez .ay{font-size:32px!important;color:#ffedc5!important;text-shadow:0 0 8px rgba(255,223,160,.48)!important}
+.merkez p{font-size:9px!important;letter-spacing:2.5px!important;color:#fff0cf!important}
+
+/* Planet layer: no labels, restrained highlights, realistic size hierarchy. */
+.gezegenler-katmani{position:absolute!important;inset:0!important;z-index:2!important;pointer-events:none!important}
+.gezegen b{display:none!important}
+.gezegen{filter:drop-shadow(0 3px 7px rgba(0,0,0,.48))!important}
+.gezegen i{
+ display:block!important;width:100%!important;height:100%!important;border-radius:50%!important;overflow:hidden!important;
+ box-shadow:inset -13px -10px 18px rgba(0,0,0,.65),inset 4px 3px 8px rgba(255,255,255,.25),0 0 8px rgba(185,195,211,.12)!important
+}
+/* Scaled down for the composition while preserving the real diameter order. */
+.p-merkur{width:12px!important;height:12px!important;left:25%!important;top:35%!important}
+.p-venus{width:27px!important;height:27px!important;left:31%!important;top:24%!important}
+.p-dunya{width:34px!important;height:34px!important;left:66%!important;top:27%!important}
+.p-mars{width:17px!important;height:17px!important;left:65%!important;top:62%!important}
+.p-jupiter{width:76px!important;height:76px!important;right:4%!important;top:48%!important}
+.p-saturn{width:61px!important;height:61px!important;right:12%!important;bottom:8%!important;isolation:isolate!important}
+.p-neptun{width:34px!important;height:34px!important;left:7%!important;top:14%!important}
+.p-uranus{width:31px!important;height:31px!important;right:7%!important;top:14%!important;isolation:isolate!important}
+.p-saturn:before{
+ content:""!important;position:absolute!important;z-index:-1!important;left:-39%!important;top:25%!important;
+ width:178%!important;height:48%!important;border:5px solid rgba(194,165,124,.72)!important;
+ border-left-color:rgba(226,204,166,.8)!important;border-right-color:rgba(120,103,88,.65)!important;
+ border-radius:50%!important;transform:rotate(-23deg)!important;box-shadow:0 0 4px rgba(216,190,145,.18)!important
+}
+.p-saturn i{position:relative!important;z-index:1!important}
+.p-uranus:before{z-index:-1!important}
+
+/* Story points: small stellar glow with the original tale symbols, titles and details. */
+#masalAlani{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;z-index:5!important;pointer-events:none!important}
+#masalAlani .masal{
+ position:absolute!important;left:50%;top:50%;transform:translate(-50%,-50%)!important;
+ width:128px!important;min-height:96px!important;padding:4px 3px!important;
+ display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:3px!important;
+ background:transparent!important;border:0!important;border-radius:9px!important;pointer-events:auto!important;z-index:6!important;text-align:center!important
+}
+#masalAlani .masal:hover,#masalAlani .masal:focus-visible{
+ transform:translate(-50%,-50%) scale(1.035)!important;background:rgba(9,20,38,.32)!important;
+ outline:1px solid rgba(216,182,106,.25)!important;z-index:12!important
+}
+#masalAlani .masal .sembol{
+ width:19px!important;height:19px!important;min-width:19px!important;margin:0 0 5px!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ border:0!important;border-radius:50%!important;clip-path:none!important;
+ background:radial-gradient(circle,#fff 0 5%,var(--story-star) 13%,rgba(255,255,255,.23) 25%,transparent 68%)!important;
+ color:#fff!important;font-size:10px!important;line-height:1!important;
+ text-shadow:0 0 3px #fff,0 0 7px var(--story-star)!important;
+ filter:drop-shadow(0 0 3px var(--story-star)) drop-shadow(0 0 7px color-mix(in srgb,var(--story-star),transparent 38%))!important;
+ box-shadow:none!important
+}
+#masalAlani .masal-baslik{display:block!important;max-width:126px!important;color:#f2e4c8!important;font:13px/1.2 Georgia,serif!important;text-align:center!important;text-shadow:0 1px 5px #061225!important;overflow-wrap:break-word!important}
+#masalAlani .masal-bilgi{display:block!important;color:#c7c5c2!important;font:9px/1.2 Georgia,serif!important}
+#masalAlani .masal-favori{display:block!important;color:#c9ad75!important;font:8px/1.2 Arial,sans-serif!important;margin-top:2px!important}
+
+/* Smaller screens: readable story cards rather than overlapping absolute positions. */
+@media(max-width:800px){
+ .galaksi{height:auto!important;min-height:0!important;padding:18px 8px!important}
+ .gezegenler-katmani,.yollar,.merkez{display:none!important}
+ #masalAlani{position:relative!important;inset:auto!important;height:auto!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important;padding:12px!important;pointer-events:auto!important}
+ #masalAlani .masal{position:relative!important;left:auto!important;top:auto!important;transform:none!important;width:100%!important;min-height:94px!important;background:rgba(8,20,38,.25)!important;border:1px solid rgba(216,182,106,.16)!important}
+ #masalAlani .masal:hover{transform:translateY(-2px)!important}
+}
+@media(max-width:440px){#masalAlani{grid-template-columns:1fr!important}}
+
+/* ===== 9. bölüm: collision-fix-atlas ===== */
+/* Only the map is adjusted. Header, page background, cards and other sections keep their existing design. */
+.galaksi{
+ height:820px!important;min-height:820px!important;
+ position:relative!important;overflow:hidden!important;isolation:isolate!important
+}
+#masalAlani{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;z-index:5!important;pointer-events:none!important}
+#masalAlani .masal{
+ position:absolute!important;left:50%;top:50%;transform:translate(-50%,-50%)!important;
+ width:108px!important;min-height:83px!important;padding:2px!important;gap:2px!important;
+ display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;
+ background:transparent!important;border:0!important;border-radius:8px!important;pointer-events:auto!important;z-index:6!important
+}
+#masalAlani .masal:hover,#masalAlani .masal:focus-visible{
+ transform:translate(-50%,-50%) scale(1.025)!important;background:rgba(9,20,38,.26)!important;z-index:12!important
+}
+#masalAlani .masal .sembol{
+ width:15px!important;height:15px!important;min-width:15px!important;margin:0 0 3px!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ border:0!important;border-radius:50%!important;clip-path:none!important;
+ background:radial-gradient(circle,#fff 0 6%,var(--story-star) 16%,rgba(255,255,255,.18) 28%,transparent 70%)!important;
+ color:#fff!important;font-size:8px!important;line-height:1!important;
+ text-shadow:0 0 3px #fff,0 0 6px var(--story-star)!important;
+ filter:drop-shadow(0 0 2px var(--story-star)) drop-shadow(0 0 5px color-mix(in srgb,var(--story-star),transparent 45%))!important;
+ box-shadow:none!important
+}
+#masalAlani .masal-baslik{
+ display:block!important;max-width:106px!important;color:#f2e4c8!important;
+ font:11px/1.16 Georgia,serif!important;text-align:center!important;
+ text-shadow:0 1px 5px #061225!important;overflow-wrap:break-word!important
+}
+#masalAlani .masal-bilgi{display:block!important;color:#c7c5c2!important;font:8px/1.15 Georgia,serif!important}
+#masalAlani .masal-favori{display:block!important;color:#c9ad75!important;font:7px/1.15 Arial,sans-serif!important;margin-top:1px!important}
+
+/* Planets stay in the outer margin, away from the story labels.
+   Relative sizes preserve the solar-system size order: Jupiter > Saturn > ice giants > Earth/Venus > Mars > Mercury. */
+.gezegenler-katmani{position:absolute!important;inset:0!important;z-index:2!important;pointer-events:none!important}
+.gezegen b{display:none!important}
+.gezegen{filter:drop-shadow(0 2px 5px rgba(0,0,0,.48))!important}
+.gezegen i{
+ display:block!important;width:100%!important;height:100%!important;border-radius:50%!important;overflow:hidden!important;
+ box-shadow:inset -10px -8px 15px rgba(0,0,0,.64),inset 3px 2px 7px rgba(255,255,255,.25),0 0 6px rgba(185,195,211,.10)!important
+}
+.p-merkur{width:18px!important;height:18px!important;left:5%!important;top:7%!important}
+.p-venus{width:42px!important;height:42px!important;right:5%!important;top:7%!important}
+.p-dunya{width:49px!important;height:49px!important;left:5%!important;top:39%!important}
+.p-mars{width:25px!important;height:25px!important;right:5%!important;top:39%!important}
+.p-jupiter{width:112px!important;height:112px!important;right:3%!important;top:63%!important}
+.p-saturn{width:91px!important;height:91px!important;left:3%!important;top:63%!important;isolation:isolate!important}
+.p-uranus{width:51px!important;height:51px!important;right:13%!important;bottom:3%!important;isolation:isolate!important}
+.p-neptun{width:47px!important;height:47px!important;left:13%!important;bottom:3%!important}
+.p-saturn:before{
+ content:""!important;position:absolute!important;z-index:-1!important;
+ left:-42%!important;top:24%!important;width:184%!important;height:50%!important;
+ border:3px solid rgba(194,165,124,.72)!important;border-left-color:rgba(226,204,166,.8)!important;
+ border-right-color:rgba(120,103,88,.65)!important;border-radius:50%!important;
+ transform:rotate(-23deg)!important;box-shadow:0 0 3px rgba(216,190,145,.15)!important
+}
+.p-saturn i{position:relative!important;z-index:1!important}
+.p-uranus:before{z-index:-1!important}
+
+/* Give the map more breathing room at laptop widths. */
+@media(min-width:801px) and (max-width:1150px){
+ .galaksi{height:860px!important;min-height:860px!important}
+ #masalAlani .masal{width:100px!important}
+ #masalAlani .masal-baslik{font-size:10px!important;max-width:98px!important}
+}
+@media(max-width:800px){
+ .galaksi{height:auto!important;min-height:0!important;padding:16px 8px!important}
+ .gezegenler-katmani,.yollar,.merkez{display:none!important}
+ #masalAlani{position:relative!important;inset:auto!important;height:auto!important;display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;padding:10px!important;pointer-events:auto!important}
+ #masalAlani .masal{position:relative!important;left:auto!important;top:auto!important;transform:none!important;width:100%!important;min-height:82px!important;background:rgba(8,20,38,.25)!important;border:1px solid rgba(216,182,106,.16)!important}
+ #masalAlani .masal-baslik{font-size:11px!important;max-width:100%!important}
+}
+@media(max-width:440px){#masalAlani{grid-template-columns:1fr!important}}
+
+/* ===== 10. bölüm: gezegenler-daha-buyuk-ve-farkli ===== */
+.gezegen{filter:drop-shadow(0 4px 9px rgba(0,0,0,.52))!important}
+.gezegen i{
+ box-shadow:inset -16px -12px 23px rgba(0,0,0,.62),
+ inset 5px 4px 10px rgba(255,255,255,.3),
+ 0 0 10px rgba(185,195,211,.14)!important
+}
+@media(min-width:801px) and (max-width:1150px){
+ .p-jupiter{width:94px!important;height:94px!important}
+ .p-saturn{width:78px!important;height:78px!important}
+ .p-dunya{width:43px!important;height:43px!important}
+ .p-venus{width:37px!important;height:37px!important}
+}
+
+/* ===== 11. bölüm: kesif-etkilesimleri ===== */
+.onizleme-perde{position:fixed;inset:0;z-index:9999;background:rgba(3,10,22,.82);backdrop-filter:blur(7px);display:flex;align-items:center;justify-content:center;padding:20px}
+.onizleme-kutu{position:relative;width:min(520px,100%);padding:34px 32px 28px;border:1px solid rgba(216,182,106,.55);border-radius:20px;background:radial-gradient(ellipse at 50% 0%,#203b60,#0b1930 72%);box-shadow:0 20px 70px #0009;text-align:center}
+.onizleme-kapat{position:absolute;right:14px;top:10px;border:0;background:transparent;color:#e9d9b7;font-size:28px;cursor:pointer}
+.onizleme-yildiz{width:58px;height:58px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;color:#fff1ce;font-size:25px;background:radial-gradient(circle,#fff 0 5%,#d8b66a 18%,#d8b66a22 45%,transparent 70%);filter:drop-shadow(0 0 12px #d8b66a88)}
+.onizleme-kutu h2{font:30px Georgia,serif;color:#f4ebdd;margin:8px 0 14px}
+.onizleme-kutu>p:not(.eyebrow){color:#d0d7e2;line-height:1.8;font:15px/1.8 Georgia,serif}
+.onizleme-dugme{margin-top:22px}
+.masal-tamamlandi .sembol{box-shadow:0 0 8px #e5ca8c88,0 0 18px #e5ca8c55!important}
+.masal-tamamlandi .masal-baslik:after{content:'  ✦';color:#d8b66a;font-size:10px}
+#masalQuiz{margin:30px 0 24px;padding:22px;background:linear-gradient(135deg,rgba(17,38,65,.96),rgba(12,26,46,.96));border:1px solid #806d48;border-radius:16px}
+#masalQuiz h3{font:22px Georgia,serif;color:#f4ebdd;margin:12px 0}
+#masalQuiz p{color:#d5dbea;line-height:1.6}
+#quizSecenekler .quiz-secenek{transition:background .2s,border-color .2s}
+#quizSecenekler .quiz-secenek:hover:not(:disabled){background:#203d61;border-color:#d8b66a}
+#quizSecenekler .quiz-secenek:disabled{opacity:1;cursor:default}
+#quizSecenekler .quiz-secenek.dogru{border-color:#86b99a;background:#1d4439}
+#quizSecenekler .quiz-secenek.yanlis{border-color:#c77e78;background:#4a292d}
+#quizSonuc{padding:12px 0}
+@media(max-width:600px){.onizleme-kutu{padding:30px 20px 22px}.onizleme-kutu h2{font-size:25px}}
+
+/* ===== 12. bölüm: final-analiz-ve-api ===== */
+/* Colab analizi ve API bölümleri: sitenin lacivert-altın dilini sürdürür. */
+.analiz-blok{margin-top:30px}
+.analiz-blok h3{color:#e5ca8c;font:22px Georgia,serif;margin:6px 0 10px}
+.ozet-kart small{display:block;color:#aebdd0;font-size:12px;margin-top:4px}
+.kelime-bulutu{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 16px;padding:26px 18px;border:1px solid #334763;border-radius:18px;background:radial-gradient(ellipse at 50% 50%,#1d3a60 0%,#0d1d35 75%);line-height:1.1}
+.kelime-bulutu span{font-family:Georgia,serif;white-space:nowrap;text-shadow:0 0 12px rgba(216,182,106,.25)}
+.bar-satir .bar-ad{background:none;border:0;padding:0;color:#f4ebdd;text-align:left;font:13px Arial,sans-serif;cursor:pointer}
+.bar-satir .bar-ad:hover{color:#d8b66a;text-decoration:underline}
+.bar-satir.secili-satir span,.bar-satir.secili-satir .bar-ad{color:#d8b66a}
+.duygu-zemin{display:flex}
+.duygu-olumlu{height:100%;background:linear-gradient(90deg,#a77b39,#e7ce91)}
+.duygu-olumsuz{height:100%;background:#b8695c}
+.duygu-anahtar{display:flex;gap:18px;color:#c9d2df;font-size:13px;margin:14px 0 4px}
+.nokta{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.nokta.olumlu{background:#e0c27f}.nokta.olumsuz{background:#b8695c}
+.bulgular{color:#c9d2df;line-height:1.75;padding-left:20px}
+.bulgular strong{color:#f4ebdd}
+.tfidf-kart h3{font-size:17px!important}
+.oneriler{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:10px}
+.api-sonuc{display:flex;gap:16px;align-items:flex-start}
+.api-sonuc img{width:72px;height:72px;object-fit:cover;border-radius:10px;border:1px solid #3b5576;flex:none}
+.api-nasil{margin-top:22px;color:#c9d2df;border:1px solid #334763;border-radius:14px;padding:14px 18px;background:#0e2039}
+.api-nasil summary{cursor:pointer;color:#e5ca8c;font-family:Georgia,serif;font-size:17px}
+.api-nasil ol{line-height:1.7;padding-left:20px}
+.api-nasil code,.api-istek code{color:#e5ca8c;font-size:12px;word-break:break-all}
+.api-istek{margin-top:12px}
+
+/* Okuma sayfası: krem kitap sayfasına uyumlu analiz ve kültür kutuları */
+.kelime-izi{margin:30px 0 0;padding:22px 24px;border:1px solid #d6c29a;border-radius:14px;background:#efe3cf;color:#172e50}
+.kelime-izi .iz-ust{color:#a46c4b;letter-spacing:2px;font-size:12px;margin:0}
+.kelime-izi h3{font:22px Georgia,serif;margin:6px 0 12px;color:#172e50}
+.iz-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px}
+.iz-sayi{background:#f7eee0;border:1px solid #e0cfae;border-radius:10px;padding:10px 12px}
+.iz-sayi strong{display:block;font:24px Georgia,serif;color:#8a5a3c}
+.iz-sayi span{font-size:12px;color:#56677a}
+.iz-satir{margin:10px 0 0;font-size:14px;line-height:1.6}
+.iz-satir b{display:block;color:#a46c4b;font-size:12px;letter-spacing:1px;margin-bottom:5px}
+.iz-etiket{display:inline-block;border:1px solid #c9a873;color:#6b4429;background:#f7eee0;border-radius:20px;padding:4px 10px;font-size:13px;margin:2px 3px 2px 0}
+.iz-not{color:#56677a;font-size:12px;margin:12px 0 0}
+.kultur-dugme{border:1px solid #a46c4b;background:#f7eee0;color:#6b4429;border-radius:20px;padding:7px 12px;margin:3px 4px 3px 0;font-size:13px;cursor:pointer}
+.kultur-dugme:hover,.kultur-dugme.secili{background:#a46c4b;color:#fff}
+.kultur-sonuc{margin-top:14px}
+.kultur-kart{display:flex;gap:14px;align-items:flex-start;background:#f7eee0;border:1px solid #e0cfae;border-radius:12px;padding:14px}
+.kultur-kart img{width:84px;height:84px;object-fit:cover;border-radius:10px;flex:none}
+.kultur-kart h4{margin:0 0 6px;font:18px Georgia,serif;color:#172e50}
+.kultur-kart p{margin:0 0 8px;font-size:14px;line-height:1.6;color:#33475e}
+.kultur-kart a{color:#8a5a3c;font-size:13px}
+@media(max-width:600px){.iz-grid{grid-template-columns:1fr 1fr}.kelime-izi{padding:18px 16px}.api-sonuc,.kultur-kart{flex-direction:column}}

@@ -1,11 +1,11 @@
-# SVG Kod Manipülasyonu: Önce & Sonra
+# 2. Ödev — SVG Kod Manipülasyonu: Önce & Sonra
 
 **Ders:** Programlamaya Giriş · **Öğretim Üyesi:** Meral Şentürk
 **Hazırlayan:** İdil Özgül – 86240056
 
 RAWGraphs 2.1 ile oluşturulan baloncuk grafiğinin (Bubble chart) SVG çıktısı, Illustrator yerine **kod editöründe** düzenlendi. Ham çıktı ile düzenlenmiş hâl tek bir sayfada yan yana karşılaştırılır.
 
-🔗 **Canlı sayfa:** https://ozgulidil4-lgtm.github.io/bir-varmis-masal-atlasi-final/svg-odevi/
+🔗 **Canlı sayfa:** https://ozgulidil4-lgtm.github.io/bir-varmis-masal-atlasi-final/odev-2-svg-manipulasyonu/index.html
 
 ## Veri
 Veri, final projesindeki Google Colab metin analizinden (`../masal_analiz_sonuclari.json`) alındı. Grafik, Masal Atlası'ndaki 10 masalı üç ölçüyle karşılaştırır:
@@ -22,7 +22,7 @@ Veri, final projesindeki Google Colab metin analizinden (`../masal_analiz_sonucl
 
 ## Dosyalar
 ```
-svg-odevi/
+odev-2-svg-manipulasyonu/
 ├── index.html               → Önce/sonra karşılaştırma sayfası
 ├── style.css                → Sayfanın harici stil dosyası
 ├── masal_veri_seti.csv      → RAWGraphs'a yapıştırılan veri
@@ -51,6 +51,9 @@ Bubble chart · X Axis: `kelime_sayisi` · Y Axis: `farkli_kelime` · Size: `olu
 - `snake_case`: CSV sütunları ve veri dosyası (`kelime_sayisi`, `masal_veri_seti.csv`)
 - `kebab-case`: CSS sınıfları, SVG `id`'leri ve SVG dosya adları (`.bubble-item`, `#item-kirkinci-oda`, `duzenlenmis-grafik.svg`)
 - `camelCase`: SVG'nin kendi nitelikleri (`viewBox`)
+
+## Yapay zekâ kullanımı
+RAWGraphs grafiğini oluştururken, SVG kodunu düzenlerken ve karşılaştırma sayfasını hazırlarken yapay zekâ aracından destek aldım. Grafiğin verisi kendi final projemdeki Colab metin analizinden gelir. Tasarım kararlarını (renk, etiket yerleşimi, ölçek) bu README'de ve karşılaştırma sayfasında gerekçeleriyle açıkladım.
 
 ## Çalıştırma
 Klasördeki dosyaları birlikte tutup `index.html` dosyasını tarayıcıda açın. Kurulum ve internet bağlantısı gerekmez.

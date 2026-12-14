@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="tr">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>Bir Varmış — Masal Atlası | Galaksi Haritası</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+ <body>
+  <header>
+   <div class="logo">
+    ☾ BİR VARMIŞ
+   </div>
+   <nav>
+    <a href="#" onclick="anaSayfa(false);return false">Ana Sayfa</a>
+    <a href="#atlas" onclick="bolumeGit('atlas');return false">Masal Atlası</a>
+    <a href="#kutuphanem" onclick="bolumeGit('kutuphanem');return false">Kütüphanem</a>
+    <a href="#analiz" onclick="bolumeGit('analiz');return false">Masal Analizi</a>
+    <a href="#kultur" onclick="bolumeGit('kultur');return false">Kültür Keşfi</a>
+    <a href="#kesif-atolyesi" onclick="bolumeGit('kesif-atolyesi');return false">Atölye</a>
+    <a href="#not-defterim" onclick="bolumeGit('not-defterim');return false">Not Defterim</a>
+    <a href="#kelime-mercegi" onclick="bolumeGit('kelime-mercegi');return false">Kelime Merceği</a>
+   </nav>
+  </header>
+  <div id="ana">
+   <section class="hero">
+    <p class="eyebrow">
+     ✦ TÜRK MASALLARININ DİJİTAL EVRENİ ✦
+    </p>
+    <h1>
+     Her masal bir yıldız,
+     <br/>
+     <em>
+      her yıldız bir dünya...
+     </em>
+    </h1>
+    <p>
+     Gökyüzünde saklı on masal.
+     <br/>
+     Bir yıldız seç, hikâyenin kapısını arala.
+    </p>
+    <button class="gold" onclick="document.getElementById('atlas').scrollIntoView()">
+     ATLASI KEŞFET ↓
+    </button>
+   </section>
+   <section class="atlas" id="atlas">
+    <p class="eyebrow">
+     BÖLÜM 01 / KEŞİF
+    </p>
+    <h2>
+     Masal Atlası
+    </h2>
+    <p class="aciklama">
+     Her yıldız başka bir hikâyeye açılır.
+    </p>
+    <input aria-label="Masal ara" class="arama" id="arama" oninput="masallariGoster()" placeholder="Masal ara..."/>
+    <div class="filtreler">
+     <button class="aktif" onclick="filtreSec('Hepsi',this)">
+      Tümü
+     </button>
+     <button onclick="filtreSec('Macera',this)">
+      Macera
+     </button>
+     <button onclick="filtreSec('Büyülü',this)">
+      Büyülü
+     </button>
+     <button onclick="filtreSec('Gizem',this)">
+      Gizem
+     </button>
+     <button onclick="filtreSec('Değerler',this)">
+      Değerler
+     </button>
+     <button onclick="filtreSec('Zekâ',this)">
+      Zekâ
+     </button>
+    </div>
+    <div class="galaksi">
+     <svg aria-hidden="true" class="yollar" id="yollar" preserveaspectratio="none" viewbox="0 0 100 100">
+      <line x1="17" x2="39" y1="17" y2="13">
+      </line>
+      <line x1="39" x2="68" y1="13" y2="16">
+      </line>
+      <line x1="68" x2="86" y1="16" y2="34">
+      </line>
+      <line x1="86" x2="85" y1="34" y2="65">
+      </line>
+      <line x1="85" x2="67" y1="65" y2="85">
+      </line>
+      <line x1="67" x2="38" y1="85" y2="86">
+      </line>
+      <line x1="38" x2="15" y1="86" y2="75">
+      </line>
+      <line x1="15" x2="15" y1="75" y2="47">
+      </line>
+      <line x1="15" x2="17" y1="47" y2="17">
+      </line>
+     </svg>
+
+     <div class="gezegenler-katmani" aria-hidden="true">
+      <span class="gezegen p-merkur"><i></i></span>
+      <span class="gezegen p-venus"><i></i></span>
+      <span class="gezegen p-dunya"><i></i></span>
+      <span class="gezegen p-mars"><i></i></span>
+      <span class="gezegen p-jupiter"><i></i></span>
+      <span class="gezegen p-saturn"><i></i></span>
+      <span class="gezegen p-neptun"><i></i></span>
+      <span class="gezegen p-uranus"><i></i></span>
+     </div>
+     <div class="merkez">
+      <div class="ay">☀</div>
+      <p>
+       BİR VARMIŞ
+      </p>
+     </div>
+     <div id="masalAlani">
+     </div>
+    </div>
+    <p class="mesaj" id="bosMesaj">
+     Aradığın masal bulunamadı.
+    </p>
+   </section>
+
+   <section class="yeni-bolum" id="kutuphanem">
+    <p class="eyebrow">BÖLÜM 02 / KİŞİSEL ALAN</p>
+    <h2>Kütüphanem</h2>
+    <p class="bolum-aciklama">Sevdiğin masalları sakla, okuduklarını işaretle ve kaldığın masala yeniden dön. Bilgilerin bu tarayıcıda saklanır.</p>
+    <div class="ozet-grid">
+     <div class="ozet-kart"><strong id="favoriSayi">0</strong><span>Favori masal</span></div>
+     <div class="ozet-kart"><strong id="okunanSayi">0</strong><span>Okunan masal</span></div>
+     <div class="ozet-kart"><strong>10</strong><span>Atlas'taki toplam masal</span></div>
+    </div>
+    <h3 style="color:#e5ca8c;font-family:Georgia,serif;margin-top:28px">Kaldığın yer</h3>
+    <div id="sonOkunan" class="liste"><div class="bos">Henüz bir masal açmadın.</div></div>
+    <h3 style="color:#e5ca8c;font-family:Georgia,serif;margin-top:28px">Favorilerim</h3>
+    <div id="favoriListe" class="masal-kartlar"><div class="bos">Henüz favori masalın yok.</div></div>
+    <h3 style="color:#e5ca8c;font-family:Georgia,serif;margin-top:28px">Okuduklarım</h3>
+    <div id="okunanListe" class="liste"><div class="bos">Henüz okundu olarak işaretlediğin masal yok.</div></div>
+   </section>
+
+   <section class="yeni-bolum" id="analiz">
+    <p class="eyebrow">BÖLÜM 03 / METİN İNCELEMESİ</p>
+    <h2>Masalların Kelime Evreni</h2>
+    <p class="bolum-aciklama">Atlastaki on masalın metinleri Google Colab'da Python ile incelendi (pandas, scikit-learn, matplotlib, WordCloud). Tokenization, unigram, bigram, TF-IDF, uzunluk karşılaştırması, duygu eğilimi ve kelime bulutu çalışmalarının sonuçları Colab'dan <strong>masal_analiz_sonuclari.json</strong> dosyası olarak dışa aktarıldı; bu bölümdeki bütün sayılar o dosyadan gelir. Bir masalın adına tıklayarak o masala geçebilirsin.</p>
+    <div class="ozet-grid" id="analizOzet"></div>
+
+    <div class="analiz-blok">
+     <p class="eyebrow">KELİME TAKIMYILDIZI</p>
+     <h3>10 masalın kelime bulutu</h3>
+     <p class="api-kaynak">En sık kullanılan 40 anlamlı kelime; yazı büyüklüğü kelimenin kaç kez geçtiğini gösterir. Durak kelimeler ("bir", "ve", "bu"…) çıkarılmıştır.</p>
+     <div id="kelimeBulutu" class="kelime-bulutu" aria-label="Kelime bulutu"></div>
+    </div>
+
+    <div class="analiz-blok">
+     <h3>En sık kullanılan 10 kelime</h3>
+     <div id="kelimeGrafik" class="bars"></div>
+    </div>
+
+    <div class="analiz-blok">
+     <h3>Masalların uzunluk karşılaştırması</h3>
+     <p class="api-kaynak">Her masaldaki toplam kelime (token) sayısı.</p>
+     <div id="uzunlukGrafik" class="bars"></div>
+    </div>
+
+    <div class="analiz-blok">
+     <h3>Öne çıkan ikili kelime grupları</h3>
+     <div id="ikiliKelimeler"></div>
+    </div>
+
+    <div class="analiz-blok">
+     <h3>Her masalın ayırt edici kelimeleri (TF-IDF)</h3>
+     <p class="api-kaynak">TF-IDF, bir kelimenin o masalda sık, diğer masallarda seyrek geçmesini ölçer. Bu yüzden her masalın kahramanını ya da ana nesnesini öne çıkarır.</p>
+     <div id="tfidfKartlar" class="masal-kartlar"></div>
+    </div>
+
+    <div class="analiz-blok">
+     <h3>Sözlük tabanlı duygu eğilimi</h3>
+     <div class="ozet-grid" id="duyguOzet"></div>
+     <div class="duygu-anahtar"><span><i class="nokta olumlu"></i>Olumlu kelime</span><span><i class="nokta olumsuz"></i>Olumsuz kelime</span></div>
+     <div id="duyguGrafik" class="bars"></div>
+    </div>
+
+    <div class="analiz-blok">
+     <h3>Analizden öne çıkan bulgular</h3>
+     <ul class="bulgular">
+      <li><strong>Kırkıncı Oda</strong> 729 kelimeyle en uzun, <strong>Kırk Dost Masalı</strong> 281 kelimeyle en kısa masaldır. Masal başına ortalama 453,6 kelime düşer.</li>
+      <li>En sık kelime 37 kez geçen <strong>“adam”</strong>dır. Bunun 20'si Kırkıncı Oda'dan gelir; en sık ikili grup da aynı masaldaki <strong>“kaplan adam”</strong>dır (15 kez).</li>
+      <li><strong>“Söylemiş”</strong> ve <strong>“olduğunu”</strong> kelimelerinin üst sıralarda olması, masalların “-mış” ekiyle kurulan aktarılan anlatım dilini yansıtır.</li>
+      <li>TF-IDF her masalın kimliğini ortaya çıkarır: <em>kaplan</em>, <em>nardaniye</em>, <em>tilki</em>, <em>yüzüğü</em>, <em>bülbül</em>, <em>peri</em>.</li>
+      <li>Duygu sözlüğünde 32 olumlu, 13 olumsuz eşleşme bulundu. <strong>Kırkıncı Oda</strong> olumsuz eğilim gösteren tek masaldır; Ali Cengiz Oyunu'nda sözlükle hiç eşleşme yoktur.</li>
+     </ul>
+     <p class="api-kaynak">Yöntem notu: Duygu analizi küçük bir olumlu/olumsuz kelime sözlüğüne dayanır; bağlamı, ironiyi ve olumsuzluk yapılarını değerlendirmez. Sonuçlar kesin bir ölçüm değil, yaklaşık bir eğilimdir. Tokenization sırasında Türkçe “İ/I” harfleri doğru küçültülmüş ve “Nardaniye'nin” gibi kelimelerde kesme işaretinden sonraki ek atılmıştır.</p>
+    </div>
+   </section>
+
+   <section class="yeni-bolum" id="kultur">
+    <p class="eyebrow">BÖLÜM 04 / DIŞ KAYNAK ENTEGRASYONU</p>
+    <h2>Kültür Keşfi</h2>
+    <p class="bolum-aciklama">Masallarda geçen kişi, kavram, yer ve kültürel ögeler hakkında ek bilgi keşfet. Sonuçlar Türkçe Wikipedia'nın REST API'si üzerinden anlık olarak alınır. Aynı servis, her masalın okuma sayfasındaki “Bu masalın kültür izleri” kutusunu da besler.</p>
+    <div class="form-satir">
+     <input id="apiArama" type="search" placeholder="Örn. Keloğlan, Kaf Dağı, Türk halk edebiyatı" aria-label="Kültür konusu ara" onkeydown="if(event.key==='Enter')kulturAra()">
+     <button class="ana-buton" onclick="kulturAra()">Ara</button>
+    </div>
+    <div class="oneriler" aria-label="Önerilen aramalar">
+     <span class="api-kaynak">Öneriler:</span>
+     <button class="aksiyon" onclick="oneriAra('Keloğlan')">Keloğlan</button>
+     <button class="aksiyon" onclick="oneriAra('Kaf Dağı')">Kaf Dağı</button>
+     <button class="aksiyon" onclick="oneriAra('Zümrüdüanka')">Zümrüdüanka</button>
+     <button class="aksiyon" onclick="oneriAra('Peri')">Peri</button>
+     <button class="aksiyon" onclick="oneriAra('Türk halk edebiyatı')">Türk halk edebiyatı</button>
+    </div>
+    <div id="apiSonuc" class="liste" style="margin-top:18px"><div class="bos">Aramak istediğin konuyu yaz ve Ara'ya bas.</div></div>
+    <details class="api-nasil">
+     <summary>Bu bölüm nasıl çalışıyor?</summary>
+     <ol>
+      <li>Yazdığın kelime JavaScript'teki <code>fetch()</code> fonksiyonuyla Türkçe Wikipedia'nın arama servisine gönderilir: <code>GET https://tr.wikipedia.org/w/rest.php/v1/search/page?q=…&amp;limit=5</code></li>
+      <li>Servis JSON biçiminde en fazla 5 sayfa döndürür. Her sayfada başlık (<code>title</code>), kısa açıklama (<code>description</code>), alıntı (<code>excerpt</code>) ve küçük görsel (<code>thumbnail</code>) bulunur.</li>
+      <li>Gelen veri işlenir: alıntıdaki HTML etiketleri temizlenir, cümle başları büyük harfe çevrilir, görsel adresi tamamlanır ve sonuçlar sitenin lacivert-altın kartlarına dönüştürülür.</li>
+     </ol>
+     <p class="api-kaynak">Neden bu API? Masallar Türk kültürüne ait olduğu için Türkçe kaynak gerekiyordu; servis ücretsizdir, API anahtarı istemez ve tarayıcıdan doğrudan çağrılabilir. İnternet bağlantısı yoksa sayfa bir uyarı gösterir, sitenin geri kalanı çalışmaya devam eder.</p>
+    </details>
+    <p id="apiIstek" class="api-kaynak api-istek"></p>
+   </section>
+   <section class="yeni-bolum" id="kesif-atolyesi"><p class="eyebrow">BÖLÜM 05 / ETKİLEŞİMLİ KEŞİF</p><h2>Masal Keşif Atölyesi</h2><p class="bolum-aciklama">Günün masalını keşfet, rastgele bir yıldız seç ve okuma yolculuğundaki ilerlemeni takip et.</p><div class="atolye-grid">
+<article class="atolye-kart"><span class="atolye-ikon">☼</span><p class="eyebrow">BUGÜNÜN YILDIZI</p><h3 id="gunBaslik">Günün masalı</h3><p id="gunBilgi" class="bolum-aciklama"></p><button class="ana-buton" onclick="gununMasaliniAc()">Günün masalını oku</button></article>
+<article class="atolye-kart"><span class="atolye-ikon">✧</span><p class="eyebrow">ŞANSINI DENE</p><h3>Rastgele masal</h3><p class="bolum-aciklama">Atlasın içinden rastgele bir yıldız seç.</p><button class="ana-buton" onclick="rastgeleMasalAc()">Bana masal seç</button></article>
+<article class="atolye-kart"><span class="atolye-ikon">✎</span><p class="eyebrow">OKUMA GÜNLÜĞÜ</p><h3>Kendi notların</h3><p class="bolum-aciklama">Masallarla ilgili düşüncelerini kaydet.</p><button class="ana-buton" onclick="document.getElementById('not-defterim').scrollIntoView({behavior:'smooth'})">Not defterine git</button></article></div>
+<div class="hedef-panel"><div><p class="eyebrow">OKUMA YOLCULUĞUN</p><h3>Atlası tamamlama hedefi</h3><p class="bolum-aciklama">10 masalın tamamını okuyarak keşif haritanı tamamla.</p></div><div class="hedef-sayi"><strong id="ilerlemeYuzde">0%</strong><div id="ilerlemeMetni" style="font-size:12px">0 / 10 masal</div></div><div class="hedef-zemin"><div id="ilerlemeCubuk" class="hedef-dolgu"></div></div><div id="rozetler" class="rozetler"></div></div></section>
+<section class="yeni-bolum" id="not-defterim"><p class="eyebrow">BÖLÜM 06 / OKUR DEFTERİ</p><h2>Masal Not Defterim</h2><p class="bolum-aciklama">Seçtiğin masalın sende bıraktığı düşünceyi yaz. Notların bu tarayıcıda saklanır.</p><div class="not-form"><label for="notMasalSec">Masal seç</label><select id="notMasalSec"></select><label for="notMetni">Notun</label><textarea id="notMetni" rows="4" placeholder="Bu masalda aklımda kalan..."></textarea><button class="ana-buton" onclick="notKaydet()">Notumu kaydet</button></div><div id="notListesi"></div></section>
+
+<section class="yeni-bolum" id="kelime-mercegi"><p class="eyebrow">BÖLÜM 07 / METİNDE ARA</p><h2>Kelime Merceği</h2><p class="bolum-aciklama">Bir kelimenin hangi masalların metninde geçtiğini bul.</p><div class="form-satir"><input id="mercekKelime" type="search" placeholder="Örn. padişah, kardeş, orman"><button class="ana-buton" onclick="kelimeMercegiAra()">Masallarda bul</button></div><div id="mercekSonuc" class="liste"><div class="bos">Aradığın kelimeyi yaz.</div></div></section>
+  </div>
+  <section class="okuma" id="okuma">
+   <button class="geri" onclick="anaSayfa(true)">
+    ← Masal Atlasına Dön
+   </button>
+   <div class="kitap">
+    <div class="ayarlar">
+     <button onclick="yaziBoyutu(-2)">
+      A−
+     </button>
+     <button onclick="yaziBoyutu(2)">
+      A+
+     </button>
+    </div>
+    <div class="kitap-sembol" id="okumaSembol">
+    </div>
+    <p class="kategori" id="okumaKategori">
+    </p>
+    <h2 id="okumaBaslik">
+    </h2>
+    <p class="kategori" id="okumaSure">
+    </p>
+    <hr/>
+    <article class="metin" id="masalMetni">
+    </article>
+    <section id="masalKelimeIzi" class="kelime-izi" aria-label="Bu masalın kelime izi"></section>
+    <section id="masalKultur" class="kelime-izi" aria-label="Bu masalın kültür izleri"></section>
+    <section id="masalQuiz" class="quiz-kart" aria-live="polite">
+      <div class="quiz-ust"><span>MASAL SONU / KÜÇÜK BİR SINAV</span><span id="quizSayac">0 / 3</span></div>
+      <h3>Masalı ne kadar hatırlıyorsun?</h3>
+      <p id="quizSoru">Masalı bitirdiğinde üç kısa soruyla kendini dene.</p>
+      <div id="quizSecenekler" class="quiz-secenekler"></div>
+      <p id="quizGeribildirim" class="quiz-geribildirim"></p>
+      <button id="quizSonraki" class="ana-buton" onclick="quizSonrakiSoru()" style="display:none">Sonraki soru</button>
+      <div id="quizSonuc" style="display:none"></div>
+    </section>
+    <hr/>
+    <p class="kaynak" id="kaynak">
+    </p>
+    <div class="okuma-ek">
+     <button class="aksiyon" id="okumaFavori" onclick="favoriDegistir(aktifMasal)">☆ Favorilere ekle</button>
+     <button class="aksiyon" id="okumaOkundu" onclick="okunduIsaretle(aktifMasal)">Okundu olarak işaretle</button>
+    </div>
+    <div class="gecis">
+     <button onclick="digerMasal(-1)">
+      ← Önceki
+     </button>
+     <button onclick="digerMasal(1)">
+      Sonraki →
+     </button>
+    </div>
+   </div>
+  </section>
+
+  <footer>
+   ✦ BİR VARMIŞ — MASAL ATLASI ✦
+   <br/>
+   <br/>
+   Metinler:
+   <a href="https://ekitap.ktb.gov.tr/TR-78473/masallar.html">
+    T.C. Kültür ve Turizm Bakanlığı Masallar Arşivi
+   </a>
+   <br/>
+   Derleyen ve yayımlayan bilgileri masal sayfalarında belirtilmiştir.
+   <br/>
+   Öğrenci projesi · Metin analizi Google Colab'da Python ile yapılmıştır · Kültür keşfi Türkçe Wikipedia REST API ile çalışır.
+  </footer>
+  <div id="masalOnizleme" class="onizleme-perde" role="dialog" aria-modal="true" aria-labelledby="onizlemeBaslik" style="display:none">
+    <div class="onizleme-kutu">
+      <button class="onizleme-kapat" onclick="masalOnizlemeKapat()" aria-label="Kapat">×</button>
+      <div id="onizlemeYildiz" class="onizleme-yildiz">✦</div>
+      <p id="onizlemeKategori" class="eyebrow"></p>
+      <h2 id="onizlemeBaslik"></h2>
+      <p id="onizlemeMetin"></p>
+      <div class="onizleme-dugme"><button class="ana-buton" id="onizlemeOku" onclick="onizlemedenOku()">Masalı keşfet</button></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+
+</body>
+</html>

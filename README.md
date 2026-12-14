@@ -50,11 +50,17 @@ style.css                                         → Harici CSS: renkler, galak
 script.js                                         → Harici JavaScript: masal verisi ve tüm etkileşimler, Wikipedia API
 masal_atlasi_10_masal_ve_genel_tam_analiz.ipynb   → Colab metin analizi
 masal_analiz_sonuclari.json                       → Analiz sonuçları
-svg-odevi/                                        → SVG kod manipülasyonu ödevi (RAWGraphs önce/sonra)
+odev-1-external-css-js/                           → 1. ödev: External CSS ve JS ile yapılandırma
+odev-2-svg-manipulasyonu/                         → 2. ödev: SVG kod manipülasyonu (RAWGraphs önce/sonra)
 ```
 
-## SVG kod manipülasyonu ödevi
-Colab analizindeki masal verisiyle RAWGraphs'ta baloncuk grafiği oluşturuldu, SVG çıktısı kod editöründe düzenlendi. Ayrıntılar: [`svg-odevi/README.md`](svg-odevi/README.md) · Canlı sayfa: https://ozgulidil4-lgtm.github.io/bir-varmis-masal-atlasi-final/svg-odevi/
+## Ödevler
+Dönem içindeki iki ödev, birbirine karışmasın diye ayrı klasörlerde durur. Her klasörün kendi README dosyası vardır.
+
+| Ödev | Klasör | Canlı sayfa |
+|---|---|---|
+| 1. External CSS ve JS ile Projenizi Yapılandırma | [`odev-1-external-css-js/`](odev-1-external-css-js/) | https://ozgulidil4-lgtm.github.io/bir-varmis-masal-atlasi-final/odev-1-external-css-js/index.html |
+| 2. SVG Kod Manipülasyonu (RAWGraphs önce/sonra) | [`odev-2-svg-manipulasyonu/`](odev-2-svg-manipulasyonu/) | https://ozgulidil4-lgtm.github.io/bir-varmis-masal-atlasi-final/odev-2-svg-manipulasyonu/index.html |
 
 ## Harici CSS ve JS yapısı
 Vizede tek bir `index.html` dosyası olan site, **HTML, CSS ve JavaScript olmak üzere üç ayrı dosyaya** ayrıldı.
@@ -68,13 +74,6 @@ Vizede tek bir `index.html` dosyası olan site, **HTML, CSS ve JavaScript olmak 
 1. Depoyu indirin ya da klonlayın.
 2. `index.html`, `style.css`, `script.js` ve `masal_analiz_sonuclari.json` dosyalarını **aynı klasörde** tutun.
 3. `index.html` dosyasını tarayıcıda açın. Kurulum gerekmez; yalnızca **Kültür Keşfi** (Wikipedia API) bölümü için internet bağlantısı gerekir.
-
-## Gereksinim kontrolü (External CSS ve JS ödevi)
-- [x] HTML, CSS ve JavaScript üç ayrı dosyada (`index.html`, `style.css`, `script.js`)
-- [x] CSS harici dosya olarak bağlı
-- [x] JavaScript harici dosya olarak bağlı
-- [x] Site ayrıştırmadan önceki hâliyle aynı görünür ve aynı çalışır
-- [x] Depo herkese açık, GitHub Pages ile yayında
 
 ## Vize sürümü
 Vizede teslim edilen ilk sürüm ayrı bir depoda: https://github.com/ozgulidil4-lgtm/bir-varmis-masal-atlasi
