@@ -1,0 +1,42 @@
+Bir Varmış – Masal Atlası | Playwright E2E test sonuçları
+Hedef: ../../index.html (depodaki site dosyası; canlı sitedekiyle aynı kod)
+Tarih: 20.12.2026 02:44
+
+[01] BAŞARILI   Sayfa yükleniyor ve başlık doğru
+      179 ms içinde yüklendi, başlık: Bir Varmış — Masal Atlası | Galaksi Haritası
+[02] BAŞARILI   Harici CSS ve JS bağlı, HTML'de satır içi JavaScript yok
+      style.css ve script.js bağlı; iç <style>: 0, iç <script>: 0
+[03] BAŞARILI   Atlasta 10 masal gösteriliyor
+      10 masal yıldızı bulundu
+[04] BAŞARILI   Arama kutusu masalları süzüyor
+      'keloğlan' → 2 masal; anlamsız aramada 'sonuç yok' mesajı görünüyor
+[05] BAŞARILI   Kategori filtresi çalışıyor
+      Büyülü → 3 masal, Tümü → 10 masal
+[06] BAŞARILI   Masal önizleme ve okuma ekranı açılıyor
+      'Kırkıncı Oda' açıldı, metin gösteriliyor
+[07] BAŞARILI   Yazı boyutu düğmeleri ve 14–28 px sınırları
+      Üst sınır 28px, alt sınır 14px
+[08] BAŞARILI   Sonraki ve önceki masala geçiş
+      Kırkıncı Oda → Nardaniye Hanım → Kırkıncı Oda
+[09] BAŞARILI   Mini test (quiz) soru ve cevaplarla çalışıyor
+      3 seçenek; cevap sonrası geri bildirim: “Doğru cevap! ✦”
+[10] BAŞARILI   Favori ve okundu işaretleri sayfa yenilense de kalıyor (localStorage)
+      Yenilemeden sonra favori: 1, okunan: 1
+[11] BAŞARILI   Not defterine not kaydediliyor
+      Not kaydedildi ve listede görünüyor
+[12] BAŞARILI   Kelime Merceği kelimenin geçtiği masalları buluyor
+      ‘padişah’ için sonuç listelendi
+[13] BAŞARILI   Colab analiz sonuçları sitede doğru gösteriliyor
+      4.536 token, 1.966 farklı kelime, en uzun masal Kırkıncı Oda
+[14] ATLANDI    Kültür Keşfi: Wikipedia REST API ile canlı arama
+      Bu ortamda internete erişim yok; hata mesajı doğru gösterildi
+[15] BAŞARILI   Cihaz uyumluluğu – Telefon (390×844): yatay taşma yok
+      scrollWidth taşması: 0 px
+[16] BAŞARILI   Cihaz uyumluluğu – Tablet (768×1024): yatay taşma yok
+      scrollWidth taşması: 0 px
+[17] BAŞARILI   Cihaz uyumluluğu – Masaüstü (1440×900): yatay taşma yok
+      scrollWidth taşması: 0 px
+[18] BAŞARILI   Tarayıcı konsolunda JavaScript hatası yok
+      Test boyunca hiç JavaScript hatası oluşmadı
+
+Toplam 18 test · 17 başarılı · 1 atlandı · 0 başarısız
