@@ -1,6 +1,6 @@
 """
 Bir Varmış – Masal Atlası | Playwright E2E (uçtan uca) kalite testi
-Programlamaya Giriş · Ders içi çalışma (16 Aralık 2026) · İdil Özgül – 86240056
+Programlamaya Giriş · 12. hafta ders içi çalışma · İdil Özgül – 86240056
 
 Kullanım:
     pip install playwright && playwright install chromium
