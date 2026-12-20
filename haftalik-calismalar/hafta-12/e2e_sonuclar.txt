@@ -1,9 +1,9 @@
 Bir Varmış – Masal Atlası | Playwright E2E test sonuçları
 Hedef: ../../index.html (depodaki site dosyası; canlı sitedekiyle aynı kod)
-Tarih: 20.12.2026 04:12
+Tarih: 20.12.2026 04:16
 
 [01] BAŞARILI   Sayfa yükleniyor ve başlık doğru
-      187 ms içinde yüklendi, başlık: Bir Varmış — Masal Atlası | Galaksi Haritası
+      299 ms içinde yüklendi, başlık: Bir Varmış — Masal Atlası | Galaksi Haritası
 [02] BAŞARILI   Harici CSS ve JS bağlı, HTML'de satır içi JavaScript yok
       style.css ve script.js bağlı; iç <style>: 0, iç <script>: 0
 [03] BAŞARILI   Atlasta 10 masal gösteriliyor

@@ -72,8 +72,8 @@ def t_yukleme(sayfa):
 
 @test("Harici CSS ve JS bağlı, HTML'de satır içi JavaScript yok")
 def t_harici(sayfa):
-    css = sayfa.locator('link[rel="stylesheet"][href="style.css"]').count()
-    js = sayfa.locator('script[src="script.js"]').count()
+    css = sayfa.locator('link[rel="stylesheet"][href^="style.css"]').count()
+    js = sayfa.locator('script[src^="script.js"]').count()
     ic_stil = sayfa.locator("style").count()
     ic_betik = sayfa.locator("script:not([src])").count()
     kontrol(css == 1 and js == 1, "style.css veya script.js bağlı değil")
