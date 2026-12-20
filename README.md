@@ -71,7 +71,7 @@ Vize sonrasındaki ders içi uygulamalar ve ödevlerin ekran görüntüleri [`ha
 | `hafta-8/` | Diziden Renkleri Kutulara Ver (CodePen): renk dizisi, `for` döngüsü ve `createElement` ile kutu oluşturma, `addEventListener` |
 | `hafta-9/` | Canvas ile üretken çizim (CodePen): rastgele yarım daireler, `fillText` ile kelimeler, `translate` / `rotate` ile döndürme |
 | `hafta-11/` | Space Explorer (CodePen): NASA API'lerinden görsel çekme ve arama · Haber verisi analizi (Colab): Google News RSS, `pandas`, kaynak ve tarih grafikleri, kelime bulutu |
-| `hafta-12/` | 12. hafta: Colab'da tokenization, stop word ve gürültü temizliği, temizlenmiş metnin txt olarak kaydı, "Masal Gökyüzü" ve "Masalların Kahramanları" karakter görselleri · Playwright ile 18 senaryoluk E2E kalite testi (`e2e_test.py`, test raporu) |
+| `hafta-12/` | 12. hafta: Colab'da tokenization, stop word ve gürültü temizliği, temizlenmiş metnin txt olarak kaydı, "Masal Gökyüzü", "Masalların Kahramanları", "Masalların Hayvanları" ve "Masalların Duygu Bahçesi" görselleri, sistem mimarisi ve kullanıcı akışı şemaları · Playwright ile 18 senaryoluk E2E kalite testi (`e2e_test.py`, test raporu) |
 | `odev-1-external-css-js/` | 1. ödevin ekran görüntüleri |
 | `odev-2-svg-manipulasyonu/` | 2. ödevin ekran görüntüleri |
 

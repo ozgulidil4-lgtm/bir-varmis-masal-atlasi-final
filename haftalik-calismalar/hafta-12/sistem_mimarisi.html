@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<style>
+  body { margin:0; padding:12px; font-family:Arial, sans-serif; background:#fff; }
+  .kanvas { width:1240px; background:#081326; border-radius:14px; padding:26px 26px 22px; color:#F4EBDD; box-sizing:border-box; }
+  h1 { font:normal 28px Georgia, serif; color:#D8B66A; text-align:center; margin:0; }
+  .alt { text-align:center; color:#A9B4C4; font-size:13px; margin:4px 0 22px; }
+  .izgara { display:grid; grid-template-columns:1fr 46px 1.15fr 46px 1fr; align-items:center; gap:0; }
+  .sutun { display:flex; flex-direction:column; gap:18px; }
+  .kutu { background:#122642; border:1.5px solid var(--r); border-radius:12px; overflow:hidden; }
+  .kutu h3 { margin:0; background:var(--r); color:#081326; font-size:13px; letter-spacing:.5px; padding:8px 12px; text-transform:uppercase; }
+  .kutu ul { margin:0; padding:10px 14px 12px 28px; font-size:12.5px; line-height:1.6; }
+  .kutu code { color:#F0D48E; font-size:12px; }
+  .ok { text-align:center; color:#D8B66A; font-size:30px; line-height:1; }
+  .ok small { display:block; font-size:10px; color:#A9B4C4; margin-top:2px; }
+  .lejant { margin-top:18px; text-align:center; font-size:12px; color:#A9B4C4; }
+</style></head><body>
+<div class="kanvas">
+  <h1>Bir Varmış – Masal Atlası · Uçtan Uca Sistem Mimarisi</h1>
+  <div class="alt">Veri işleme (NLP) · harici API · ön yüz · yayın ve kalite kontrol katmanları</div>
+  <div class="izgara">
+    <div class="sutun">
+      <div class="kutu" style="--r:#7FC8A9"><h3>1. Veri &amp; NLP katmanı (Google Colab)</h3><ul>
+        <li>10 masal metni (Python listesi)</li>
+        <li>Tokenization, stop word ve gürültü temizliği</li>
+        <li>Unigram, bigram, TF-IDF, duygu, uzunluk</li>
+        <li>Kelime bulutu, karakter / hayvan / duygu görselleri</li>
+        <li>Çıktılar: <code>masal_analiz_sonuclari.json</code>, <code>temizlenmis_*.txt</code></li></ul></div>
+      <div class="kutu" style="--r:#C9A7EB"><h3>2. Harici veri &amp; API katmanı</h3><ul>
+        <li>Türkçe Wikipedia REST API (<code>/v1/search/page</code>)</li>
+        <li><code>fetch()</code> + <code>async/await</code>, JSON yanıtı</li>
+        <li>Başlık, açıklama, görsel ve bağlantı</li>
+        <li>Hata durumunda uyarı mesajı</li></ul></div>
+    </div>
+    <div class="ok">→<small>JSON<br>sonuçları</small></div>
+    <div class="kutu" style="--r:#D8B66A"><h3>3. Ön yüz (front-end) mimarisi</h3><ul>
+      <li><code>index.html</code> – anlamsal HTML5: atlas, kütüphane, kelime evreni, kültür keşfi, keşif atölyesi, not defteri, kelime merceği, okuma ekranı; düğmeler <code>data-*</code> nitelikli</li>
+      <li><code>style.css</code> – gece mavisi / altın tema, CSS grid ve flexbox, galaksi haritası, media query ile telefon düzeni</li>
+      <li><code>script.js</code> – masal verisi (dizi + nesneler), arama ve kategori filtresi, <code>addEventListener</code> ile olay delegasyonu, okuma ekranı, mini test, analiz grafikleri</li>
+      <li><code>localStorage</code> – favoriler, okunanlar, kaldığın yer, notlar</li></ul></div>
+    <div class="ok">→<small>yayın &amp;<br>test</small></div>
+    <div class="kutu" style="--r:#E8836B"><h3>4. Yayın &amp; kalite kontrol</h3><ul>
+      <li>GitHub deposu (vize ve final ayrı)</li>
+      <li>GitHub Pages ile canlı site</li>
+      <li>Playwright Chromium E2E testi: 18 senaryo, 18/18 başarılı</li>
+      <li>Telefon 390 px · tablet 768 px · masaüstü 1440 px görünüm kontrolü</li>
+      <li>Konsol hatası kontrolü</li>
+      <li>Final raporu (PDF) ve README</li></ul></div>
+  </div>
+  <div class="lejant">Colab'da üretilen analiz sonuçları ve Wikipedia API'den gelen JSON verisi ön yüzde gösterilir; site GitHub Pages'te yayımlanır ve Playwright ile test edilir.</div>
+</div>
+</body></html>
