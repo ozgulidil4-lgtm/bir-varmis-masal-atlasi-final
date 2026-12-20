@@ -1,0 +1,485 @@
+{
+ "karakterler": [
+  {
+   "ad": "Kız",
+   "sayi": 74,
+   "figur": "👧",
+   "tur": "insan"
+  },
+  {
+   "ad": "Padişah",
+   "sayi": 40,
+   "figur": "👑",
+   "tur": "insan"
+  },
+  {
+   "ad": "Keloğlan",
+   "sayi": 27,
+   "figur": "🧑‍🦲",
+   "tur": "insan"
+  },
+  {
+   "ad": "Delikanlı",
+   "sayi": 27,
+   "figur": "🧑",
+   "tur": "insan"
+  },
+  {
+   "ad": "Şehzade",
+   "sayi": 25,
+   "figur": "🤴",
+   "tur": "insan"
+  },
+  {
+   "ad": "Kadın",
+   "sayi": 24,
+   "figur": "👩",
+   "tur": "insan"
+  },
+  {
+   "ad": "Kaplan",
+   "sayi": 20,
+   "figur": "🐯",
+   "tur": "hayvan"
+  },
+  {
+   "ad": "Peri",
+   "sayi": 18,
+   "figur": "🧚",
+   "tur": "doğaüstü"
+  },
+  {
+   "ad": "Dev",
+   "sayi": 17,
+   "figur": "👹",
+   "tur": "doğaüstü"
+  },
+  {
+   "ad": "Değirmenci",
+   "sayi": 16,
+   "figur": "🧑‍🌾",
+   "tur": "insan"
+  },
+  {
+   "ad": "Tilki",
+   "sayi": 13,
+   "figur": "🦊",
+   "tur": "hayvan"
+  },
+  {
+   "ad": "Kedi",
+   "sayi": 10,
+   "figur": "🐱",
+   "tur": "hayvan"
+  },
+  {
+   "ad": "Yılan",
+   "sayi": 8,
+   "figur": "🐍",
+   "tur": "hayvan"
+  },
+  {
+   "ad": "Köpek",
+   "sayi": 7,
+   "figur": "🐶",
+   "tur": "hayvan"
+  },
+  {
+   "ad": "Bülbül",
+   "sayi": 6,
+   "figur": "🐦",
+   "tur": "hayvan"
+  },
+  {
+   "ad": "Balık",
+   "sayi": 5,
+   "figur": "🐟",
+   "tur": "hayvan"
+  }
+ ],
+ "hayvanlar": [
+  {
+   "ad": "Kaplan",
+   "sayi": 20,
+   "figur": "🐯"
+  },
+  {
+   "ad": "Tilki",
+   "sayi": 13,
+   "figur": "🦊"
+  },
+  {
+   "ad": "Kedi",
+   "sayi": 10,
+   "figur": "🐱"
+  },
+  {
+   "ad": "Kuş",
+   "sayi": 8,
+   "figur": "🐦"
+  },
+  {
+   "ad": "Yılan",
+   "sayi": 8,
+   "figur": "🐍"
+  },
+  {
+   "ad": "Köpek",
+   "sayi": 7,
+   "figur": "🐶"
+  },
+  {
+   "ad": "Fare",
+   "sayi": 7,
+   "figur": "🐭"
+  },
+  {
+   "ad": "Güvercin",
+   "sayi": 7,
+   "figur": "🕊️"
+  },
+  {
+   "ad": "Bülbül",
+   "sayi": 6,
+   "figur": "🐤"
+  },
+  {
+   "ad": "Aslan",
+   "sayi": 5,
+   "figur": "🦁"
+  },
+  {
+   "ad": "Balık",
+   "sayi": 5,
+   "figur": "🐟"
+  },
+  {
+   "ad": "Tavuk",
+   "sayi": 5,
+   "figur": "🐔"
+  }
+ ],
+ "duygular": [
+  {
+   "ad": "Sevgi",
+   "sayi": 13,
+   "yon": "olumlu"
+  },
+  {
+   "ad": "İyilik",
+   "sayi": 10,
+   "yon": "olumlu"
+  },
+  {
+   "ad": "Sevinç",
+   "sayi": 8,
+   "yon": "olumlu"
+  },
+  {
+   "ad": "Dostluk",
+   "sayi": 7,
+   "yon": "olumlu"
+  },
+  {
+   "ad": "Cesaret",
+   "sayi": 2,
+   "yon": "olumlu"
+  },
+  {
+   "ad": "Üzüntü",
+   "sayi": 10,
+   "yon": "olumsuz"
+  },
+  {
+   "ad": "Korku",
+   "sayi": 8,
+   "yon": "olumsuz"
+  },
+  {
+   "ad": "Öfke",
+   "sayi": 6,
+   "yon": "olumsuz"
+  },
+  {
+   "ad": "Kıskançlık",
+   "sayi": 4,
+   "yon": "olumsuz"
+  },
+  {
+   "ad": "Pişmanlık",
+   "sayi": 4,
+   "yon": "olumsuz"
+  }
+ ],
+ "ag": {
+  "dugumler": [
+   {
+    "ad": "Kız",
+    "x": -0.212,
+    "y": 0.103
+   },
+   {
+    "ad": "Padişah",
+    "x": -0.092,
+    "y": -0.195
+   },
+   {
+    "ad": "Keloğlan",
+    "x": 0.179,
+    "y": -0.501
+   },
+   {
+    "ad": "Delikanlı",
+    "x": -0.757,
+    "y": 0.209
+   },
+   {
+    "ad": "Şehzade",
+    "x": 0.463,
+    "y": 0.232
+   },
+   {
+    "ad": "Kadın",
+    "x": 0.078,
+    "y": 0.013
+   },
+   {
+    "ad": "Kaplan",
+    "x": 0.513,
+    "y": 0.552
+   },
+   {
+    "ad": "Peri",
+    "x": -0.395,
+    "y": 0.36
+   },
+   {
+    "ad": "Dev",
+    "x": 0.093,
+    "y": 0.354
+   },
+   {
+    "ad": "Değirmenci",
+    "x": -0.555,
+    "y": -0.007
+   },
+   {
+    "ad": "Tilki",
+    "x": -0.209,
+    "y": 0.645
+   },
+   {
+    "ad": "Kedi",
+    "x": 0.522,
+    "y": -0.841
+   },
+   {
+    "ad": "Yılan",
+    "x": -0.143,
+    "y": -1.0
+   },
+   {
+    "ad": "Köpek",
+    "x": 0.767,
+    "y": -0.345
+   },
+   {
+    "ad": "Bülbül",
+    "x": -0.475,
+    "y": -0.435
+   },
+   {
+    "ad": "Balık",
+    "x": 0.223,
+    "y": 0.857
+   }
+  ],
+  "baglar": [
+   {
+    "a": "Kız",
+    "b": "Peri",
+    "agirlik": 14
+   },
+   {
+    "a": "Kız",
+    "b": "Padişah",
+    "agirlik": 10
+   },
+   {
+    "a": "Kadın",
+    "b": "Kız",
+    "agirlik": 6
+   },
+   {
+    "a": "Delikanlı",
+    "b": "Kız",
+    "agirlik": 4
+   },
+   {
+    "a": "Kadın",
+    "b": "Şehzade",
+    "agirlik": 3
+   },
+   {
+    "a": "Dev",
+    "b": "Şehzade",
+    "agirlik": 3
+   },
+   {
+    "a": "Keloğlan",
+    "b": "Padişah",
+    "agirlik": 3
+   },
+   {
+    "a": "Keloğlan",
+    "b": "Kız",
+    "agirlik": 3
+   },
+   {
+    "a": "Kedi",
+    "b": "Köpek",
+    "agirlik": 3
+   },
+   {
+    "a": "Değirmenci",
+    "b": "Tilki",
+    "agirlik": 3
+   },
+   {
+    "a": "Dev",
+    "b": "Kız",
+    "agirlik": 2
+   },
+   {
+    "a": "Dev",
+    "b": "Peri",
+    "agirlik": 2
+   },
+   {
+    "a": "Kız",
+    "b": "Şehzade",
+    "agirlik": 2
+   },
+   {
+    "a": "Kaplan",
+    "b": "Padişah",
+    "agirlik": 2
+   },
+   {
+    "a": "Dev",
+    "b": "Kaplan",
+    "agirlik": 2
+   },
+   {
+    "a": "Keloğlan",
+    "b": "Yılan",
+    "agirlik": 2
+   },
+   {
+    "a": "Padişah",
+    "b": "Yılan",
+    "agirlik": 2
+   },
+   {
+    "a": "Kadın",
+    "b": "Keloğlan",
+    "agirlik": 2
+   },
+   {
+    "a": "Kedi",
+    "b": "Keloğlan",
+    "agirlik": 2
+   },
+   {
+    "a": "Keloğlan",
+    "b": "Köpek",
+    "agirlik": 2
+   },
+   {
+    "a": "Bülbül",
+    "b": "Dev",
+    "agirlik": 1
+   },
+   {
+    "a": "Bülbül",
+    "b": "Kız",
+    "agirlik": 1
+   },
+   {
+    "a": "Bülbül",
+    "b": "Peri",
+    "agirlik": 1
+   },
+   {
+    "a": "Bülbül",
+    "b": "Kedi",
+    "agirlik": 1
+   },
+   {
+    "a": "Bülbül",
+    "b": "Padişah",
+    "agirlik": 1
+   },
+   {
+    "a": "Dev",
+    "b": "Padişah",
+    "agirlik": 1
+   },
+   {
+    "a": "Kadın",
+    "b": "Padişah",
+    "agirlik": 1
+   },
+   {
+    "a": "Kaplan",
+    "b": "Şehzade",
+    "agirlik": 1
+   },
+   {
+    "a": "Delikanlı",
+    "b": "Kadın",
+    "agirlik": 1
+   },
+   {
+    "a": "Kadın",
+    "b": "Peri",
+    "agirlik": 1
+   },
+   {
+    "a": "Delikanlı",
+    "b": "Peri",
+    "agirlik": 1
+   },
+   {
+    "a": "Balık",
+    "b": "Kız",
+    "agirlik": 1
+   },
+   {
+    "a": "Balık",
+    "b": "Peri",
+    "agirlik": 1
+   },
+   {
+    "a": "Delikanlı",
+    "b": "Padişah",
+    "agirlik": 1
+   },
+   {
+    "a": "Balık",
+    "b": "Köpek",
+    "agirlik": 1
+   },
+   {
+    "a": "Değirmenci",
+    "b": "Kız",
+    "agirlik": 1
+   },
+   {
+    "a": "Değirmenci",
+    "b": "Padişah",
+    "agirlik": 1
+   }
+  ]
+ }
+}

@@ -16,6 +16,7 @@
     <a href="#atlas" data-bolum="atlas">Masal Atlası</a>
     <a href="#kutuphanem" data-bolum="kutuphanem">Kütüphanem</a>
     <a href="#analiz" data-bolum="analiz">Masal Analizi</a>
+    <a href="#karakter-evreni" data-bolum="karakter-evreni">Karakter Evreni</a>
     <a href="#kultur" data-bolum="kultur">Kültür Keşfi</a>
     <a href="#kesif-atolyesi" data-bolum="kesif-atolyesi">Atölye</a>
     <a href="#not-defterim" data-bolum="not-defterim">Not Defterim</a>
@@ -189,6 +190,40 @@
       <li>Duygu sözlüğünde 32 olumlu, 13 olumsuz eşleşme bulundu. <strong>Kırkıncı Oda</strong> olumsuz eğilim gösteren tek masaldır; Ali Cengiz Oyunu'nda sözlükle hiç eşleşme yoktur.</li>
      </ul>
      <p class="api-kaynak">Yöntem notu: Duygu analizi küçük bir olumlu/olumsuz kelime sözlüğüne dayanır; bağlamı, ironiyi ve olumsuzluk yapılarını değerlendirmez. Sonuçlar kesin bir ölçüm değil, yaklaşık bir eğilimdir. Tokenization sırasında Türkçe “İ/I” harfleri doğru küçültülmüş ve “Nardaniye'nin” gibi kelimelerde kesme işaretinden sonraki ek atılmıştır.</p>
+    </div>
+   </section>
+
+   <section class="yeni-bolum" id="karakter-evreni">
+    <p class="eyebrow">BÖLÜM 03 · DEVAMI / NLP GÖRSELLEŞTİRME</p>
+    <h2>Masalların Karakter Evreni</h2>
+    <p class="bolum-aciklama">On masalın metni Google Colab'da tokenization ve stop word temizliğinden geçirildi; temizlenmiş metinde karakterler, hayvanlar ve duygu kavramları kök eşleştirmeyle sayıldı. Aynı cümlede geçen karakterler arasındaki bağlar da bir ağ olarak çıkarıldı. Sonuçlar <code>masal_karakter_evreni.json</code> dosyasından bu bölüme aktarıldı.</p>
+
+    <div class="analiz-blok">
+     <p class="eyebrow">MASALLARIN KAHRAMANLARI</p>
+     <h3>Kim kaç kez geçiyor?</h3>
+     <div class="kahraman-kartlari" id="kahramanKartlari"></div>
+     <p class="ke-lejant"><span style="background:#d8b66a"></span>İnsan<span style="background:#7fc8a9"></span>Hayvan<span style="background:#c9a7eb"></span>Doğaüstü varlık · figür büyüklüğü = geçme sayısı</p>
+    </div>
+
+    <div class="analiz-blok">
+     <p class="eyebrow">MASAL ARKADAŞLARI</p>
+     <h3>Masalların hayvanları</h3>
+     <div class="hayvan-sirasi" id="hayvanSirasi"></div>
+    </div>
+
+    <div class="analiz-blok">
+     <p class="eyebrow">DUYGU HARİTASI</p>
+     <h3>Masalların duygu bahçesi</h3>
+     <p class="bolum-aciklama">Çiçeğin boyu kavramın on masalda geçme sayısını gösterir. Sıcak renkler olumlu, soğuk renkler olumsuz duygulardır.</p>
+     <div class="duygu-bahcesi" id="duyguBahcesi"></div>
+    </div>
+
+    <div class="analiz-blok">
+     <p class="eyebrow">KARAKTER AĞI</p>
+     <h3>Kim kiminle aynı cümlede?</h3>
+     <p class="bolum-aciklama">Bir yıldızın üzerine gel: o karakterin bağları parlar ve kimlerle birlikte geçtiği aşağıda yazar. Çizgi kalınlığı, iki karakterin birlikte geçtiği cümle sayısını gösterir.</p>
+     <div class="karakter-agi"><svg id="karakterAgi" viewBox="0 0 1000 560" role="img" aria-label="Masal karakterlerinin ağı"></svg></div>
+     <p class="ag-bilgi" id="agBilgi">Bir karakterin üzerine gel.</p>
     </div>
    </section>
 

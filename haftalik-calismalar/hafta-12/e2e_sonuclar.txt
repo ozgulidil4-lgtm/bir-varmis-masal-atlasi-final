@@ -1,9 +1,9 @@
 Bir Varmış – Masal Atlası | Playwright E2E test sonuçları
 Hedef: ../../index.html (depodaki site dosyası; canlı sitedekiyle aynı kod)
-Tarih: 20.12.2026 02:44
+Tarih: 20.12.2026 04:12
 
 [01] BAŞARILI   Sayfa yükleniyor ve başlık doğru
-      179 ms içinde yüklendi, başlık: Bir Varmış — Masal Atlası | Galaksi Haritası
+      187 ms içinde yüklendi, başlık: Bir Varmış — Masal Atlası | Galaksi Haritası
 [02] BAŞARILI   Harici CSS ve JS bağlı, HTML'de satır içi JavaScript yok
       style.css ve script.js bağlı; iç <style>: 0, iç <script>: 0
 [03] BAŞARILI   Atlasta 10 masal gösteriliyor
@@ -28,15 +28,17 @@ Tarih: 20.12.2026 02:44
       ‘padişah’ için sonuç listelendi
 [13] BAŞARILI   Colab analiz sonuçları sitede doğru gösteriliyor
       4.536 token, 1.966 farklı kelime, en uzun masal Kırkıncı Oda
-[14] ATLANDI    Kültür Keşfi: Wikipedia REST API ile canlı arama
+[14] BAŞARILI   Karakter Evreni: kahramanlar, hayvanlar, duygu bahçesi ve karakter ağı
+      16 kahraman, 12 hayvan, 10 çiçek, 16 düğümlü ağ; ‘Kız’ → Peri (14), Padişah (10)…
+[15] ATLANDI    Kültür Keşfi: Wikipedia REST API ile canlı arama
       Bu ortamda internete erişim yok; hata mesajı doğru gösterildi
-[15] BAŞARILI   Cihaz uyumluluğu – Telefon (390×844): yatay taşma yok
+[16] BAŞARILI   Cihaz uyumluluğu – Telefon (390×844): yatay taşma yok
       scrollWidth taşması: 0 px
-[16] BAŞARILI   Cihaz uyumluluğu – Tablet (768×1024): yatay taşma yok
+[17] BAŞARILI   Cihaz uyumluluğu – Tablet (768×1024): yatay taşma yok
       scrollWidth taşması: 0 px
-[17] BAŞARILI   Cihaz uyumluluğu – Masaüstü (1440×900): yatay taşma yok
+[18] BAŞARILI   Cihaz uyumluluğu – Masaüstü (1440×900): yatay taşma yok
       scrollWidth taşması: 0 px
-[18] BAŞARILI   Tarayıcı konsolunda JavaScript hatası yok
+[19] BAŞARILI   Tarayıcı konsolunda JavaScript hatası yok
       Test boyunca hiç JavaScript hatası oluşmadı
 
-Toplam 18 test · 17 başarılı · 1 atlandı · 0 başarısız
+Toplam 19 test · 18 başarılı · 1 atlandı · 0 başarısız

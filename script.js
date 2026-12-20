@@ -526,3 +526,112 @@ document.getElementById('arama').addEventListener('input', function () {
 document.getElementById('apiArama').addEventListener('keydown', function (olay) {
   if (olay.key === 'Enter') kulturAra();
 });
+
+
+/* ===== 6. bölüm: Masalların Karakter Evreni =====
+   Veriler 12. hafta Colab defterinden (masal_karakter_evreni.json) alındı. */
+const KARAKTER_EVRENI = {"karakterler": [{"ad": "Kız", "sayi": 74, "figur": "👧", "tur": "insan"}, {"ad": "Padişah", "sayi": 40, "figur": "👑", "tur": "insan"}, {"ad": "Keloğlan", "sayi": 27, "figur": "🧑‍🦲", "tur": "insan"}, {"ad": "Delikanlı", "sayi": 27, "figur": "🧑", "tur": "insan"}, {"ad": "Şehzade", "sayi": 25, "figur": "🤴", "tur": "insan"}, {"ad": "Kadın", "sayi": 24, "figur": "👩", "tur": "insan"}, {"ad": "Kaplan", "sayi": 20, "figur": "🐯", "tur": "hayvan"}, {"ad": "Peri", "sayi": 18, "figur": "🧚", "tur": "doğaüstü"}, {"ad": "Dev", "sayi": 17, "figur": "👹", "tur": "doğaüstü"}, {"ad": "Değirmenci", "sayi": 16, "figur": "🧑‍🌾", "tur": "insan"}, {"ad": "Tilki", "sayi": 13, "figur": "🦊", "tur": "hayvan"}, {"ad": "Kedi", "sayi": 10, "figur": "🐱", "tur": "hayvan"}, {"ad": "Yılan", "sayi": 8, "figur": "🐍", "tur": "hayvan"}, {"ad": "Köpek", "sayi": 7, "figur": "🐶", "tur": "hayvan"}, {"ad": "Bülbül", "sayi": 6, "figur": "🐦", "tur": "hayvan"}, {"ad": "Balık", "sayi": 5, "figur": "🐟", "tur": "hayvan"}], "hayvanlar": [{"ad": "Kaplan", "sayi": 20, "figur": "🐯"}, {"ad": "Tilki", "sayi": 13, "figur": "🦊"}, {"ad": "Kedi", "sayi": 10, "figur": "🐱"}, {"ad": "Kuş", "sayi": 8, "figur": "🐦"}, {"ad": "Yılan", "sayi": 8, "figur": "🐍"}, {"ad": "Köpek", "sayi": 7, "figur": "🐶"}, {"ad": "Fare", "sayi": 7, "figur": "🐭"}, {"ad": "Güvercin", "sayi": 7, "figur": "🕊️"}, {"ad": "Bülbül", "sayi": 6, "figur": "🐤"}, {"ad": "Aslan", "sayi": 5, "figur": "🦁"}, {"ad": "Balık", "sayi": 5, "figur": "🐟"}, {"ad": "Tavuk", "sayi": 5, "figur": "🐔"}], "duygular": [{"ad": "Sevgi", "sayi": 13, "yon": "olumlu"}, {"ad": "İyilik", "sayi": 10, "yon": "olumlu"}, {"ad": "Sevinç", "sayi": 8, "yon": "olumlu"}, {"ad": "Dostluk", "sayi": 7, "yon": "olumlu"}, {"ad": "Cesaret", "sayi": 2, "yon": "olumlu"}, {"ad": "Üzüntü", "sayi": 10, "yon": "olumsuz"}, {"ad": "Korku", "sayi": 8, "yon": "olumsuz"}, {"ad": "Öfke", "sayi": 6, "yon": "olumsuz"}, {"ad": "Kıskançlık", "sayi": 4, "yon": "olumsuz"}, {"ad": "Pişmanlık", "sayi": 4, "yon": "olumsuz"}], "ag": {"dugumler": [{"ad": "Kız", "x": -0.212, "y": 0.103}, {"ad": "Padişah", "x": -0.092, "y": -0.195}, {"ad": "Keloğlan", "x": 0.179, "y": -0.501}, {"ad": "Delikanlı", "x": -0.757, "y": 0.209}, {"ad": "Şehzade", "x": 0.463, "y": 0.232}, {"ad": "Kadın", "x": 0.078, "y": 0.013}, {"ad": "Kaplan", "x": 0.513, "y": 0.552}, {"ad": "Peri", "x": -0.395, "y": 0.36}, {"ad": "Dev", "x": 0.093, "y": 0.354}, {"ad": "Değirmenci", "x": -0.555, "y": -0.007}, {"ad": "Tilki", "x": -0.209, "y": 0.645}, {"ad": "Kedi", "x": 0.522, "y": -0.841}, {"ad": "Yılan", "x": -0.143, "y": -1.0}, {"ad": "Köpek", "x": 0.767, "y": -0.345}, {"ad": "Bülbül", "x": -0.475, "y": -0.435}, {"ad": "Balık", "x": 0.223, "y": 0.857}], "baglar": [{"a": "Kız", "b": "Peri", "agirlik": 14}, {"a": "Kız", "b": "Padişah", "agirlik": 10}, {"a": "Kadın", "b": "Kız", "agirlik": 6}, {"a": "Delikanlı", "b": "Kız", "agirlik": 4}, {"a": "Kadın", "b": "Şehzade", "agirlik": 3}, {"a": "Dev", "b": "Şehzade", "agirlik": 3}, {"a": "Keloğlan", "b": "Padişah", "agirlik": 3}, {"a": "Keloğlan", "b": "Kız", "agirlik": 3}, {"a": "Kedi", "b": "Köpek", "agirlik": 3}, {"a": "Değirmenci", "b": "Tilki", "agirlik": 3}, {"a": "Dev", "b": "Kız", "agirlik": 2}, {"a": "Dev", "b": "Peri", "agirlik": 2}, {"a": "Kız", "b": "Şehzade", "agirlik": 2}, {"a": "Kaplan", "b": "Padişah", "agirlik": 2}, {"a": "Dev", "b": "Kaplan", "agirlik": 2}, {"a": "Keloğlan", "b": "Yılan", "agirlik": 2}, {"a": "Padişah", "b": "Yılan", "agirlik": 2}, {"a": "Kadın", "b": "Keloğlan", "agirlik": 2}, {"a": "Kedi", "b": "Keloğlan", "agirlik": 2}, {"a": "Keloğlan", "b": "Köpek", "agirlik": 2}, {"a": "Bülbül", "b": "Dev", "agirlik": 1}, {"a": "Bülbül", "b": "Kız", "agirlik": 1}, {"a": "Bülbül", "b": "Peri", "agirlik": 1}, {"a": "Bülbül", "b": "Kedi", "agirlik": 1}, {"a": "Bülbül", "b": "Padişah", "agirlik": 1}, {"a": "Dev", "b": "Padişah", "agirlik": 1}, {"a": "Kadın", "b": "Padişah", "agirlik": 1}, {"a": "Kaplan", "b": "Şehzade", "agirlik": 1}, {"a": "Delikanlı", "b": "Kadın", "agirlik": 1}, {"a": "Kadın", "b": "Peri", "agirlik": 1}, {"a": "Delikanlı", "b": "Peri", "agirlik": 1}, {"a": "Balık", "b": "Kız", "agirlik": 1}, {"a": "Balık", "b": "Peri", "agirlik": 1}, {"a": "Delikanlı", "b": "Padişah", "agirlik": 1}, {"a": "Balık", "b": "Köpek", "agirlik": 1}, {"a": "Değirmenci", "b": "Kız", "agirlik": 1}, {"a": "Değirmenci", "b": "Padişah", "agirlik": 1}]}};
+
+const TUR_RENGI = { 'insan': '#d8b66a', 'hayvan': '#7fc8a9', 'doğaüstü': '#c9a7eb' };
+
+function kahramanlariCiz() {
+  const alan = document.getElementById('kahramanKartlari');
+  const enCok = KARAKTER_EVRENI.karakterler[0].sayi;
+  alan.innerHTML = KARAKTER_EVRENI.karakterler.map(function (k, i) {
+    const boyut = Math.round(30 + 52 * k.sayi / enCok);
+    return '<div class="kahraman" style="--tur:' + TUR_RENGI[k.tur] + ';animation-delay:' + (i * 0.15).toFixed(2) + 's">' +
+      '<div class="figur" style="font-size:' + boyut + 'px">' + k.figur + '</div>' +
+      '<b>' + k.ad + '</b><small>' + k.sayi + ' kez</small><i>' + k.tur + '</i></div>';
+  }).join('');
+}
+
+function hayvanlariCiz() {
+  const alan = document.getElementById('hayvanSirasi');
+  const enCok = KARAKTER_EVRENI.hayvanlar[0].sayi;
+  alan.innerHTML = KARAKTER_EVRENI.hayvanlar.map(function (h, i) {
+    const boyut = Math.round(28 + 52 * h.sayi / enCok);
+    return '<div class="hayvan" style="animation-delay:' + (i * 0.18).toFixed(2) + 's">' +
+      '<div class="figur" style="font-size:' + boyut + 'px">' + h.figur + '</div>' +
+      '<b>' + h.ad + '</b><small>' + h.sayi + ' tekrar</small></div>';
+  }).join('');
+}
+
+function duyguBahcesiniCiz() {
+  const sicak = ['#e8836b', '#f2b84b', '#e57aa6', '#f29e4c', '#d96c6c'];
+  const soguk = ['#6c8ebf', '#8a7cc2', '#5fa8a0', '#7a9cc6', '#9c88b8'];
+  const enCok = Math.max.apply(null, KARAKTER_EVRENI.duygular.map(function (d) { return d.sayi; }));
+  document.getElementById('duyguBahcesi').innerHTML = KARAKTER_EVRENI.duygular.map(function (d, i) {
+    const renk = (d.yon === 'olumlu' ? sicak : soguk)[i % 5];
+    const boy = 60 + 130 * d.sayi / enCok, tac = 14 + 20 * d.sayi / enCok;
+    let yapraklar = '';
+    for (let a = 0; a < 360; a += 60) {
+      yapraklar += '<ellipse cx="45" cy="' + (45 - tac * 0.55).toFixed(1) + '" rx="' + (tac * 0.42).toFixed(1) +
+        '" ry="' + (tac * 0.62).toFixed(1) + '" fill="' + renk + '" transform="rotate(' + a + ' 45 45)"/>';
+    }
+    return '<div class="cicek" style="animation-delay:' + (i * 0.22).toFixed(2) + 's">' +
+      '<svg viewBox="0 0 90 ' + Math.round(boy + 52) + '" width="80" height="' + Math.round((boy + 52) * 0.89) + '" aria-hidden="true">' +
+      '<path d="M45 45 Q' + (40 + i % 3 * 4) + ' ' + Math.round(45 + boy / 2) + ' 45 ' + Math.round(boy + 52) + '" stroke="#5e8c4a" stroke-width="4" fill="none"/>' +
+      '<ellipse cx="34" cy="' + Math.round(45 + boy * 0.6) + '" rx="10" ry="4.5" fill="#7faf62" transform="rotate(-30 34 ' + Math.round(45 + boy * 0.6) + ')"/>' +
+      yapraklar + '<circle cx="45" cy="45" r="' + (tac * 0.38).toFixed(1) + '" fill="#fff3c4"/></svg>' +
+      '<b>' + d.ad + '</b><small>' + d.sayi + ' tekrar</small></div>';
+  }).join('');
+}
+
+function karakterAginiCiz() {
+  const svg = document.getElementById('karakterAgi');
+  const ag = KARAKTER_EVRENI.ag;
+  const sayilar = {};
+  KARAKTER_EVRENI.karakterler.forEach(function (k) { sayilar[k.ad] = k.sayi; });
+  const xs = ag.dugumler.map(function (d) { return d.x; }), ys = ag.dugumler.map(function (d) { return d.y; });
+  const minX = Math.min.apply(null, xs), maxX = Math.max.apply(null, xs);
+  const minY = Math.min.apply(null, ys), maxY = Math.max.apply(null, ys);
+  const yer = {};
+  ag.dugumler.forEach(function (d) {
+    yer[d.ad] = { x: 80 + 840 * (d.x - minX) / (maxX - minX), y: 515 - 450 * (d.y - minY) / (maxY - minY) };
+  });
+  const enAgir = ag.baglar[0].agirlik, enCok = KARAKTER_EVRENI.karakterler[0].sayi;
+  let icerik = '';
+  ag.baglar.forEach(function (b) {
+    icerik += '<line x1="' + yer[b.a].x.toFixed(1) + '" y1="' + yer[b.a].y.toFixed(1) + '" x2="' + yer[b.b].x.toFixed(1) +
+      '" y2="' + yer[b.b].y.toFixed(1) + '" stroke-width="' + (0.8 + 4.2 * b.agirlik / enAgir).toFixed(1) +
+      '" opacity="' + (0.18 + 0.6 * b.agirlik / enAgir).toFixed(2) + '" data-a="' + b.a + '" data-b="' + b.b + '"/>';
+  });
+  ag.dugumler.forEach(function (d) {
+    const r = 6 + 20 * Math.sqrt(sayilar[d.ad] / enCok);
+    icerik += '<g class="dugum" data-karakter="' + d.ad + '"><circle class="hale" cx="' + yer[d.ad].x.toFixed(1) + '" cy="' +
+      yer[d.ad].y.toFixed(1) + '" r="' + (r * 1.9).toFixed(1) + '"/><circle cx="' + yer[d.ad].x.toFixed(1) + '" cy="' +
+      yer[d.ad].y.toFixed(1) + '" r="' + r.toFixed(1) + '"/><text x="' + yer[d.ad].x.toFixed(1) + '" y="' +
+      (yer[d.ad].y - r - 8).toFixed(1) + '">' + d.ad + ' (' + sayilar[d.ad] + ')</text></g>';
+  });
+  svg.innerHTML = icerik;
+
+  const kap = svg.parentElement, bilgi = document.getElementById('agBilgi');
+  svg.querySelectorAll('.dugum').forEach(function (dugum) {
+    dugum.addEventListener('mouseenter', function () {
+      const ad = dugum.dataset.karakter, komsular = [];
+      kap.classList.add('odak');
+      dugum.classList.add('aktif');
+      svg.querySelectorAll('line').forEach(function (cizgi) {
+        if (cizgi.dataset.a === ad || cizgi.dataset.b === ad) {
+          cizgi.classList.add('aktif');
+          const diger = cizgi.dataset.a === ad ? cizgi.dataset.b : cizgi.dataset.a;
+          const b = ag.baglar.find(function (x) { return (x.a === ad && x.b === diger) || (x.b === ad && x.a === diger); });
+          komsular.push(diger + ' (' + b.agirlik + ')');
+          svg.querySelector('.dugum[data-karakter="' + diger + '"]').classList.add('aktif');
+        }
+      });
+      bilgi.innerHTML = '<b>' + ad + '</b> en çok şu karakterlerle aynı cümlede geçiyor: ' +
+        (komsular.length ? komsular.join(', ') : 'yok');
+    });
+    dugum.addEventListener('mouseleave', function () {
+      kap.classList.remove('odak');
+      svg.querySelectorAll('.aktif').forEach(function (o) { o.classList.remove('aktif'); });
+      bilgi.textContent = 'Bir karakterin üzerine gel.';
+    });
+  });
+}
+
+kahramanlariCiz();
+hayvanlariCiz();
+duyguBahcesiniCiz();
+karakterAginiCiz();

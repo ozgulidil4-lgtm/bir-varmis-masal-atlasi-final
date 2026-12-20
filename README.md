@@ -12,6 +12,7 @@ Türk halk masallarını bir galaksi haritası üzerinde yıldızlar olarak suna
 - **Galaksi haritası:** 10 masal, haritada farklı boyutlarda gezegen/yıldız olarak yer alır.
 - **Kütüphanem:** Masalları arama, kategoriye göre süzme, okuma ekranı, yazı boyutu ayarı, önceki/sonraki masala geçiş.
 - **Masalların Kelime Evreni:** Colab analizinin sonuçları (sık kelimeler, kelime çiftleri, TF-IDF anahtar kelimeleri, duygu eğilimi, uzunluk karşılaştırması) sitede görselleştirilir.
+- **Masalların Karakter Evreni:** 12. hafta Colab çalışmasının sonuçları (`masal_karakter_evreni.json`): figürlü kahraman kartları, masalların hayvanları, duygu bahçesi ve aynı cümlede geçen karakterleri gösteren etkileşimli karakter ağı.
 - **Kültür Keşfi:** Wikipedia API ile masallardaki kavramlar hakkında canlı arama.
 - **Masal Keşif Atölyesi, Masal Not Defterim, Kelime Merceği:** Okuru masalla etkileşime sokan mini etkinlikler.
 - Mobil uyumlu tasarım.
@@ -50,6 +51,7 @@ style.css                                         → Harici CSS: renkler, galak
 script.js                                         → Harici JavaScript: masal verisi ve tüm etkileşimler, Wikipedia API
 masal_atlasi_10_masal_ve_genel_tam_analiz.ipynb   → Colab metin analizi
 masal_analiz_sonuclari.json                       → Analiz sonuçları
+masal_karakter_evreni.json                        → 12. hafta karakter, hayvan, duygu ve karakter ağı sonuçları
 odev-1-external-css-js/                           → 1. ödev: External CSS ve JS ile yapılandırma
 odev-2-svg-manipulasyonu/                         → 2. ödev: SVG kod manipülasyonu (RAWGraphs önce/sonra)
 haftalik-calismalar/                              → Vize sonrası (8. haftadan itibaren) çalışmaların ekran görüntüleri
@@ -71,7 +73,7 @@ Vize sonrasındaki ders içi uygulamalar ve ödevlerin ekran görüntüleri [`ha
 | `hafta-8/` | Diziden Renkleri Kutulara Ver (CodePen): renk dizisi, `for` döngüsü ve `createElement` ile kutu oluşturma, `addEventListener` |
 | `hafta-9/` | Canvas ile üretken çizim (CodePen): rastgele yarım daireler, `fillText` ile kelimeler, `translate` / `rotate` ile döndürme |
 | `hafta-11/` | Space Explorer (CodePen): NASA API'lerinden görsel çekme ve arama · Haber verisi analizi (Colab): Google News RSS, `pandas`, kaynak ve tarih grafikleri, kelime bulutu |
-| `hafta-12/` | 12. hafta: Colab'da tokenization, stop word ve gürültü temizliği, temizlenmiş metnin txt olarak kaydı, "Masal Gökyüzü", "Masalların Kahramanları", "Masalların Hayvanları" ve "Masalların Duygu Bahçesi" görselleri, sistem mimarisi ve kullanıcı akışı şemaları · Playwright ile 18 senaryoluk E2E kalite testi (`e2e_test.py`, test raporu) |
+| `hafta-12/` | 12. hafta: Colab'da tokenization, stop word ve gürültü temizliği, temizlenmiş metnin txt olarak kaydı, "Masal Gökyüzü", "Masalların Kahramanları", "Masalların Hayvanları" ve "Masalların Duygu Bahçesi" görselleri, sistem mimarisi ve kullanıcı akışı şemaları · Playwright ile 19 senaryoluk E2E kalite testi (`e2e_test.py`, test raporu) |
 | `odev-1-external-css-js/` | 1. ödevin ekran görüntüleri |
 | `odev-2-svg-manipulasyonu/` | 2. ödevin ekran görüntüleri |
 

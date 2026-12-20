@@ -199,6 +199,22 @@ def t_analiz(sayfa):
     return "4.536 token, 1.966 farklı kelime, en uzun masal Kırkıncı Oda"
 
 
+@test("Karakter Evreni: kahramanlar, hayvanlar, duygu bahçesi ve karakter ağı")
+def t_karakter_evreni(sayfa):
+    kahraman = sayfa.locator("#kahramanKartlari .kahraman").count()
+    hayvan = sayfa.locator("#hayvanSirasi .hayvan").count()
+    cicek = sayfa.locator("#duyguBahcesi .cicek").count()
+    dugum = sayfa.locator("#karakterAgi .dugum").count()
+    kontrol((kahraman, hayvan, cicek, dugum) == (16, 12, 10, 16),
+            f"Beklenmeyen sayılar: {kahraman} kahraman, {hayvan} hayvan, {cicek} çiçek, {dugum} düğüm")
+    sayfa.locator('#karakterAgi .dugum[data-karakter="Kız"]').hover()
+    bilgi = sayfa.inner_text("#agBilgi")
+    kontrol("Peri (14)" in bilgi, "Karakter ağında üzerine gelince bağlar gösterilmedi")
+    sayfa.locator("#karakter-evreni").scroll_into_view_if_needed()
+    sayfa.screenshot(path=GORSEL / "05_karakter_evreni.png")
+    return "16 kahraman, 12 hayvan, 10 çiçek, 16 düğümlü ağ; ‘Kız’ → Peri (14), Padişah (10)…"
+
+
 @test("Kültür Keşfi: Wikipedia REST API ile canlı arama")
 def t_api(sayfa):
     sayfa.fill("#apiArama", "Keloğlan")
@@ -211,7 +227,7 @@ def t_api(sayfa):
         raise
     adet = sayfa.locator("#apiSonuc .api-sonuc").count()
     sayfa.locator("#kultur").scroll_into_view_if_needed()
-    sayfa.screenshot(path=GORSEL / "05_kultur_kesfi.png")
+    sayfa.screenshot(path=GORSEL / "07_kultur_kesfi.png")
     return f"{adet} sonuç geldi; {sayfa.inner_text('#apiIstek')[:70]}"
 
 
@@ -236,7 +252,7 @@ with sync_playwright() as p:
     sayfa.on("dialog", lambda d: d.dismiss())
 
     for t in [t_yukleme, t_harici, t_masal_sayisi, t_arama, t_filtre, t_okuma, t_yazi,
-              t_gecis, t_quiz, t_favori, t_not, t_mercek, t_analiz, t_api]:
+              t_gecis, t_quiz, t_favori, t_not, t_mercek, t_analiz, t_karakter_evreni, t_api]:
         t(sayfa)
     for g, y, ad, dosya in [(390, 844, "Telefon", "telefon"), (768, 1024, "Tablet", "tablet"),
                            (1440, 900, "Masaüstü", "masaustu")]:

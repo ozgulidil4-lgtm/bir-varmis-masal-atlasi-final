@@ -24,8 +24,9 @@
         <li>10 masal metni (Python listesi)</li>
         <li>Tokenization, stop word ve gürültü temizliği</li>
         <li>Unigram, bigram, TF-IDF, duygu, uzunluk</li>
-        <li>Kelime bulutu, karakter / hayvan / duygu görselleri</li>
-        <li>Çıktılar: <code>masal_analiz_sonuclari.json</code>, <code>temizlenmis_*.txt</code></li></ul></div>
+        <li>Kelime bulutu, karakter / hayvan / duygu sayımları</li>
+        <li>Karakter ağı (<code>networkx</code>)</li>
+        <li>Çıktılar: <code>masal_analiz_sonuclari.json</code>, <code>masal_karakter_evreni.json</code>, <code>temizlenmis_*.txt</code></li></ul></div>
       <div class="kutu" style="--r:#C9A7EB"><h3>2. Harici veri &amp; API katmanı</h3><ul>
         <li>Türkçe Wikipedia REST API (<code>/v1/search/page</code>)</li>
         <li><code>fetch()</code> + <code>async/await</code>, JSON yanıtı</li>
@@ -34,15 +35,15 @@
     </div>
     <div class="ok">→<small>JSON<br>sonuçları</small></div>
     <div class="kutu" style="--r:#D8B66A"><h3>3. Ön yüz (front-end) mimarisi</h3><ul>
-      <li><code>index.html</code> – anlamsal HTML5: atlas, kütüphane, kelime evreni, kültür keşfi, keşif atölyesi, not defteri, kelime merceği, okuma ekranı; düğmeler <code>data-*</code> nitelikli</li>
+      <li><code>index.html</code> – anlamsal HTML5: atlas, kütüphane, kelime evreni, karakter evreni, kültür keşfi, keşif atölyesi, not defteri, kelime merceği, okuma ekranı; düğmeler <code>data-*</code> nitelikli</li>
       <li><code>style.css</code> – gece mavisi / altın tema, CSS grid ve flexbox, galaksi haritası, media query ile telefon düzeni</li>
-      <li><code>script.js</code> – masal verisi (dizi + nesneler), arama ve kategori filtresi, <code>addEventListener</code> ile olay delegasyonu, okuma ekranı, mini test, analiz grafikleri</li>
+      <li><code>script.js</code> – masal verisi (dizi + nesneler), arama ve kategori filtresi, <code>addEventListener</code> ile olay delegasyonu, okuma ekranı, mini test, analiz grafikleri, karakter ağı (SVG)</li>
       <li><code>localStorage</code> – favoriler, okunanlar, kaldığın yer, notlar</li></ul></div>
     <div class="ok">→<small>yayın &amp;<br>test</small></div>
     <div class="kutu" style="--r:#E8836B"><h3>4. Yayın &amp; kalite kontrol</h3><ul>
       <li>GitHub deposu (vize ve final ayrı)</li>
       <li>GitHub Pages ile canlı site</li>
-      <li>Playwright Chromium E2E testi: 18 senaryo, 18/18 başarılı</li>
+      <li>Playwright Chromium E2E testi: 19 senaryo, 19/19 başarılı</li>
       <li>Telefon 390 px · tablet 768 px · masaüstü 1440 px görünüm kontrolü</li>
       <li>Konsol hatası kontrolü</li>
       <li>Final raporu (PDF) ve README</li></ul></div>
