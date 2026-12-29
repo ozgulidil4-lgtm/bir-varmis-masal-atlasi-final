@@ -7,6 +7,10 @@ Vizede tek bir HTML dosyası olarak hazırladığım **Bir Varmış – Masal At
 
 🔗 **Canlı sayfa:** https://ozgulidil4-lgtm.github.io/bir-varmis-masal-atlasi-final/odev-1-external-css-js/index.html
 
+📁 **Final projesi:** https://github.com/ozgulidil4-lgtm/bir-varmis-masal-atlasi-final
+
+🎬 **Final sunum videosu:** https://youtu.be/LnmDzkf4O-o
+
 ## Dosya yapısı
 ```
 odev-1-external-css-js/

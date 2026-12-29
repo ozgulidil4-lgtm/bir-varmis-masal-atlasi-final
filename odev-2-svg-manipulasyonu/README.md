@@ -7,6 +7,10 @@ RAWGraphs 2.1 ile oluşturulan baloncuk grafiğinin (Bubble chart) SVG çıktıs
 
 🔗 **Canlı sayfa:** https://ozgulidil4-lgtm.github.io/bir-varmis-masal-atlasi-final/odev-2-svg-manipulasyonu/index.html
 
+📁 **Final projesi:** https://github.com/ozgulidil4-lgtm/bir-varmis-masal-atlasi-final
+
+🎬 **Final sunum videosu:** https://youtu.be/LnmDzkf4O-o
+
 ## Veri
 Veri, final projesindeki Google Colab metin analizinden (`../masal_analiz_sonuclari.json`) alındı. Grafik, Masal Atlası'ndaki 10 masalı üç ölçüyle karşılaştırır:
 

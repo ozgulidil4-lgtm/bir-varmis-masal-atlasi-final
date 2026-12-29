@@ -2,6 +2,8 @@
 
 Türk halk masallarını bir galaksi haritası üzerinde yıldızlar olarak sunan etkileşimli dijital masal arşivi. **Programlamaya Giriş** dersi için vizede başlatılan proje, final için metin analizi ve API entegrasyonuyla genişletildi.
 
+**Hazırlayan:** İdil Özgül – 86240056 · **Ders:** Programlamaya Giriş · **Öğretim Üyesi:** Meral Şentürk
+
 🔗 **Canlı site:** https://ozgulidil4-lgtm.github.io/bir-varmis-masal-atlasi-final/
 
 🎬 **Final sunum videosu:** https://youtu.be/LnmDzkf4O-o
@@ -43,6 +45,18 @@ Colab defterinin son hücresi sonuçları bu dosyaya yazar. Sitedeki **Masallar�
 
 ---
 
+## Final gereksinim kontrolü
+- [x] **Web sayfası:** Vize sitesi geliştirildi (galaksi haritası, Kütüphanem, Kelime Evreni, Karakter Evreni, Kültür Keşfi, Keşif Atölyesi, Not Defterim, Kelime Merceği)
+- [x] **Google Colab ile metin analizi:** Sitedeki 10 masal; tokenization, stop word temizliği, kelime sıklığı (unigram, bigram), anahtar kelime çıkarımı (TF-IDF), metinler arası karşılaştırma (uzunluk, duygu, anahtar kelimeler)
+- [x] **Görselleştirme:** Grafikler, 11 kelime bulutu, Masal Gökyüzü, kahramanlar, hayvanlar, duygu bahçesi, karakter ağı; sonuçlar yorumlandı
+- [x] **API entegrasyonu:** Wikipedia REST API ile Kültür Keşfi ve okuma ekranındaki kültür izleri
+- [x] **Tasarım bütünlüğü:** Analiz ve API sonuçları sitenin kendi bölümlerinde, aynı tema ve renklerle
+- [x] **Harici CSS ve JS:** `style.css` ve `script.js` ayrı dosyalarda; HTML'de satır içi JavaScript yok
+- [x] **Kalite testi:** Playwright E2E, 19/19 test başarılı
+- [x] **Video sunumu:** https://youtu.be/LnmDzkf4O-o
+- [x] **Teslim belgesi:** Ad soyad, proje adı, GitHub ve video bağlantılarını içeren [final raporu (PDF)](86240056-İdilÖzgül-ProgramlamayaGiriş-GüzFinal.pdf)
+- [x] **Haftalık çalışmalar ve ödevler:** [`haftalik-calismalar/`](haftalik-calismalar/), [`odev-1-external-css-js/`](odev-1-external-css-js/), [`odev-2-svg-manipulasyonu/`](odev-2-svg-manipulasyonu/)
+
 ## Masallar
 Keloğlan ve Altın Bülbül · Üç Turunçlar · Kırkıncı Oda · Nardaniye Hanım · Tuz Kadar Sevgi · Peri Kızı · Ali Cengiz Oyunu · Keloğlan ile Yılan, Köpek, Kedi ve Balık · Kırk Dost Masalı · Değirmenci ile Tilki
 
@@ -56,6 +70,7 @@ script.js                                         → Harici JavaScript: masal v
 masal_atlasi_10_masal_ve_genel_tam_analiz.ipynb   → Colab metin analizi
 masal_analiz_sonuclari.json                       → Analiz sonuçları
 masal_karakter_evreni.json                        → 12. hafta karakter, hayvan, duygu ve karakter ağı sonuçları
+86240056-İdilÖzgül-ProgramlamayaGiriş-GüzFinal.pdf → Final raporu
 odev-1-external-css-js/                           → 1. ödev: External CSS ve JS ile yapılandırma
 odev-2-svg-manipulasyonu/                         → 2. ödev: SVG kod manipülasyonu (RAWGraphs önce/sonra)
 haftalik-calismalar/                              → Vize sonrası (8. haftadan itibaren) çalışmaların ekran görüntüleri
