@@ -3,6 +3,8 @@
 Türk halk masallarını bir galaksi haritası üzerinde yıldızlar olarak sunan etkileşimli dijital masal arşivi. **Programlamaya Giriş** dersi için vizede başlatılan proje, final için metin analizi ve API entegrasyonuyla genişletildi.
 
 🔗 **Canlı site:** https://ozgulidil4-lgtm.github.io/bir-varmis-masal-atlasi-final/
+🎬 **Final sunum videosu:** https://youtu.be/LnmDzkf4O-o
+📄 **Final raporu:** [86240056-İdilÖzgül-ProgramlamayaGiriş-GüzFinal.pdf](86240056-İdilÖzgül-ProgramlamayaGiriş-GüzFinal.pdf)
 
 ---
 
